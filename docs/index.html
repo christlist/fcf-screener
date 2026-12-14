@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FCF Quality Screener</title>
+<style>
+:root{--bg:#fafaf8;--fg:#1d1d1b;--mut:#6b6b66;--line:#e2e1dc;--acc:#1f5f4a;--ok:#1f7a4d;--no:#a33a2b;--card:#fff}
+@media(prefers-color-scheme:dark){:root{--bg:#161614;--fg:#ecebe6;--mut:#9a9a93;--line:#2c2c29;--acc:#6fcaa5;--ok:#6fcaa5;--no:#e08b7d;--card:#1d1d1b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1200px;margin:0 auto;padding:28px 18px 60px}
+h1{font-size:26px;margin:0 0 4px}h2{font-size:18px;margin:34px 0 10px}
+.sub{color:var(--mut);margin:0 0 18px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.card b{display:block;font-size:26px;color:var(--acc)}.card span{color:var(--mut);font-size:13px}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:14px 0}
+.tab{border:1px solid var(--line);background:var(--card);color:var(--fg);padding:7px 14px;border-radius:999px;cursor:pointer;font:inherit}
+.tab.on{background:var(--acc);color:var(--bg);border-color:var(--acc)}
+input,select{font:inherit;padding:7px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+.wrap{overflow:auto;border:1px solid var(--line);border-radius:10px;background:var(--card);max-height:70vh}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th,td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+th{position:sticky;top:0;background:var(--card);cursor:pointer;user-select:none;font-weight:600}
+th:first-child,td:first-child,th:nth-child(2),td:nth-child(2),th:nth-child(3),td:nth-child(3){text-align:left}
+td.ok{color:var(--ok);font-weight:600}td.no{color:var(--no)}td.na{color:var(--mut)}
+td.note{white-space:normal;min-width:220px;text-align:left;color:var(--mut);font-size:12.5px}
+.empty{padding:30px;text-align:center;color:var(--mut)}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 16px;margin:10px 0}
+summary{cursor:pointer;font-weight:600}
+.disc{margin-top:34px;padding:14px 16px;border-left:3px solid var(--no);background:var(--card);color:var(--mut);font-size:13.5px}
+a{color:var(--acc)}
+</style>
+</head>
+<body>
+<main>
+<h1>FCF Quality Screener</h1>
+<p class="sub" id="sub">Laster data...</p>
+<div class="cards" id="cards"></div>
+
+<div class="bar">
+  <button class="tab on" data-v="t2">Bestått trinn 2</button>
+  <button class="tab" data-v="t1">Bestått trinn 1</button>
+  <button class="tab" data-v="all">Alle selskaper</button>
+  <input id="q" placeholder="Søk ticker eller navn" size="22">
+  <select id="sec"><option value="">Alle sektorer</option></select>
+</div>
+<div class="wrap"><table id="tbl"></table></div>
+<p class="sub" id="count"></p>
+
+<h2>Metode</h2>
+<details open><summary>Trinn 1: kvalitet (alle fire må bestås)</summary>
+<div id="m1"></div></details>
+<details><summary>Trinn 2: vekst</summary><div id="m2"></div></details>
+<details><summary>Beregningsvalg og begrensninger</summary>
+<ul>
+<li>FCF er driftskontantstrøm minus investeringer i anleggsmidler, sum av siste fire kvartaler (TTM), ellers siste regnskapsår.</li>
+<li>Filtrene bruker FCF etter fradrag for aksjebasert kompensasjon (SBC). FCF yield før fradrag vises i tabellen.</li>
+<li>FCF yield er valutajustert når regnskapsvaluta og handelsvaluta er ulike.</li>
+<li>FCF/NI krever positivt resultat.</li>
+<li>ROIC er NOPAT delt på gjennomsnittlig investert kapital (gjeld pluss egenkapital minus kontanter). Negativ investert kapital med positiv NOPAT merkes "n/m" og regnes som bestått.</li>
+<li>Netto gjeld holder leasingforpliktelser utenfor. Negativ EBITDA med netto kontanter regnes som bestått.</li>
+<li>FCF vekst krever både punkt til punkt CAGR og log lineær trend over fire år over terskelen, slik at enkeltår ikke avgjør alene.</li>
+<li>Finans og eiendom er utelatt fordi nøkkeltallene ikke er meningsfulle der.</li>
+<li>Manglende data er egen kategori ("?") og telles i kolonnen Mangler. Et selskap med manglende data består ikke trinnet.</li>
+<li>Terskelverdiene er tommelfingerregler. Datakilden er Yahoo Finance via yfinance og kan inneholde feil.</li>
+</ul></details>
+
+<div class="disc">Dette er en mekanisk screening for læringsformål og er ikke investeringsråd. Resultatene er ikke kontrollert mot selskapenes regnskaper.</div>
+</main>
+<script>
+const COLS=[
+ ["ticker","Ticker","t"],["name","Selskap","t"],["sector","Sektor","t"],
+ ["fcf_yield_pct","FCF yield %","n1","pass_fcf_yield"],
+ ["fcf_ni_ratio","FCF/NI","n2","pass_fcf_ni"],
+ ["roic_pct","ROIC %","n1","pass_roic"],
+ ["net_debt_ebitda","ND/EBITDA","n2","pass_debt"],
+ ["fcf_cagr_3y_pct","FCF CAGR 3å %","n1","pass_cagr"],
+ ["fcf_cagr_trend_pct","Trend %","n1"],
+ ["fcf_yield_reported_pct","Yield før SBC %","n1"],
+ ["capex_to_revenue_pct","CapEx/Omsetn. %","n1"],
+ ["q_score","Score (0 til 4)","i"],["n_missing","Mangler","i"],["notes","Notat","note"]];
+let D=null,view="t2",sortK="roic_pct",asc=false;
+const fmt=(v,t)=>v==null?"?":t=="n1"?v.toFixed(1):t=="n2"?v.toFixed(2):t=="i"?String(v):v;
+function rows(){
+  let r=D.rader.filter(x=>x.status=="OK");
+  if(view=="t2")r=r.filter(x=>x.pass_trinn2);else if(view=="t1")r=r.filter(x=>x.pass_trinn1);
+  const q=document.getElementById("q").value.toLowerCase(),s=document.getElementById("sec").value;
+  if(q)r=r.filter(x=>(x.ticker+" "+(x.name||"")).toLowerCase().includes(q));
+  if(s)r=r.filter(x=>x.sector==s);
+  return r.sort((a,b)=>{const x=a[sortK],y=b[sortK];if(x==null)return 1;if(y==null)return -1;
+    return (typeof x=="string"?x.localeCompare(y):x-y)*(asc?1:-1)});
+}
+function draw(){
+  const r=rows(),t=document.getElementById("tbl");
+  let h="<thead><tr>"+COLS.map(c=>`<th data-k="${c[0]}">${c[1]}${sortK==c[0]?(asc?" ▲":" ▼"):""}</th>`).join("")+"</tr></thead><tbody>";
+  for(const x of r){h+="<tr>"+COLS.map(c=>{
+    const v=x[c[0]],p=c[3]?x[c[3]]:undefined;
+    let cl=c[2]=="note"?"note":p===true?"ok":p===false?"no":(v==null&&c[3]?"na":"");
+    if(c[0]=="roic_pct"&&v==null&&p===true)return `<td class="ok">n/m</td>`;
+    return `<td class="${cl}">${fmt(v,c[2])}</td>`}).join("")+"</tr>"}
+  t.innerHTML=r.length?h+"</tbody>":"<tbody><tr><td class='empty'>Ingen selskaper i dette utvalget.</td></tr></tbody>";
+  document.getElementById("count").textContent=r.length+" selskaper vist. Grønn = bestått, rød = ikke bestått, ? = data mangler.";
+  t.querySelectorAll("th").forEach(th=>th.onclick=()=>{const k=th.dataset.k;asc=sortK==k?!asc:false;sortK=k;draw()});
+}
+fetch("data.json").then(r=>r.json()).then(d=>{
+  D=d;const ok=d.rader.filter(x=>x.status=="OK");
+  const dt=new Date(d.oppdatert);
+  document.getElementById("sub").textContent=`Sist oppdatert ${dt.toLocaleString("nb-NO",{dateStyle:"long",timeStyle:"short"})}. Oppdateres automatisk hver uke.`;
+  const c=[[d.univers,"i univers"],[ok.length,"med data"],[ok.filter(x=>x.pass_trinn1).length,"bestått trinn 1"],[ok.filter(x=>x.pass_trinn2).length,"bestått trinn 2"],[d.rader.length-ok.length,"uten data"]];
+  document.getElementById("cards").innerHTML=c.map(a=>`<div class="card"><b>${a[0]}</b><span>${a[1]}</span></div>`).join("");
+  const k=d.config;
+  document.getElementById("m1").innerHTML=`<ul><li>FCF yield ≥ ${k.FCF_YIELD_MIN_PCT} % (FCF / markedsverdi)</li><li>FCF / resultat ≥ ${k.FCF_NI_RATIO_MIN}</li><li>ROIC ≥ ${k.ROIC_MIN_PCT} %</li><li>Netto gjeld / EBITDA &lt; ${k.NET_DEBT_EBITDA_MAX}</li></ul>`;
+  document.getElementById("m2").innerHTML=`<ul><li>FCF CAGR 3 år ≥ ${k.FCF_CAGR_3Y_MIN_PCT} %${k.CAGR_REQUIRE_ROBUST?" (og trend over fire år ≥ samme terskel)":""}</li><li>CapEx / omsetning vises som informasjon, ikke som filter</li></ul>`;
+  const secs=[...new Set(ok.map(x=>x.sector).filter(Boolean))].sort();
+  document.getElementById("sec").innerHTML='<option value="">Alle sektorer</option>'+secs.map(s=>`<option>${s}</option>`).join("");
+  draw();
+}).catch(()=>{document.getElementById("sub").textContent="Ingen data ennå. Første kjøring av workflowen oppretter dem."});
+document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{document.querySelectorAll(".tab").forEach(x=>x.classList.remove("on"));b.classList.add("on");view=b.dataset.v;draw()});
+document.getElementById("q").oninput=()=>D&&draw();document.getElementById("sec").onchange=()=>D&&draw();
+</script>
+</body>
+</html>
