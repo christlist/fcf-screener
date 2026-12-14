@@ -15,7 +15,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -27,11 +27,19 @@ jobs:
         run: python -m pytest -q
       - name: Kjør screening
         run: python -m screener.run
+      - name: Fremovertest mot SPY
+        continue-on-error: true
+        run: python -m screener.run_forward
+      - name: Historisk test (kjøres bare hvis docs/historisk.json mangler)
+        continue-on-error: true
+        timeout-minutes: 90
+        run: |
+          if [ ! -f docs/historisk.json ]; then python -m screener.run_historical; else echo "Finnes allerede"; fi
       - name: Lagre resultat
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/data.json docs/screener.csv
+          git add -A docs data
           if git diff --cached --quiet; then echo "Ingen endringer"; else
             git commit -m "Oppdater screening $(date -u +%F)"
             git push

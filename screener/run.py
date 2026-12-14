@@ -135,6 +135,13 @@ def main(argv=None):
     }
     (out / "data.json").write_text(json.dumps(payload, ensure_ascii=False, indent=1), encoding="utf-8")
     df.to_csv(out / "screener.csv", index=False, sep=";", decimal=",")
+    okdf = df[df["status"] == "OK"]
+    snap = {"dato": payload["oppdatert"][:10], "univers": len(uni), "hentet": ok,
+            "trinn1": sorted(okdf[okdf["pass_trinn1"] == True]["ticker"]),
+            "trinn2": sorted(okdf[okdf["pass_trinn2"] == True]["ticker"])}
+    snapdir = ROOT / "data" / "snapshots"
+    snapdir.mkdir(parents=True, exist_ok=True)
+    (snapdir / f"{snap['dato']}.json").write_text(json.dumps(snap, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"Ferdig: {ok} hentet, {int(df['pass_trinn1'].fillna(False).sum())} bestod trinn 1, "
           f"{int(df['pass_trinn2'].fillna(False).sum())} bestod trinn 2.")
     return 0
