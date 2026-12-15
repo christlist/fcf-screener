@@ -1,0 +1,504 @@
+Ticker,Selskapsnavn,Sektor,Industri,Region,Land,Indeks,Regnskap
+MMM,3M,Industrials,Industrial Conglomerates,USA,USA,S&P 500,US GAAP
+AOS,A. O. Smith,Industrials,Building Products,USA,USA,S&P 500,US GAAP
+ABT,Abbott Laboratories,Health Care,Health Care Equipment,USA,USA,S&P 500,US GAAP
+ABBV,AbbVie,Health Care,Biotechnology,USA,USA,S&P 500,US GAAP
+ACN,Accenture,Information Technology,IT Consulting & Other Services,USA,USA,S&P 500,US GAAP
+ADBE,Adobe Inc.,Information Technology,Application Software,USA,USA,S&P 500,US GAAP
+AMD,Advanced Micro Devices,Information Technology,Semiconductors,USA,USA,S&P 500,US GAAP
+AFL,Aflac,Financials,Life & Health Insurance,USA,USA,S&P 500,US GAAP
+A,Agilent Technologies,Health Care,Life Sciences Tools & Services,USA,USA,S&P 500,US GAAP
+APD,Air Products,Materials,Industrial Gases,USA,USA,S&P 500,US GAAP
+ABNB,Airbnb,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",USA,USA,S&P 500,US GAAP
+AKAM,Akamai Technologies,Information Technology,Internet Services & Infrastructure,USA,USA,S&P 500,US GAAP
+ALB,Albemarle Corporation,Materials,Specialty Chemicals,USA,USA,S&P 500,US GAAP
+ARE,Alexandria Real Estate Equities,Real Estate,Office REITs,USA,USA,S&P 500,US GAAP
+ALGN,Align Technology,Health Care,Health Care Supplies,USA,USA,S&P 500,US GAAP
+ALLE,Allegion,Industrials,Building Products,USA,USA,S&P 500,US GAAP
+LNT,Alliant Energy,Utilities,Electric Utilities,USA,USA,S&P 500,US GAAP
+ALL,Allstate,Financials,Property & Casualty Insurance,USA,USA,S&P 500,US GAAP
+GOOGL,Alphabet Inc. (Class A),Communication Services,Interactive Media & Services,USA,USA,S&P 500,US GAAP
+GOOG,Alphabet Inc. (Class C),Communication Services,Interactive Media & Services,USA,USA,S&P 500,US GAAP
+MO,Altria,Consumer Staples,Tobacco,USA,USA,S&P 500,US GAAP
+AMZN,Amazon,Consumer Discretionary,Broadline Retail,USA,USA,S&P 500,US GAAP
+AMCR,Amcor,Materials,Paper & Plastic Packaging Products & Materials,USA,USA,S&P 500,US GAAP
+AEE,Ameren,Utilities,Multi-Utilities,USA,USA,S&P 500,US GAAP
+AEP,American Electric Power,Utilities,Electric Utilities,USA,USA,S&P 500,US GAAP
+AXP,American Express,Financials,Consumer Finance,USA,USA,S&P 500,US GAAP
+AIG,American International Group,Financials,Multi-line Insurance,USA,USA,S&P 500,US GAAP
+AMT,American Tower,Real Estate,Telecom Tower REITs,USA,USA,S&P 500,US GAAP
+AWK,American Water Works,Utilities,Water Utilities,USA,USA,S&P 500,US GAAP
+AMP,Ameriprise Financial,Financials,Asset Management & Custody Banks,USA,USA,S&P 500,US GAAP
+AME,Ametek,Industrials,Electrical Components & Equipment,USA,USA,S&P 500,US GAAP
+AMGN,Amgen,Health Care,Biotechnology,USA,USA,S&P 500,US GAAP
+APH,Amphenol,Information Technology,Electronic Components,USA,USA,S&P 500,US GAAP
+ADI,Analog Devices,Information Technology,Semiconductors,USA,USA,S&P 500,US GAAP
+AON,Aon plc,Financials,Insurance Brokers,USA,USA,S&P 500,US GAAP
+APA,APA Corporation,Energy,Oil & Gas Exploration & Production,USA,USA,S&P 500,US GAAP
+APO,Apollo Global Management,Financials,Asset Management & Custody Banks,USA,USA,S&P 500,US GAAP
+AAPL,Apple Inc.,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,S&P 500,US GAAP
+AMAT,Applied Materials,Information Technology,Semiconductor Materials & Equipment,USA,USA,S&P 500,US GAAP
+APP,AppLovin,Communication Services,Advertising,USA,USA,S&P 500,US GAAP
+APTV,Aptiv,Consumer Discretionary,Automotive Parts & Equipment,USA,USA,S&P 500,US GAAP
+ACGL,Arch Capital Group,Financials,Property & Casualty Insurance,USA,USA,S&P 500,US GAAP
+ADM,Archer Daniels Midland,Consumer Staples,Agricultural Products & Services,USA,USA,S&P 500,US GAAP
+ARES,Ares Management,Financials,Asset Management & Custody Banks,USA,USA,S&P 500,US GAAP
+ANET,Arista Networks,Information Technology,Communications Equipment,USA,USA,S&P 500,US GAAP
+AJG,Arthur J. Gallagher & Co.,Financials,Insurance Brokers,USA,USA,S&P 500,US GAAP
+AIZ,Assurant,Financials,Multi-line Insurance,USA,USA,S&P 500,US GAAP
+T,AT&T,Communication Services,Integrated Telecommunication Services,USA,USA,S&P 500,US GAAP
+ATO,Atmos Energy,Utilities,Gas Utilities,USA,USA,S&P 500,US GAAP
+ADSK,Autodesk,Information Technology,Application Software,USA,USA,S&P 500,US GAAP
+ADP,Automatic Data Processing,Industrials,Human Resource & Employment Services,USA,USA,S&P 500,US GAAP
+AZO,AutoZone,Consumer Discretionary,Automotive Retail,USA,USA,S&P 500,US GAAP
+AVY,Avery Dennison,Materials,Paper & Plastic Packaging Products & Materials,USA,USA,S&P 500,US GAAP
+AXON,Axon Enterprise,Industrials,Aerospace & Defense,USA,USA,S&P 500,US GAAP
+BKR,Baker Hughes,Energy,Oil & Gas Equipment & Services,USA,USA,S&P 500,US GAAP
+BALL,Ball Corporation,Materials,"Metal, Glass & Plastic Containers",USA,USA,S&P 500,US GAAP
+BAC,Bank of America,Financials,Diversified Banks,USA,USA,S&P 500,US GAAP
+BAX,Baxter International,Health Care,Health Care Equipment,USA,USA,S&P 500,US GAAP
+BDX,Becton Dickinson,Health Care,Health Care Equipment,USA,USA,S&P 500,US GAAP
+BRK-B,Berkshire Hathaway,Financials,Multi-Sector Holdings,USA,USA,S&P 500,US GAAP
+BBY,Best Buy,Consumer Discretionary,Computer & Electronics Retail,USA,USA,S&P 500,US GAAP
+BIIB,Biogen,Health Care,Biotechnology,USA,USA,S&P 500,US GAAP
+BLK,BlackRock,Financials,Asset Management & Custody Banks,USA,USA,S&P 500,US GAAP
+BX,Blackstone Inc.,Financials,Asset Management & Custody Banks,USA,USA,S&P 500,US GAAP
+XYZ,"Block, Inc.",Financials,Transaction & Payment Processing Services,USA,USA,S&P 500,US GAAP
+BE,Bloom Energy,Industrials,Electrical Components & Equipment,USA,USA,S&P 500,US GAAP
+BNY,BNY Mellon,Financials,Asset Management & Custody Banks,USA,USA,S&P 500,US GAAP
+BA,Boeing,Industrials,Aerospace & Defense,USA,USA,S&P 500,US GAAP
+BKNG,Booking Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",USA,USA,S&P 500,US GAAP
+BSX,Boston Scientific,Health Care,Health Care Equipment,USA,USA,S&P 500,US GAAP
+BMY,Bristol Myers Squibb,Health Care,Pharmaceuticals,USA,USA,S&P 500,US GAAP
+AVGO,Broadcom,Information Technology,Semiconductors,USA,USA,S&P 500,US GAAP
+BR,Broadridge Financial Solutions,Industrials,Data Processing & Outsourced Services,USA,USA,S&P 500,US GAAP
+BRO,Brown & Brown,Financials,Insurance Brokers,USA,USA,S&P 500,US GAAP
+BF-B,Brown–Forman,Consumer Staples,Distillers & Vintners,USA,USA,S&P 500,US GAAP
+BG,Bunge Global,Consumer Staples,Agricultural Products & Services,USA,USA,S&P 500,US GAAP
+BXP,"BXP, Inc.",Real Estate,Office REITs,USA,USA,S&P 500,US GAAP
+CHRW,C.H. Robinson,Industrials,Air Freight & Logistics,USA,USA,S&P 500,US GAAP
+CDNS,Cadence Design Systems,Information Technology,Application Software,USA,USA,S&P 500,US GAAP
+CPT,Camden Property Trust,Real Estate,Multi-Family Residential REITs,USA,USA,S&P 500,US GAAP
+COF,Capital One,Financials,Consumer Finance,USA,USA,S&P 500,US GAAP
+CAH,Cardinal Health,Health Care,Health Care Distributors,USA,USA,S&P 500,US GAAP
+CCL,Carnival Corporation,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",USA,USA,S&P 500,US GAAP
+CARR,Carrier Global,Industrials,Building Products,USA,USA,S&P 500,US GAAP
+CVNA,Carvana,Consumer Discretionary,Automotive Retail,USA,USA,S&P 500,US GAAP
+CASY,Casey's,Consumer Staples,Food Retail,USA,USA,S&P 500,US GAAP
+CAT,Caterpillar Inc.,Industrials,Construction Machinery & Heavy Transportation Equipment,USA,USA,S&P 500,US GAAP
+CBOE,Cboe Global Markets,Financials,Financial Exchanges & Data,USA,USA,S&P 500,US GAAP
+CBRE,CBRE Group,Real Estate,Real Estate Services,USA,USA,S&P 500,US GAAP
+CDW,CDW Corporation,Information Technology,Technology Distributors,USA,USA,S&P 500,US GAAP
+COR,Cencora,Health Care,Health Care Distributors,USA,USA,S&P 500,US GAAP
+CNC,Centene Corporation,Health Care,Managed Health Care,USA,USA,S&P 500,US GAAP
+CNP,CenterPoint Energy,Utilities,Multi-Utilities,USA,USA,S&P 500,US GAAP
+CF,CF Industries,Materials,Fertilizers & Agricultural Chemicals,USA,USA,S&P 500,US GAAP
+CRL,Charles River Laboratories,Health Care,Life Sciences Tools & Services,USA,USA,S&P 500,US GAAP
+SCHW,Charles Schwab Corporation,Financials,Investment Banking & Brokerage,USA,USA,S&P 500,US GAAP
+CHTR,Charter Communications,Communication Services,Cable & Satellite,USA,USA,S&P 500,US GAAP
+CVX,Chevron Corporation,Energy,Integrated Oil & Gas,USA,USA,S&P 500,US GAAP
+CMG,Chipotle Mexican Grill,Consumer Discretionary,Restaurants,USA,USA,S&P 500,US GAAP
+CB,Chubb Limited,Financials,Property & Casualty Insurance,USA,USA,S&P 500,US GAAP
+CHD,Church & Dwight,Consumer Staples,Household Products,USA,USA,S&P 500,US GAAP
+CIEN,Ciena,Information Technology,Communications Equipment,USA,USA,S&P 500,US GAAP
+CI,Cigna,Health Care,Health Care Services,USA,USA,S&P 500,US GAAP
+CINF,Cincinnati Financial,Financials,Property & Casualty Insurance,USA,USA,S&P 500,US GAAP
+CTAS,Cintas,Industrials,Diversified Support Services,USA,USA,S&P 500,US GAAP
+CSCO,Cisco,Information Technology,Communications Equipment,USA,USA,S&P 500,US GAAP
+C,Citigroup,Financials,Diversified Banks,USA,USA,S&P 500,US GAAP
+CFG,Citizens Financial Group,Financials,Regional Banks,USA,USA,S&P 500,US GAAP
+CLX,Clorox,Consumer Staples,Household Products,USA,USA,S&P 500,US GAAP
+CME,CME Group,Financials,Financial Exchanges & Data,USA,USA,S&P 500,US GAAP
+CMS,CMS Energy,Utilities,Multi-Utilities,USA,USA,S&P 500,US GAAP
+KO,Coca-Cola Company (The),Consumer Staples,Soft Drinks & Non-alcoholic Beverages,USA,USA,S&P 500,US GAAP
+CTSH,Cognizant,Information Technology,IT Consulting & Other Services,USA,USA,S&P 500,US GAAP
+COHR,Coherent Corp.,Information Technology,Electronic Components,USA,USA,S&P 500,US GAAP
+COIN,Coinbase,Financials,Financial Exchanges & Data,USA,USA,S&P 500,US GAAP
+CL,Colgate-Palmolive,Consumer Staples,Household Products,USA,USA,S&P 500,US GAAP
+CMCSA,Comcast,Communication Services,Cable & Satellite,USA,USA,S&P 500,US GAAP
+FIX,Comfort Systems USA,Industrials,Construction & Engineering,USA,USA,S&P 500,US GAAP
+COP,ConocoPhillips,Energy,Oil & Gas Exploration & Production,USA,USA,S&P 500,US GAAP
+ED,Consolidated Edison,Utilities,Multi-Utilities,USA,USA,S&P 500,US GAAP
+STZ,Constellation Brands,Consumer Staples,Distillers & Vintners,USA,USA,S&P 500,US GAAP
+CEG,Constellation Energy,Utilities,Electric Utilities,USA,USA,S&P 500,US GAAP
+COO,Cooper Companies (The),Health Care,Health Care Supplies,USA,USA,S&P 500,US GAAP
+CPRT,Copart,Industrials,Diversified Support Services,USA,USA,S&P 500,US GAAP
+GLW,Corning Inc.,Information Technology,Electronic Components,USA,USA,S&P 500,US GAAP
+CPAY,Corpay,Financials,Transaction & Payment Processing Services,USA,USA,S&P 500,US GAAP
+CSGP,CoStar Group,Real Estate,Real Estate Services,USA,USA,S&P 500,US GAAP
+COST,Costco,Consumer Staples,Consumer Staples Merchandise Retail,USA,USA,S&P 500,US GAAP
+CRH,CRH plc,Materials,Construction Materials,USA,USA,S&P 500,US GAAP
+CRWD,CrowdStrike,Information Technology,Systems Software,USA,USA,S&P 500,US GAAP
+CCI,Crown Castle,Real Estate,Telecom Tower REITs,USA,USA,S&P 500,US GAAP
+CSX,CSX Corporation,Industrials,Rail Transportation,USA,USA,S&P 500,US GAAP
+CMI,Cummins,Industrials,Construction Machinery & Heavy Transportation Equipment,USA,USA,S&P 500,US GAAP
+CVS,CVS Health,Health Care,Health Care Services,USA,USA,S&P 500,US GAAP
+DHR,Danaher Corporation,Health Care,Life Sciences Tools & Services,USA,USA,S&P 500,US GAAP
+DRI,Darden Restaurants,Consumer Discretionary,Restaurants,USA,USA,S&P 500,US GAAP
+DDOG,Datadog,Information Technology,Application Software,USA,USA,S&P 500,US GAAP
+DVA,DaVita,Health Care,Health Care Services,USA,USA,S&P 500,US GAAP
+DECK,Deckers Brands,Consumer Discretionary,Footwear,USA,USA,S&P 500,US GAAP
+DE,Deere & Company,Industrials,Agricultural & Farm Machinery,USA,USA,S&P 500,US GAAP
+DELL,Dell Technologies,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,S&P 500,US GAAP
+DAL,Delta Air Lines,Industrials,Passenger Airlines,USA,USA,S&P 500,US GAAP
+DVN,Devon Energy,Energy,Oil & Gas Exploration & Production,USA,USA,S&P 500,US GAAP
+DXCM,Dexcom,Health Care,Health Care Equipment,USA,USA,S&P 500,US GAAP
+FANG,Diamondback Energy,Energy,Oil & Gas Exploration & Production,USA,USA,S&P 500,US GAAP
+DLR,Digital Realty,Real Estate,Data Center REITs,USA,USA,S&P 500,US GAAP
+DG,Dollar General,Consumer Staples,Consumer Staples Merchandise Retail,USA,USA,S&P 500,US GAAP
+DLTR,Dollar Tree,Consumer Staples,Consumer Staples Merchandise Retail,USA,USA,S&P 500,US GAAP
+D,Dominion Energy,Utilities,Multi-Utilities,USA,USA,S&P 500,US GAAP
+DPZ,Domino's,Consumer Discretionary,Restaurants,USA,USA,S&P 500,US GAAP
+DASH,DoorDash,Consumer Discretionary,Specialized Consumer Services,USA,USA,S&P 500,US GAAP
+DOV,Dover Corporation,Industrials,Industrial Machinery & Supplies & Components,USA,USA,S&P 500,US GAAP
+DOW,Dow Inc.,Materials,Commodity Chemicals,USA,USA,S&P 500,US GAAP
+DHI,D. R. Horton,Consumer Discretionary,Homebuilding,USA,USA,S&P 500,US GAAP
+DTE,DTE Energy,Utilities,Multi-Utilities,USA,USA,S&P 500,US GAAP
+DUK,Duke Energy,Utilities,Electric Utilities,USA,USA,S&P 500,US GAAP
+DD,DuPont,Industrials,Industrial Conglomerates,USA,USA,S&P 500,US GAAP
+ETN,Eaton Corporation,Industrials,Electrical Components & Equipment,USA,USA,S&P 500,US GAAP
+EBAY,eBay Inc.,Consumer Discretionary,Broadline Retail,USA,USA,S&P 500,US GAAP
+ECHO,EchoStar,Communication Services,Wireless Telecommunication Services,USA,USA,S&P 500,US GAAP
+ECL,Ecolab,Materials,Specialty Chemicals,USA,USA,S&P 500,US GAAP
+EIX,Edison International,Utilities,Electric Utilities,USA,USA,S&P 500,US GAAP
+EW,Edwards Lifesciences,Health Care,Health Care Equipment,USA,USA,S&P 500,US GAAP
+ELV,Elevance Health,Health Care,Managed Health Care,USA,USA,S&P 500,US GAAP
+EME,Emcor,Industrials,Construction & Engineering,USA,USA,S&P 500,US GAAP
+EMR,Emerson Electric,Industrials,Electrical Components & Equipment,USA,USA,S&P 500,US GAAP
+ETR,Entergy,Utilities,Electric Utilities,USA,USA,S&P 500,US GAAP
+EOG,EOG Resources,Energy,Oil & Gas Exploration & Production,USA,USA,S&P 500,US GAAP
+EQT,EQT Corporation,Energy,Oil & Gas Exploration & Production,USA,USA,S&P 500,US GAAP
+EFX,Equifax,Industrials,Research & Consulting Services,USA,USA,S&P 500,US GAAP
+EQIX,Equinix,Real Estate,Data Center REITs,USA,USA,S&P 500,US GAAP
+ERIE,Erie Indemnity,Financials,Insurance Brokers,USA,USA,S&P 500,US GAAP
+ESS,Essex Property Trust,Real Estate,Multi-Family Residential REITs,USA,USA,S&P 500,US GAAP
+EL,Estée Lauder Companies (The),Consumer Staples,Personal Care Products,USA,USA,S&P 500,US GAAP
+EG,Everest Group,Financials,Reinsurance,USA,USA,S&P 500,US GAAP
+EVRG,Evergy,Utilities,Electric Utilities,USA,USA,S&P 500,US GAAP
+P,Everpure,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,S&P 500,US GAAP
+ES,Eversource Energy,Utilities,Electric Utilities,USA,USA,S&P 500,US GAAP
+EXC,Exelon,Utilities,Electric Utilities,USA,USA,S&P 500,US GAAP
+EXE,Expand Energy,Energy,Oil & Gas Exploration & Production,USA,USA,S&P 500,US GAAP
+EXPE,Expedia Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",USA,USA,S&P 500,US GAAP
+EXPD,Expeditors International,Industrials,Air Freight & Logistics,USA,USA,S&P 500,US GAAP
+EXR,Extra Space Storage,Real Estate,Self-Storage REITs,USA,USA,S&P 500,US GAAP
+XOM,ExxonMobil,Energy,Integrated Oil & Gas,USA,USA,S&P 500,US GAAP
+FFIV,"F5, Inc.",Information Technology,Communications Equipment,USA,USA,S&P 500,US GAAP
+FDS,FactSet,Financials,Financial Exchanges & Data,USA,USA,S&P 500,US GAAP
+FICO,Fair Isaac,Information Technology,Application Software,USA,USA,S&P 500,US GAAP
+FAST,Fastenal,Industrials,Trading Companies & Distributors,USA,USA,S&P 500,US GAAP
+FRT,Federal Realty Investment Trust,Real Estate,Retail REITs,USA,USA,S&P 500,US GAAP
+FDX,FedEx,Industrials,Air Freight & Logistics,USA,USA,S&P 500,US GAAP
+FDXF,FedEx Freight,Industrials,Cargo Ground Transportation,USA,USA,S&P 500,US GAAP
+FERG,Ferguson Enterprises,Industrials,Trading Companies & Distributors,USA,USA,S&P 500,US GAAP
+FIS,Fidelity National Information Services,Financials,Transaction & Payment Processing Services,USA,USA,S&P 500,US GAAP
+FITB,Fifth Third Bancorp,Financials,Regional Banks,USA,USA,S&P 500,US GAAP
+FSLR,First Solar,Information Technology,Semiconductors,USA,USA,S&P 500,US GAAP
+FE,FirstEnergy,Utilities,Electric Utilities,USA,USA,S&P 500,US GAAP
+FISV,Fiserv,Financials,Transaction & Payment Processing Services,USA,USA,S&P 500,US GAAP
+FLEX,Flex Ltd.,Information Technology,Electronic Manufacturing Services,USA,USA,S&P 500,US GAAP
+F,Ford Motor Company,Consumer Discretionary,Automobile Manufacturers,USA,USA,S&P 500,US GAAP
+FTNT,Fortinet,Information Technology,Systems Software,USA,USA,S&P 500,US GAAP
+FTV,Fortive,Industrials,Industrial Machinery & Supplies & Components,USA,USA,S&P 500,US GAAP
+FOXA,Fox Corporation (Class A),Communication Services,Broadcasting,USA,USA,S&P 500,US GAAP
+FOX,Fox Corporation (Class B),Communication Services,Broadcasting,USA,USA,S&P 500,US GAAP
+BEN,Franklin Resources,Financials,Asset Management & Custody Banks,USA,USA,S&P 500,US GAAP
+FCX,Freeport-McMoRan,Materials,Copper,USA,USA,S&P 500,US GAAP
+GRMN,Garmin,Consumer Discretionary,Consumer Electronics,USA,USA,S&P 500,US GAAP
+IT,Gartner,Information Technology,IT Consulting & Other Services,USA,USA,S&P 500,US GAAP
+GE,GE Aerospace,Industrials,Aerospace & Defense,USA,USA,S&P 500,US GAAP
+GEHC,GE HealthCare,Health Care,Health Care Equipment,USA,USA,S&P 500,US GAAP
+GEV,GE Vernova,Industrials,Heavy Electrical Equipment,USA,USA,S&P 500,US GAAP
+GEN,Gen Digital,Information Technology,Systems Software,USA,USA,S&P 500,US GAAP
+GNRC,Generac,Industrials,Heavy Electrical Equipment,USA,USA,S&P 500,US GAAP
+GD,General Dynamics,Industrials,Aerospace & Defense,USA,USA,S&P 500,US GAAP
+GIS,General Mills,Consumer Staples,Packaged Foods & Meats,USA,USA,S&P 500,US GAAP
+GM,General Motors,Consumer Discretionary,Automobile Manufacturers,USA,USA,S&P 500,US GAAP
+GPC,Genuine Parts Company,Consumer Discretionary,Distributors,USA,USA,S&P 500,US GAAP
+GILD,Gilead Sciences,Health Care,Biotechnology,USA,USA,S&P 500,US GAAP
+GPN,Global Payments,Financials,Transaction & Payment Processing Services,USA,USA,S&P 500,US GAAP
+GL,Globe Life,Financials,Life & Health Insurance,USA,USA,S&P 500,US GAAP
+GDDY,GoDaddy,Information Technology,Internet Services & Infrastructure,USA,USA,S&P 500,US GAAP
+GS,Goldman Sachs,Financials,Investment Banking & Brokerage,USA,USA,S&P 500,US GAAP
+HAL,Halliburton,Energy,Oil & Gas Equipment & Services,USA,USA,S&P 500,US GAAP
+HIG,Hartford (The),Financials,Property & Casualty Insurance,USA,USA,S&P 500,US GAAP
+HAS,Hasbro,Consumer Discretionary,Leisure Products,USA,USA,S&P 500,US GAAP
+HCA,HCA Healthcare,Health Care,Health Care Facilities,USA,USA,S&P 500,US GAAP
+DOC,Healthpeak Properties,Real Estate,Health Care REITs,USA,USA,S&P 500,US GAAP
+HSIC,Henry Schein,Health Care,Health Care Distributors,USA,USA,S&P 500,US GAAP
+HSY,Hershey Company (The),Consumer Staples,Packaged Foods & Meats,USA,USA,S&P 500,US GAAP
+HPE,Hewlett Packard Enterprise,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,S&P 500,US GAAP
+HLT,Hilton Worldwide,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",USA,USA,S&P 500,US GAAP
+HD,Home Depot (The),Consumer Discretionary,Home Improvement Retail,USA,USA,S&P 500,US GAAP
+HONA,Honeywell Aerospace,Industrials,Aerospace & Defense,USA,USA,S&P 500,US GAAP
+HON,Honeywell Technologies,Industrials,Industrial Conglomerates,USA,USA,S&P 500,US GAAP
+HRL,Hormel Foods,Consumer Staples,Packaged Foods & Meats,USA,USA,S&P 500,US GAAP
+HST,Host Hotels & Resorts,Real Estate,Hotel & Resort REITs,USA,USA,S&P 500,US GAAP
+HWM,Howmet Aerospace,Industrials,Aerospace & Defense,USA,USA,S&P 500,US GAAP
+HPQ,HP Inc.,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,S&P 500,US GAAP
+HUBB,Hubbell Incorporated,Industrials,Industrial Machinery & Supplies & Components,USA,USA,S&P 500,US GAAP
+HUM,Humana,Health Care,Managed Health Care,USA,USA,S&P 500,US GAAP
+HBAN,Huntington Bancshares,Financials,Regional Banks,USA,USA,S&P 500,US GAAP
+HII,Huntington Ingalls Industries,Industrials,Aerospace & Defense,USA,USA,S&P 500,US GAAP
+IBM,IBM,Information Technology,IT Consulting & Other Services,USA,USA,S&P 500,US GAAP
+IEX,IDEX Corporation,Industrials,Industrial Machinery & Supplies & Components,USA,USA,S&P 500,US GAAP
+IDXX,Idexx Laboratories,Health Care,Health Care Equipment,USA,USA,S&P 500,US GAAP
+ITW,Illinois Tool Works,Industrials,Industrial Machinery & Supplies & Components,USA,USA,S&P 500,US GAAP
+ILMN,"Illumina, Inc.",Health Care,Life Sciences Tools & Services,USA,USA,S&P 500,US GAAP
+INCY,Incyte,Health Care,Biotechnology,USA,USA,S&P 500,US GAAP
+IR,Ingersoll Rand,Industrials,Industrial Machinery & Supplies & Components,USA,USA,S&P 500,US GAAP
+PODD,Insulet Corporation,Health Care,Health Care Equipment,USA,USA,S&P 500,US GAAP
+INTC,Intel,Information Technology,Semiconductors,USA,USA,S&P 500,US GAAP
+IBKR,Interactive Brokers,Financials,Investment Banking & Brokerage,USA,USA,S&P 500,US GAAP
+ICE,Intercontinental Exchange,Financials,Financial Exchanges & Data,USA,USA,S&P 500,US GAAP
+IFF,International Flavors & Fragrances,Materials,Specialty Chemicals,USA,USA,S&P 500,US GAAP
+IP,International Paper,Materials,Paper & Plastic Packaging Products & Materials,USA,USA,S&P 500,US GAAP
+INTU,Intuit,Information Technology,Application Software,USA,USA,S&P 500,US GAAP
+ISRG,Intuitive Surgical,Health Care,Health Care Equipment,USA,USA,S&P 500,US GAAP
+IVZ,Invesco,Financials,Asset Management & Custody Banks,USA,USA,S&P 500,US GAAP
+INVH,Invitation Homes,Real Estate,Single-Family Residential REITs,USA,USA,S&P 500,US GAAP
+IQV,IQVIA,Health Care,Life Sciences Tools & Services,USA,USA,S&P 500,US GAAP
+IRM,Iron Mountain,Real Estate,Other Specialized REITs,USA,USA,S&P 500,US GAAP
+JBHT,J.B. Hunt,Industrials,Cargo Ground Transportation,USA,USA,S&P 500,US GAAP
+JBL,Jabil,Information Technology,Electronic Manufacturing Services,USA,USA,S&P 500,US GAAP
+JKHY,Jack Henry & Associates,Financials,Transaction & Payment Processing Services,USA,USA,S&P 500,US GAAP
+J,Jacobs Solutions,Industrials,Construction & Engineering,USA,USA,S&P 500,US GAAP
+JNJ,Johnson & Johnson,Health Care,Pharmaceuticals,USA,USA,S&P 500,US GAAP
+JCI,Johnson Controls,Industrials,Building Products,USA,USA,S&P 500,US GAAP
+JPM,JPMorgan Chase,Financials,Diversified Banks,USA,USA,S&P 500,US GAAP
+KDP,Keurig Dr Pepper,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,USA,USA,S&P 500,US GAAP
+KEY,KeyCorp,Financials,Regional Banks,USA,USA,S&P 500,US GAAP
+KEYS,Keysight Technologies,Information Technology,Electronic Equipment & Instruments,USA,USA,S&P 500,US GAAP
+KMB,Kimberly-Clark,Consumer Staples,Household Products,USA,USA,S&P 500,US GAAP
+KIM,Kimco Realty,Real Estate,Retail REITs,USA,USA,S&P 500,US GAAP
+KMI,Kinder Morgan,Energy,Oil & Gas Storage & Transportation,USA,USA,S&P 500,US GAAP
+KKR,KKR & Co.,Financials,Asset Management & Custody Banks,USA,USA,S&P 500,US GAAP
+KLAC,KLA Corporation,Information Technology,Semiconductor Materials & Equipment,USA,USA,S&P 500,US GAAP
+KHC,Kraft Heinz,Consumer Staples,Packaged Foods & Meats,USA,USA,S&P 500,US GAAP
+KR,Kroger,Consumer Staples,Food Retail,USA,USA,S&P 500,US GAAP
+LHX,L3Harris,Industrials,Aerospace & Defense,USA,USA,S&P 500,US GAAP
+LH,Labcorp,Health Care,Health Care Services,USA,USA,S&P 500,US GAAP
+LRCX,Lam Research,Information Technology,Semiconductor Materials & Equipment,USA,USA,S&P 500,US GAAP
+LVS,Las Vegas Sands,Consumer Discretionary,Casinos & Gaming,USA,USA,S&P 500,US GAAP
+LDOS,Leidos,Industrials,Diversified Support Services,USA,USA,S&P 500,US GAAP
+LEN,Lennar,Consumer Discretionary,Homebuilding,USA,USA,S&P 500,US GAAP
+LII,Lennox International,Industrials,Building Products,USA,USA,S&P 500,US GAAP
+LLY,Lilly (Eli),Health Care,Pharmaceuticals,USA,USA,S&P 500,US GAAP
+LIN,Linde plc,Materials,Industrial Gases,USA,USA,S&P 500,US GAAP
+LYV,Live Nation Entertainment,Communication Services,Movies & Entertainment,USA,USA,S&P 500,US GAAP
+LMT,Lockheed Martin,Industrials,Aerospace & Defense,USA,USA,S&P 500,US GAAP
+L,Loews Corporation,Financials,Multi-line Insurance,USA,USA,S&P 500,US GAAP
+LOW,Lowe's,Consumer Discretionary,Home Improvement Retail,USA,USA,S&P 500,US GAAP
+LULU,Lululemon Athletica,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",USA,USA,S&P 500,US GAAP
+LITE,Lumentum,Information Technology,Communications Equipment,USA,USA,S&P 500,US GAAP
+LYB,LyondellBasell,Materials,Specialty Chemicals,USA,USA,S&P 500,US GAAP
+MTB,M&T Bank,Financials,Regional Banks,USA,USA,S&P 500,US GAAP
+MPC,Marathon Petroleum,Energy,Oil & Gas Refining & Marketing,USA,USA,S&P 500,US GAAP
+MAR,Marriott International,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",USA,USA,S&P 500,US GAAP
+MRSH,Marsh McLennan,Financials,Insurance Brokers,USA,USA,S&P 500,US GAAP
+MLM,Martin Marietta Materials,Materials,Construction Materials,USA,USA,S&P 500,US GAAP
+MRVL,Marvell Technology,Information Technology,Semiconductors,USA,USA,S&P 500,US GAAP
+MAS,Masco,Industrials,Building Products,USA,USA,S&P 500,US GAAP
+MA,Mastercard,Financials,Transaction & Payment Processing Services,USA,USA,S&P 500,US GAAP
+MKC,McCormick & Company,Consumer Staples,Packaged Foods & Meats,USA,USA,S&P 500,US GAAP
+MCD,McDonald's,Consumer Discretionary,Restaurants,USA,USA,S&P 500,US GAAP
+MCK,McKesson,Health Care,Health Care Distributors,USA,USA,S&P 500,US GAAP
+MDT,Medtronic,Health Care,Health Care Equipment,USA,USA,S&P 500,US GAAP
+MRK,Merck & Co.,Health Care,Pharmaceuticals,USA,USA,S&P 500,US GAAP
+META,Meta Platforms,Communication Services,Interactive Media & Services,USA,USA,S&P 500,US GAAP
+MET,MetLife,Financials,Life & Health Insurance,USA,USA,S&P 500,US GAAP
+MTD,Mettler Toledo,Health Care,Life Sciences Tools & Services,USA,USA,S&P 500,US GAAP
+MGM,MGM Resorts,Consumer Discretionary,Casinos & Gaming,USA,USA,S&P 500,US GAAP
+MCHP,Microchip Technology,Information Technology,Semiconductors,USA,USA,S&P 500,US GAAP
+MU,Micron Technology,Information Technology,Semiconductors,USA,USA,S&P 500,US GAAP
+MSFT,Microsoft,Information Technology,Systems Software,USA,USA,S&P 500,US GAAP
+MAA,Mid-America Apartment Communities,Real Estate,Multi-Family Residential REITs,USA,USA,S&P 500,US GAAP
+MRNA,Moderna,Health Care,Biotechnology,USA,USA,S&P 500,US GAAP
+MDLZ,Mondelez International,Consumer Staples,Packaged Foods & Meats,USA,USA,S&P 500,US GAAP
+MPWR,Monolithic Power Systems,Information Technology,Semiconductors,USA,USA,S&P 500,US GAAP
+MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,USA,USA,S&P 500,US GAAP
+MCO,Moody's Corporation,Financials,Financial Exchanges & Data,USA,USA,S&P 500,US GAAP
+MS,Morgan Stanley,Financials,Investment Banking & Brokerage,USA,USA,S&P 500,US GAAP
+MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals,USA,USA,S&P 500,US GAAP
+MSI,Motorola Solutions,Information Technology,Communications Equipment,USA,USA,S&P 500,US GAAP
+MSCI,MSCI,Financials,Financial Exchanges & Data,USA,USA,S&P 500,US GAAP
+NDAQ,"Nasdaq, Inc.",Financials,Financial Exchanges & Data,USA,USA,S&P 500,US GAAP
+NTAP,NetApp,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,S&P 500,US GAAP
+NFLX,Netflix,Communication Services,Movies & Entertainment,USA,USA,S&P 500,US GAAP
+NEM,Newmont,Materials,Gold,USA,USA,S&P 500,US GAAP
+NWSA,News Corp (Class A),Communication Services,Publishing,USA,USA,S&P 500,US GAAP
+NWS,News Corp (Class B),Communication Services,Publishing,USA,USA,S&P 500,US GAAP
+NEE,NextEra Energy,Utilities,Multi-Utilities,USA,USA,S&P 500,US GAAP
+NKE,"Nike, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",USA,USA,S&P 500,US GAAP
+NI,NiSource,Utilities,Multi-Utilities,USA,USA,S&P 500,US GAAP
+NDSN,Nordson Corporation,Industrials,Industrial Machinery & Supplies & Components,USA,USA,S&P 500,US GAAP
+NSC,Norfolk Southern,Industrials,Rail Transportation,USA,USA,S&P 500,US GAAP
+NTRS,Northern Trust,Financials,Asset Management & Custody Banks,USA,USA,S&P 500,US GAAP
+NOC,Northrop Grumman,Industrials,Aerospace & Defense,USA,USA,S&P 500,US GAAP
+NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",USA,USA,S&P 500,US GAAP
+NRG,NRG Energy,Utilities,Independent Power Producers & Energy Traders,USA,USA,S&P 500,US GAAP
+NUE,Nucor,Materials,Steel,USA,USA,S&P 500,US GAAP
+NVDA,Nvidia,Information Technology,Semiconductors,USA,USA,S&P 500,US GAAP
+NVR,"NVR, Inc.",Consumer Discretionary,Homebuilding,USA,USA,S&P 500,US GAAP
+NXPI,NXP Semiconductors,Information Technology,Semiconductors,USA,USA,S&P 500,US GAAP
+ORLY,O'Reilly Automotive,Consumer Discretionary,Automotive Retail,USA,USA,S&P 500,US GAAP
+OXY,Occidental Petroleum,Energy,Oil & Gas Exploration & Production,USA,USA,S&P 500,US GAAP
+OKTA,"Okta, Inc.",Information Technology,Application Software,USA,USA,S&P 500,US GAAP
+ODFL,Old Dominion,Industrials,Cargo Ground Transportation,USA,USA,S&P 500,US GAAP
+OMC,Omnicom Group,Communication Services,Advertising,USA,USA,S&P 500,US GAAP
+ON,ON Semiconductor,Information Technology,Semiconductors,USA,USA,S&P 500,US GAAP
+OKE,Oneok,Energy,Oil & Gas Storage & Transportation,USA,USA,S&P 500,US GAAP
+ORCL,Oracle Corporation,Information Technology,Application Software,USA,USA,S&P 500,US GAAP
+OTIS,Otis Worldwide,Industrials,Industrial Machinery & Supplies & Components,USA,USA,S&P 500,US GAAP
+PCAR,Paccar,Industrials,Construction Machinery & Heavy Transportation Equipment,USA,USA,S&P 500,US GAAP
+PKG,Packaging Corporation of America,Materials,Paper & Plastic Packaging Products & Materials,USA,USA,S&P 500,US GAAP
+PLTR,Palantir Technologies,Information Technology,Application Software,USA,USA,S&P 500,US GAAP
+PANW,Palo Alto Networks,Information Technology,Systems Software,USA,USA,S&P 500,US GAAP
+PH,Parker Hannifin,Industrials,Industrial Machinery & Supplies & Components,USA,USA,S&P 500,US GAAP
+PAYX,Paychex,Industrials,Human Resource & Employment Services,USA,USA,S&P 500,US GAAP
+PYPL,PayPal,Financials,Transaction & Payment Processing Services,USA,USA,S&P 500,US GAAP
+PNR,Pentair,Industrials,Industrial Machinery & Supplies & Components,USA,USA,S&P 500,US GAAP
+PEP,PepsiCo,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,USA,USA,S&P 500,US GAAP
+PFE,Pfizer,Health Care,Pharmaceuticals,USA,USA,S&P 500,US GAAP
+PCG,PG&E Corporation,Utilities,Multi-Utilities,USA,USA,S&P 500,US GAAP
+PM,Philip Morris International,Consumer Staples,Tobacco,USA,USA,S&P 500,US GAAP
+PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,USA,USA,S&P 500,US GAAP
+PNW,Pinnacle West Capital,Utilities,Multi-Utilities,USA,USA,S&P 500,US GAAP
+PNC,PNC Financial Services,Financials,Diversified Banks,USA,USA,S&P 500,US GAAP
+PPG,PPG Industries,Materials,Specialty Chemicals,USA,USA,S&P 500,US GAAP
+PPL,PPL Corporation,Utilities,Electric Utilities,USA,USA,S&P 500,US GAAP
+PFG,Principal Financial Group,Financials,Life & Health Insurance,USA,USA,S&P 500,US GAAP
+PG,Procter & Gamble,Consumer Staples,Personal Care Products,USA,USA,S&P 500,US GAAP
+PGR,Progressive Corporation,Financials,Property & Casualty Insurance,USA,USA,S&P 500,US GAAP
+PLD,Prologis,Real Estate,Industrial REITs,USA,USA,S&P 500,US GAAP
+PRU,Prudential Financial,Financials,Life & Health Insurance,USA,USA,S&P 500,US GAAP
+PTC,PTC Inc.,Information Technology,Application Software,USA,USA,S&P 500,US GAAP
+PEG,Public Service Enterprise Group,Utilities,Electric Utilities,USA,USA,S&P 500,US GAAP
+PSA,Public Storage,Real Estate,Self-Storage REITs,USA,USA,S&P 500,US GAAP
+PHM,PulteGroup,Consumer Discretionary,Homebuilding,USA,USA,S&P 500,US GAAP
+Q,Qnity Electronics,Information Technology,Semiconductor Materials & Equipment,USA,USA,S&P 500,US GAAP
+QCOM,Qualcomm,Information Technology,Semiconductors,USA,USA,S&P 500,US GAAP
+PWR,Quanta Services,Industrials,Construction & Engineering,USA,USA,S&P 500,US GAAP
+DGX,Quest Diagnostics,Health Care,Health Care Services,USA,USA,S&P 500,US GAAP
+RL,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",USA,USA,S&P 500,US GAAP
+RJF,Raymond James Financial,Financials,Investment Banking & Brokerage,USA,USA,S&P 500,US GAAP
+RDDT,Reddit,Communication Services,Interactive Media & Services,USA,USA,S&P 500,US GAAP
+O,Realty Income,Real Estate,Retail REITs,USA,USA,S&P 500,US GAAP
+REG,Regency Centers,Real Estate,Retail REITs,USA,USA,S&P 500,US GAAP
+REGN,Regeneron Pharmaceuticals,Health Care,Biotechnology,USA,USA,S&P 500,US GAAP
+RF,Regions Financial Corporation,Financials,Regional Banks,USA,USA,S&P 500,US GAAP
+RSG,Republic Services,Industrials,Environmental & Facilities Services,USA,USA,S&P 500,US GAAP
+RMD,ResMed,Health Care,Health Care Equipment,USA,USA,S&P 500,US GAAP
+RVTY,Revvity,Health Care,Health Care Equipment,USA,USA,S&P 500,US GAAP
+HOOD,Robinhood Markets,Financials,Investment Banking & Brokerage,USA,USA,S&P 500,US GAAP
+RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance,USA,USA,S&P 500,US GAAP
+ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,USA,USA,S&P 500,US GAAP
+ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,USA,USA,S&P 500,US GAAP
+ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments,USA,USA,S&P 500,US GAAP
+ROST,Ross Stores,Consumer Discretionary,Apparel Retail,USA,USA,S&P 500,US GAAP
+RCL,Royal Caribbean Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",USA,USA,S&P 500,US GAAP
+RTX,RTX Corporation,Industrials,Aerospace & Defense,USA,USA,S&P 500,US GAAP
+SPGI,S&P Global,Financials,Financial Exchanges & Data,USA,USA,S&P 500,US GAAP
+CRM,Salesforce,Information Technology,Application Software,USA,USA,S&P 500,US GAAP
+SNDK,Sandisk,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,S&P 500,US GAAP
+SBAC,SBA Communications,Real Estate,Telecom Tower REITs,USA,USA,S&P 500,US GAAP
+SLB,Schlumberger,Energy,Oil & Gas Equipment & Services,USA,USA,S&P 500,US GAAP
+STX,Seagate Technology,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,S&P 500,US GAAP
+SRE,Sempra,Utilities,Multi-Utilities,USA,USA,S&P 500,US GAAP
+NOW,ServiceNow,Information Technology,Systems Software,USA,USA,S&P 500,US GAAP
+SN,SharkNinja,Consumer Discretionary,Household Appliances,USA,USA,S&P 500,US GAAP
+SHW,Sherwin-Williams,Materials,Specialty Chemicals,USA,USA,S&P 500,US GAAP
+SPG,Simon Property Group,Real Estate,Retail REITs,USA,USA,S&P 500,US GAAP
+SKYD,Skydance,Communication Services,Movies & Entertainment,USA,USA,S&P 500,US GAAP
+SWKS,Skyworks Solutions,Information Technology,Semiconductors,USA,USA,S&P 500,US GAAP
+SJM,J.M. Smucker Company (The),Consumer Staples,Packaged Foods & Meats,USA,USA,S&P 500,US GAAP
+SW,Smurfit Westrock,Materials,Paper & Plastic Packaging Products & Materials,USA,USA,S&P 500,US GAAP
+SNA,Snap-on,Industrials,Industrial Machinery & Supplies & Components,USA,USA,S&P 500,US GAAP
+SOLV,Solventum,Health Care,Health Care Technology,USA,USA,S&P 500,US GAAP
+SO,Southern Company,Utilities,Electric Utilities,USA,USA,S&P 500,US GAAP
+LUV,Southwest Airlines,Industrials,Passenger Airlines,USA,USA,S&P 500,US GAAP
+SWK,Stanley Black & Decker,Industrials,Industrial Machinery & Supplies & Components,USA,USA,S&P 500,US GAAP
+SBUX,Starbucks,Consumer Discretionary,Restaurants,USA,USA,S&P 500,US GAAP
+STT,State Street Corporation,Financials,Asset Management & Custody Banks,USA,USA,S&P 500,US GAAP
+STLD,Steel Dynamics,Materials,Steel,USA,USA,S&P 500,US GAAP
+STE,Steris,Health Care,Health Care Equipment,USA,USA,S&P 500,US GAAP
+SYK,Stryker Corporation,Health Care,Health Care Equipment,USA,USA,S&P 500,US GAAP
+SMCI,Supermicro,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,S&P 500,US GAAP
+SYF,Synchrony Financial,Financials,Consumer Finance,USA,USA,S&P 500,US GAAP
+SNPS,Synopsys,Information Technology,Application Software,USA,USA,S&P 500,US GAAP
+SYY,Sysco,Consumer Staples,Food Distributors,USA,USA,S&P 500,US GAAP
+TMUS,T-Mobile US,Communication Services,Wireless Telecommunication Services,USA,USA,S&P 500,US GAAP
+TROW,T. Rowe Price,Financials,Asset Management & Custody Banks,USA,USA,S&P 500,US GAAP
+TTWO,Take-Two Interactive,Communication Services,Interactive Home Entertainment,USA,USA,S&P 500,US GAAP
+TPR,"Tapestry, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",USA,USA,S&P 500,US GAAP
+TRGP,Targa Resources,Energy,Oil & Gas Storage & Transportation,USA,USA,S&P 500,US GAAP
+TGT,Target Corporation,Consumer Staples,Consumer Staples Merchandise Retail,USA,USA,S&P 500,US GAAP
+TEL,TE Connectivity,Information Technology,Electronic Manufacturing Services,USA,USA,S&P 500,US GAAP
+TDY,Teledyne Technologies,Information Technology,Electronic Equipment & Instruments,USA,USA,S&P 500,US GAAP
+TER,Teradyne,Information Technology,Semiconductor Materials & Equipment,USA,USA,S&P 500,US GAAP
+TSLA,"Tesla, Inc.",Consumer Discretionary,Automobile Manufacturers,USA,USA,S&P 500,US GAAP
+TXN,Texas Instruments,Information Technology,Semiconductors,USA,USA,S&P 500,US GAAP
+TPL,Texas Pacific Land Corporation,Energy,Oil & Gas Exploration & Production,USA,USA,S&P 500,US GAAP
+TXT,Textron,Industrials,Aerospace & Defense,USA,USA,S&P 500,US GAAP
+TMO,Thermo Fisher Scientific,Health Care,Life Sciences Tools & Services,USA,USA,S&P 500,US GAAP
+TJX,TJX Companies,Consumer Discretionary,Apparel Retail,USA,USA,S&P 500,US GAAP
+TKO,TKO Group Holdings,Communication Services,Movies & Entertainment,USA,USA,S&P 500,US GAAP
+TSCO,Tractor Supply,Consumer Discretionary,Other Specialty Retail,USA,USA,S&P 500,US GAAP
+TT,Trane Technologies,Industrials,Building Products,USA,USA,S&P 500,US GAAP
+TDG,TransDigm Group,Industrials,Aerospace & Defense,USA,USA,S&P 500,US GAAP
+TRV,Travelers Companies (The),Financials,Property & Casualty Insurance,USA,USA,S&P 500,US GAAP
+TRMB,Trimble Inc.,Information Technology,Application Software,USA,USA,S&P 500,US GAAP
+TFC,Truist Financial,Financials,Diversified Banks,USA,USA,S&P 500,US GAAP
+TWLO,Twilio,Information Technology,Systems Software,USA,USA,S&P 500,US GAAP
+TYL,Tyler Technologies,Information Technology,Application Software,USA,USA,S&P 500,US GAAP
+TSN,Tyson Foods,Consumer Staples,Packaged Foods & Meats,USA,USA,S&P 500,US GAAP
+USB,U.S. Bancorp,Financials,Diversified Banks,USA,USA,S&P 500,US GAAP
+UBER,Uber,Industrials,Passenger Ground Transportation,USA,USA,S&P 500,US GAAP
+UDR,"UDR, Inc.",Real Estate,Multi-Family Residential REITs,USA,USA,S&P 500,US GAAP
+ULTA,Ulta Beauty,Consumer Discretionary,Other Specialty Retail,USA,USA,S&P 500,US GAAP
+UNP,Union Pacific Corporation,Industrials,Rail Transportation,USA,USA,S&P 500,US GAAP
+UAL,United Airlines Holdings,Industrials,Passenger Airlines,USA,USA,S&P 500,US GAAP
+UPS,United Parcel Service,Industrials,Air Freight & Logistics,USA,USA,S&P 500,US GAAP
+URI,United Rentals,Industrials,Trading Companies & Distributors,USA,USA,S&P 500,US GAAP
+UNH,UnitedHealth Group,Health Care,Managed Health Care,USA,USA,S&P 500,US GAAP
+UHS,Universal Health Services,Health Care,Health Care Facilities,USA,USA,S&P 500,US GAAP
+VLO,Valero Energy,Energy,Oil & Gas Refining & Marketing,USA,USA,S&P 500,US GAAP
+VEEV,Veeva Systems,Health Care,Health Care Technology,USA,USA,S&P 500,US GAAP
+VTR,Ventas,Real Estate,Health Care REITs,USA,USA,S&P 500,US GAAP
+VLTO,Veralto,Industrials,Environmental & Facilities Services,USA,USA,S&P 500,US GAAP
+VRSN,Verisign,Information Technology,Internet Services & Infrastructure,USA,USA,S&P 500,US GAAP
+VRSK,Verisk Analytics,Industrials,Research & Consulting Services,USA,USA,S&P 500,US GAAP
+VZ,Verizon,Communication Services,Integrated Telecommunication Services,USA,USA,S&P 500,US GAAP
+VRTX,Vertex Pharmaceuticals,Health Care,Biotechnology,USA,USA,S&P 500,US GAAP
+VRT,Vertiv,Industrials,Electrical Components & Equipment,USA,USA,S&P 500,US GAAP
+VTRS,Viatris,Health Care,Pharmaceuticals,USA,USA,S&P 500,US GAAP
+VICI,Vici Properties,Real Estate,Hotel & Resort REITs,USA,USA,S&P 500,US GAAP
+V,Visa Inc.,Financials,Transaction & Payment Processing Services,USA,USA,S&P 500,US GAAP
+VST,Vistra Corp.,Utilities,Electric Utilities,USA,USA,S&P 500,US GAAP
+VMRK,Vivmark Residential,Real Estate,Multi-Family Residential REITs,USA,USA,S&P 500,US GAAP
+VMC,Vulcan Materials Company,Materials,Construction Materials,USA,USA,S&P 500,US GAAP
+VYLR,Vylor,Consumer Staples,Agricultural Products & Services,USA,USA,S&P 500,US GAAP
+WRB,W. R. Berkley Corporation,Financials,Property & Casualty Insurance,USA,USA,S&P 500,US GAAP
+GWW,W. W. Grainger,Industrials,Industrial Machinery & Supplies & Components,USA,USA,S&P 500,US GAAP
+WAB,Wabtec,Industrials,Construction Machinery & Heavy Transportation Equipment,USA,USA,S&P 500,US GAAP
+WMT,Walmart,Consumer Staples,Consumer Staples Merchandise Retail,USA,USA,S&P 500,US GAAP
+DIS,Walt Disney Company (The),Communication Services,Movies & Entertainment,USA,USA,S&P 500,US GAAP
+WM,Waste Management,Industrials,Environmental & Facilities Services,USA,USA,S&P 500,US GAAP
+WAT,Waters Corporation,Health Care,Life Sciences Tools & Services,USA,USA,S&P 500,US GAAP
+WEC,WEC Energy Group,Utilities,Electric Utilities,USA,USA,S&P 500,US GAAP
+WFC,Wells Fargo,Financials,Diversified Banks,USA,USA,S&P 500,US GAAP
+WELL,Welltower,Real Estate,Health Care REITs,USA,USA,S&P 500,US GAAP
+WST,West Pharmaceutical Services,Health Care,Health Care Supplies,USA,USA,S&P 500,US GAAP
+WDC,Western Digital,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,S&P 500,US GAAP
+WY,Weyerhaeuser,Real Estate,Timber REITs,USA,USA,S&P 500,US GAAP
+WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,Homefurnishing Retail,USA,USA,S&P 500,US GAAP
+WMB,Williams Companies,Energy,Oil & Gas Storage & Transportation,USA,USA,S&P 500,US GAAP
+WTW,Willis Towers Watson,Financials,Insurance Brokers,USA,USA,S&P 500,US GAAP
+WDAY,"Workday, Inc.",Information Technology,Application Software,USA,USA,S&P 500,US GAAP
+WYNN,Wynn Resorts,Consumer Discretionary,Casinos & Gaming,USA,USA,S&P 500,US GAAP
+XEL,Xcel Energy,Utilities,Multi-Utilities,USA,USA,S&P 500,US GAAP
+XYL,Xylem Inc.,Industrials,Industrial Machinery & Supplies & Components,USA,USA,S&P 500,US GAAP
+YUM,Yum! Brands,Consumer Discretionary,Restaurants,USA,USA,S&P 500,US GAAP
+ZBRA,Zebra Technologies,Information Technology,Electronic Equipment & Instruments,USA,USA,S&P 500,US GAAP
+ZBH,Zimmer Biomet,Health Care,Health Care Equipment,USA,USA,S&P 500,US GAAP
+ZTS,Zoetis,Health Care,Pharmaceuticals,USA,USA,S&P 500,US GAAP

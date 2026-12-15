@@ -23,7 +23,7 @@ Resultat skrives til `docs/data.json` og `docs/screener.csv`.
 
 ## Eget univers
 
-Legg en CSV eller Excel-fil med kolonnene `Ticker`, `Selskapsnavn`, `Sektor` (og gjerne `Industri`) i `data/` og bytt filen i workflowen med `--universe data/min_fil.xlsx`. Standard er S&P 500 (`data/universe.csv`). Ticker skrives i Yahoo-format (for eksempel `BRK-B`, `EQNR.OL`).
+Legg en CSV eller Excel-fil med kolonnene `Ticker`, `Selskapsnavn`, `Sektor` (og gjerne `Industri`) i `data/` og bytt filen i workflowen med `--universe data/min_fil.xlsx`. Standard er S&P 500 og store europeiske indekser (`data/universe.csv`), bygget av `python -m screener.universe` (USA fra `data/universe_usa.csv`, Europa fra Wikipedia). Regioner: USA, Norden, Europa. Bruk `--region Norden` for et utvalg. Ticker skrives i Yahoo-format (for eksempel `BRK-B`, `EQNR.OL`).
 
 ## Begrensninger
 

@@ -23,7 +23,7 @@ def main():
     snaps = load_snapshots()
     base = {"oppdatert": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "antall_lister": len(snaps), "status": "venter",
-            "metode": "Hver søndag lagres listen over selskaper som består trinn 2. Strategien kjøper like store andeler "
+            "metode": "Hver søndag lagres listen over amerikanske selskaper som består trinn 2. Strategien kjøper like store andeler "
                       "ved første handelsdag etter at listen ble publisert og bytter til ny liste neste uke. "
                       "Avkastning inkluderer utbytte. Ingen transaksjonskostnader eller skatt."}
     if not snaps:

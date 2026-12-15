@@ -31,7 +31,8 @@ def fetch_frames(ticker):
 def main():
     data = json.loads((ROOT / "docs" / "data.json").read_text(encoding="utf-8"))
     # Bare selskaper der regnskaps og handelsvaluta er like, så kurs og regnskap kan sammenlignes direkte
-    tickers = [r["ticker"] for r in data["rader"] if r.get("status") == "OK" and r.get("fx") == 1.0]
+    tickers = [r["ticker"] for r in data["rader"] if r.get("status") == "OK" and r.get("fx") == 1.0
+               and (r.get("region") or "USA") == "USA"]
     print(f"Univers: {len(tickers)} selskaper", flush=True)
 
     frames = {}

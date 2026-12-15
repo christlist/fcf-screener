@@ -1,504 +1,1242 @@
-Ticker,Selskapsnavn,Sektor,Industri
-MMM,3M,Industrials,Industrial Conglomerates
-AOS,A. O. Smith,Industrials,Building Products
-ABT,Abbott Laboratories,Health Care,Health Care Equipment
-ABBV,AbbVie,Health Care,Biotechnology
-ACN,Accenture,Information Technology,IT Consulting & Other Services
-ADBE,Adobe Inc.,Information Technology,Application Software
-AMD,Advanced Micro Devices,Information Technology,Semiconductors
-AFL,Aflac,Financials,Life & Health Insurance
-A,Agilent Technologies,Health Care,Life Sciences Tools & Services
-APD,Air Products,Materials,Industrial Gases
-ABNB,Airbnb,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
-AKAM,Akamai Technologies,Information Technology,Internet Services & Infrastructure
-ALB,Albemarle Corporation,Materials,Specialty Chemicals
-ARE,Alexandria Real Estate Equities,Real Estate,Office REITs
-ALGN,Align Technology,Health Care,Health Care Supplies
-ALLE,Allegion,Industrials,Building Products
-LNT,Alliant Energy,Utilities,Electric Utilities
-ALL,Allstate,Financials,Property & Casualty Insurance
-GOOGL,Alphabet Inc. (Class A),Communication Services,Interactive Media & Services
-GOOG,Alphabet Inc. (Class C),Communication Services,Interactive Media & Services
-MO,Altria,Consumer Staples,Tobacco
-AMZN,Amazon,Consumer Discretionary,Broadline Retail
-AMCR,Amcor,Materials,Paper & Plastic Packaging Products & Materials
-AEE,Ameren,Utilities,Multi-Utilities
-AEP,American Electric Power,Utilities,Electric Utilities
-AXP,American Express,Financials,Consumer Finance
-AIG,American International Group,Financials,Multi-line Insurance
-AMT,American Tower,Real Estate,Telecom Tower REITs
-AWK,American Water Works,Utilities,Water Utilities
-AMP,Ameriprise Financial,Financials,Asset Management & Custody Banks
-AME,Ametek,Industrials,Electrical Components & Equipment
-AMGN,Amgen,Health Care,Biotechnology
-APH,Amphenol,Information Technology,Electronic Components
-ADI,Analog Devices,Information Technology,Semiconductors
-AON,Aon plc,Financials,Insurance Brokers
-APA,APA Corporation,Energy,Oil & Gas Exploration & Production
-APO,Apollo Global Management,Financials,Asset Management & Custody Banks
-AAPL,Apple Inc.,Information Technology,"Technology Hardware, Storage & Peripherals"
-AMAT,Applied Materials,Information Technology,Semiconductor Materials & Equipment
-APP,AppLovin,Communication Services,Advertising
-APTV,Aptiv,Consumer Discretionary,Automotive Parts & Equipment
-ACGL,Arch Capital Group,Financials,Property & Casualty Insurance
-ADM,Archer Daniels Midland,Consumer Staples,Agricultural Products & Services
-ARES,Ares Management,Financials,Asset Management & Custody Banks
-ANET,Arista Networks,Information Technology,Communications Equipment
-AJG,Arthur J. Gallagher & Co.,Financials,Insurance Brokers
-AIZ,Assurant,Financials,Multi-line Insurance
-T,AT&T,Communication Services,Integrated Telecommunication Services
-ATO,Atmos Energy,Utilities,Gas Utilities
-ADSK,Autodesk,Information Technology,Application Software
-ADP,Automatic Data Processing,Industrials,Human Resource & Employment Services
-AZO,AutoZone,Consumer Discretionary,Automotive Retail
-AVY,Avery Dennison,Materials,Paper & Plastic Packaging Products & Materials
-AXON,Axon Enterprise,Industrials,Aerospace & Defense
-BKR,Baker Hughes,Energy,Oil & Gas Equipment & Services
-BALL,Ball Corporation,Materials,"Metal, Glass & Plastic Containers"
-BAC,Bank of America,Financials,Diversified Banks
-BAX,Baxter International,Health Care,Health Care Equipment
-BDX,Becton Dickinson,Health Care,Health Care Equipment
-BRK-B,Berkshire Hathaway,Financials,Multi-Sector Holdings
-BBY,Best Buy,Consumer Discretionary,Computer & Electronics Retail
-BIIB,Biogen,Health Care,Biotechnology
-BLK,BlackRock,Financials,Asset Management & Custody Banks
-BX,Blackstone Inc.,Financials,Asset Management & Custody Banks
-XYZ,"Block, Inc.",Financials,Transaction & Payment Processing Services
-BE,Bloom Energy,Industrials,Electrical Components & Equipment
-BNY,BNY Mellon,Financials,Asset Management & Custody Banks
-BA,Boeing,Industrials,Aerospace & Defense
-BKNG,Booking Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
-BSX,Boston Scientific,Health Care,Health Care Equipment
-BMY,Bristol Myers Squibb,Health Care,Pharmaceuticals
-AVGO,Broadcom,Information Technology,Semiconductors
-BR,Broadridge Financial Solutions,Industrials,Data Processing & Outsourced Services
-BRO,Brown & Brown,Financials,Insurance Brokers
-BF-B,Brown–Forman,Consumer Staples,Distillers & Vintners
-BG,Bunge Global,Consumer Staples,Agricultural Products & Services
-BXP,"BXP, Inc.",Real Estate,Office REITs
-CHRW,C.H. Robinson,Industrials,Air Freight & Logistics
-CDNS,Cadence Design Systems,Information Technology,Application Software
-CPT,Camden Property Trust,Real Estate,Multi-Family Residential REITs
-COF,Capital One,Financials,Consumer Finance
-CAH,Cardinal Health,Health Care,Health Care Distributors
-CCL,Carnival Corporation,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
-CARR,Carrier Global,Industrials,Building Products
-CVNA,Carvana,Consumer Discretionary,Automotive Retail
-CASY,Casey's,Consumer Staples,Food Retail
-CAT,Caterpillar Inc.,Industrials,Construction Machinery & Heavy Transportation Equipment
-CBOE,Cboe Global Markets,Financials,Financial Exchanges & Data
-CBRE,CBRE Group,Real Estate,Real Estate Services
-CDW,CDW Corporation,Information Technology,Technology Distributors
-COR,Cencora,Health Care,Health Care Distributors
-CNC,Centene Corporation,Health Care,Managed Health Care
-CNP,CenterPoint Energy,Utilities,Multi-Utilities
-CF,CF Industries,Materials,Fertilizers & Agricultural Chemicals
-CRL,Charles River Laboratories,Health Care,Life Sciences Tools & Services
-SCHW,Charles Schwab Corporation,Financials,Investment Banking & Brokerage
-CHTR,Charter Communications,Communication Services,Cable & Satellite
-CVX,Chevron Corporation,Energy,Integrated Oil & Gas
-CMG,Chipotle Mexican Grill,Consumer Discretionary,Restaurants
-CB,Chubb Limited,Financials,Property & Casualty Insurance
-CHD,Church & Dwight,Consumer Staples,Household Products
-CIEN,Ciena,Information Technology,Communications Equipment
-CI,Cigna,Health Care,Health Care Services
-CINF,Cincinnati Financial,Financials,Property & Casualty Insurance
-CTAS,Cintas,Industrials,Diversified Support Services
-CSCO,Cisco,Information Technology,Communications Equipment
-C,Citigroup,Financials,Diversified Banks
-CFG,Citizens Financial Group,Financials,Regional Banks
-CLX,Clorox,Consumer Staples,Household Products
-CME,CME Group,Financials,Financial Exchanges & Data
-CMS,CMS Energy,Utilities,Multi-Utilities
-KO,Coca-Cola Company (The),Consumer Staples,Soft Drinks & Non-alcoholic Beverages
-CTSH,Cognizant,Information Technology,IT Consulting & Other Services
-COHR,Coherent Corp.,Information Technology,Electronic Components
-COIN,Coinbase,Financials,Financial Exchanges & Data
-CL,Colgate-Palmolive,Consumer Staples,Household Products
-CMCSA,Comcast,Communication Services,Cable & Satellite
-FIX,Comfort Systems USA,Industrials,Construction & Engineering
-COP,ConocoPhillips,Energy,Oil & Gas Exploration & Production
-ED,Consolidated Edison,Utilities,Multi-Utilities
-STZ,Constellation Brands,Consumer Staples,Distillers & Vintners
-CEG,Constellation Energy,Utilities,Electric Utilities
-COO,Cooper Companies (The),Health Care,Health Care Supplies
-CPRT,Copart,Industrials,Diversified Support Services
-GLW,Corning Inc.,Information Technology,Electronic Components
-CPAY,Corpay,Financials,Transaction & Payment Processing Services
-CSGP,CoStar Group,Real Estate,Real Estate Services
-COST,Costco,Consumer Staples,Consumer Staples Merchandise Retail
-CRH,CRH plc,Materials,Construction Materials
-CRWD,CrowdStrike,Information Technology,Systems Software
-CCI,Crown Castle,Real Estate,Telecom Tower REITs
-CSX,CSX Corporation,Industrials,Rail Transportation
-CMI,Cummins,Industrials,Construction Machinery & Heavy Transportation Equipment
-CVS,CVS Health,Health Care,Health Care Services
-DHR,Danaher Corporation,Health Care,Life Sciences Tools & Services
-DRI,Darden Restaurants,Consumer Discretionary,Restaurants
-DDOG,Datadog,Information Technology,Application Software
-DVA,DaVita,Health Care,Health Care Services
-DECK,Deckers Brands,Consumer Discretionary,Footwear
-DE,Deere & Company,Industrials,Agricultural & Farm Machinery
-DELL,Dell Technologies,Information Technology,"Technology Hardware, Storage & Peripherals"
-DAL,Delta Air Lines,Industrials,Passenger Airlines
-DVN,Devon Energy,Energy,Oil & Gas Exploration & Production
-DXCM,Dexcom,Health Care,Health Care Equipment
-FANG,Diamondback Energy,Energy,Oil & Gas Exploration & Production
-DLR,Digital Realty,Real Estate,Data Center REITs
-DG,Dollar General,Consumer Staples,Consumer Staples Merchandise Retail
-DLTR,Dollar Tree,Consumer Staples,Consumer Staples Merchandise Retail
-D,Dominion Energy,Utilities,Multi-Utilities
-DPZ,Domino's,Consumer Discretionary,Restaurants
-DASH,DoorDash,Consumer Discretionary,Specialized Consumer Services
-DOV,Dover Corporation,Industrials,Industrial Machinery & Supplies & Components
-DOW,Dow Inc.,Materials,Commodity Chemicals
-DHI,D. R. Horton,Consumer Discretionary,Homebuilding
-DTE,DTE Energy,Utilities,Multi-Utilities
-DUK,Duke Energy,Utilities,Electric Utilities
-DD,DuPont,Industrials,Industrial Conglomerates
-ETN,Eaton Corporation,Industrials,Electrical Components & Equipment
-EBAY,eBay Inc.,Consumer Discretionary,Broadline Retail
-ECHO,EchoStar,Communication Services,Wireless Telecommunication Services
-ECL,Ecolab,Materials,Specialty Chemicals
-EIX,Edison International,Utilities,Electric Utilities
-EW,Edwards Lifesciences,Health Care,Health Care Equipment
-ELV,Elevance Health,Health Care,Managed Health Care
-EME,Emcor,Industrials,Construction & Engineering
-EMR,Emerson Electric,Industrials,Electrical Components & Equipment
-ETR,Entergy,Utilities,Electric Utilities
-EOG,EOG Resources,Energy,Oil & Gas Exploration & Production
-EQT,EQT Corporation,Energy,Oil & Gas Exploration & Production
-EFX,Equifax,Industrials,Research & Consulting Services
-EQIX,Equinix,Real Estate,Data Center REITs
-ERIE,Erie Indemnity,Financials,Insurance Brokers
-ESS,Essex Property Trust,Real Estate,Multi-Family Residential REITs
-EL,Estée Lauder Companies (The),Consumer Staples,Personal Care Products
-EG,Everest Group,Financials,Reinsurance
-EVRG,Evergy,Utilities,Electric Utilities
-P,Everpure,Information Technology,"Technology Hardware, Storage & Peripherals"
-ES,Eversource Energy,Utilities,Electric Utilities
-EXC,Exelon,Utilities,Electric Utilities
-EXE,Expand Energy,Energy,Oil & Gas Exploration & Production
-EXPE,Expedia Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
-EXPD,Expeditors International,Industrials,Air Freight & Logistics
-EXR,Extra Space Storage,Real Estate,Self-Storage REITs
-XOM,ExxonMobil,Energy,Integrated Oil & Gas
-FFIV,"F5, Inc.",Information Technology,Communications Equipment
-FDS,FactSet,Financials,Financial Exchanges & Data
-FICO,Fair Isaac,Information Technology,Application Software
-FAST,Fastenal,Industrials,Trading Companies & Distributors
-FRT,Federal Realty Investment Trust,Real Estate,Retail REITs
-FDX,FedEx,Industrials,Air Freight & Logistics
-FDXF,FedEx Freight,Industrials,Cargo Ground Transportation
-FERG,Ferguson Enterprises,Industrials,Trading Companies & Distributors
-FIS,Fidelity National Information Services,Financials,Transaction & Payment Processing Services
-FITB,Fifth Third Bancorp,Financials,Regional Banks
-FSLR,First Solar,Information Technology,Semiconductors
-FE,FirstEnergy,Utilities,Electric Utilities
-FISV,Fiserv,Financials,Transaction & Payment Processing Services
-FLEX,Flex Ltd.,Information Technology,Electronic Manufacturing Services
-F,Ford Motor Company,Consumer Discretionary,Automobile Manufacturers
-FTNT,Fortinet,Information Technology,Systems Software
-FTV,Fortive,Industrials,Industrial Machinery & Supplies & Components
-FOXA,Fox Corporation (Class A),Communication Services,Broadcasting
-FOX,Fox Corporation (Class B),Communication Services,Broadcasting
-BEN,Franklin Resources,Financials,Asset Management & Custody Banks
-FCX,Freeport-McMoRan,Materials,Copper
-GRMN,Garmin,Consumer Discretionary,Consumer Electronics
-IT,Gartner,Information Technology,IT Consulting & Other Services
-GE,GE Aerospace,Industrials,Aerospace & Defense
-GEHC,GE HealthCare,Health Care,Health Care Equipment
-GEV,GE Vernova,Industrials,Heavy Electrical Equipment
-GEN,Gen Digital,Information Technology,Systems Software
-GNRC,Generac,Industrials,Heavy Electrical Equipment
-GD,General Dynamics,Industrials,Aerospace & Defense
-GIS,General Mills,Consumer Staples,Packaged Foods & Meats
-GM,General Motors,Consumer Discretionary,Automobile Manufacturers
-GPC,Genuine Parts Company,Consumer Discretionary,Distributors
-GILD,Gilead Sciences,Health Care,Biotechnology
-GPN,Global Payments,Financials,Transaction & Payment Processing Services
-GL,Globe Life,Financials,Life & Health Insurance
-GDDY,GoDaddy,Information Technology,Internet Services & Infrastructure
-GS,Goldman Sachs,Financials,Investment Banking & Brokerage
-HAL,Halliburton,Energy,Oil & Gas Equipment & Services
-HIG,Hartford (The),Financials,Property & Casualty Insurance
-HAS,Hasbro,Consumer Discretionary,Leisure Products
-HCA,HCA Healthcare,Health Care,Health Care Facilities
-DOC,Healthpeak Properties,Real Estate,Health Care REITs
-HSIC,Henry Schein,Health Care,Health Care Distributors
-HSY,Hershey Company (The),Consumer Staples,Packaged Foods & Meats
-HPE,Hewlett Packard Enterprise,Information Technology,"Technology Hardware, Storage & Peripherals"
-HLT,Hilton Worldwide,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
-HD,Home Depot (The),Consumer Discretionary,Home Improvement Retail
-HONA,Honeywell Aerospace,Industrials,Aerospace & Defense
-HON,Honeywell Technologies,Industrials,Industrial Conglomerates
-HRL,Hormel Foods,Consumer Staples,Packaged Foods & Meats
-HST,Host Hotels & Resorts,Real Estate,Hotel & Resort REITs
-HWM,Howmet Aerospace,Industrials,Aerospace & Defense
-HPQ,HP Inc.,Information Technology,"Technology Hardware, Storage & Peripherals"
-HUBB,Hubbell Incorporated,Industrials,Industrial Machinery & Supplies & Components
-HUM,Humana,Health Care,Managed Health Care
-HBAN,Huntington Bancshares,Financials,Regional Banks
-HII,Huntington Ingalls Industries,Industrials,Aerospace & Defense
-IBM,IBM,Information Technology,IT Consulting & Other Services
-IEX,IDEX Corporation,Industrials,Industrial Machinery & Supplies & Components
-IDXX,Idexx Laboratories,Health Care,Health Care Equipment
-ITW,Illinois Tool Works,Industrials,Industrial Machinery & Supplies & Components
-ILMN,"Illumina, Inc.",Health Care,Life Sciences Tools & Services
-INCY,Incyte,Health Care,Biotechnology
-IR,Ingersoll Rand,Industrials,Industrial Machinery & Supplies & Components
-PODD,Insulet Corporation,Health Care,Health Care Equipment
-INTC,Intel,Information Technology,Semiconductors
-IBKR,Interactive Brokers,Financials,Investment Banking & Brokerage
-ICE,Intercontinental Exchange,Financials,Financial Exchanges & Data
-IFF,International Flavors & Fragrances,Materials,Specialty Chemicals
-IP,International Paper,Materials,Paper & Plastic Packaging Products & Materials
-INTU,Intuit,Information Technology,Application Software
-ISRG,Intuitive Surgical,Health Care,Health Care Equipment
-IVZ,Invesco,Financials,Asset Management & Custody Banks
-INVH,Invitation Homes,Real Estate,Single-Family Residential REITs
-IQV,IQVIA,Health Care,Life Sciences Tools & Services
-IRM,Iron Mountain,Real Estate,Other Specialized REITs
-JBHT,J.B. Hunt,Industrials,Cargo Ground Transportation
-JBL,Jabil,Information Technology,Electronic Manufacturing Services
-JKHY,Jack Henry & Associates,Financials,Transaction & Payment Processing Services
-J,Jacobs Solutions,Industrials,Construction & Engineering
-JNJ,Johnson & Johnson,Health Care,Pharmaceuticals
-JCI,Johnson Controls,Industrials,Building Products
-JPM,JPMorgan Chase,Financials,Diversified Banks
-KDP,Keurig Dr Pepper,Consumer Staples,Soft Drinks & Non-alcoholic Beverages
-KEY,KeyCorp,Financials,Regional Banks
-KEYS,Keysight Technologies,Information Technology,Electronic Equipment & Instruments
-KMB,Kimberly-Clark,Consumer Staples,Household Products
-KIM,Kimco Realty,Real Estate,Retail REITs
-KMI,Kinder Morgan,Energy,Oil & Gas Storage & Transportation
-KKR,KKR & Co.,Financials,Asset Management & Custody Banks
-KLAC,KLA Corporation,Information Technology,Semiconductor Materials & Equipment
-KHC,Kraft Heinz,Consumer Staples,Packaged Foods & Meats
-KR,Kroger,Consumer Staples,Food Retail
-LHX,L3Harris,Industrials,Aerospace & Defense
-LH,Labcorp,Health Care,Health Care Services
-LRCX,Lam Research,Information Technology,Semiconductor Materials & Equipment
-LVS,Las Vegas Sands,Consumer Discretionary,Casinos & Gaming
-LDOS,Leidos,Industrials,Diversified Support Services
-LEN,Lennar,Consumer Discretionary,Homebuilding
-LII,Lennox International,Industrials,Building Products
-LLY,Lilly (Eli),Health Care,Pharmaceuticals
-LIN,Linde plc,Materials,Industrial Gases
-LYV,Live Nation Entertainment,Communication Services,Movies & Entertainment
-LMT,Lockheed Martin,Industrials,Aerospace & Defense
-L,Loews Corporation,Financials,Multi-line Insurance
-LOW,Lowe's,Consumer Discretionary,Home Improvement Retail
-LULU,Lululemon Athletica,Consumer Discretionary,"Apparel, Accessories & Luxury Goods"
-LITE,Lumentum,Information Technology,Communications Equipment
-LYB,LyondellBasell,Materials,Specialty Chemicals
-MTB,M&T Bank,Financials,Regional Banks
-MPC,Marathon Petroleum,Energy,Oil & Gas Refining & Marketing
-MAR,Marriott International,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
-MRSH,Marsh McLennan,Financials,Insurance Brokers
-MLM,Martin Marietta Materials,Materials,Construction Materials
-MRVL,Marvell Technology,Information Technology,Semiconductors
-MAS,Masco,Industrials,Building Products
-MA,Mastercard,Financials,Transaction & Payment Processing Services
-MKC,McCormick & Company,Consumer Staples,Packaged Foods & Meats
-MCD,McDonald's,Consumer Discretionary,Restaurants
-MCK,McKesson,Health Care,Health Care Distributors
-MDT,Medtronic,Health Care,Health Care Equipment
-MRK,Merck & Co.,Health Care,Pharmaceuticals
-META,Meta Platforms,Communication Services,Interactive Media & Services
-MET,MetLife,Financials,Life & Health Insurance
-MTD,Mettler Toledo,Health Care,Life Sciences Tools & Services
-MGM,MGM Resorts,Consumer Discretionary,Casinos & Gaming
-MCHP,Microchip Technology,Information Technology,Semiconductors
-MU,Micron Technology,Information Technology,Semiconductors
-MSFT,Microsoft,Information Technology,Systems Software
-MAA,Mid-America Apartment Communities,Real Estate,Multi-Family Residential REITs
-MRNA,Moderna,Health Care,Biotechnology
-MDLZ,Mondelez International,Consumer Staples,Packaged Foods & Meats
-MPWR,Monolithic Power Systems,Information Technology,Semiconductors
-MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages
-MCO,Moody's Corporation,Financials,Financial Exchanges & Data
-MS,Morgan Stanley,Financials,Investment Banking & Brokerage
-MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals
-MSI,Motorola Solutions,Information Technology,Communications Equipment
-MSCI,MSCI,Financials,Financial Exchanges & Data
-NDAQ,"Nasdaq, Inc.",Financials,Financial Exchanges & Data
-NTAP,NetApp,Information Technology,"Technology Hardware, Storage & Peripherals"
-NFLX,Netflix,Communication Services,Movies & Entertainment
-NEM,Newmont,Materials,Gold
-NWSA,News Corp (Class A),Communication Services,Publishing
-NWS,News Corp (Class B),Communication Services,Publishing
-NEE,NextEra Energy,Utilities,Multi-Utilities
-NKE,"Nike, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods"
-NI,NiSource,Utilities,Multi-Utilities
-NDSN,Nordson Corporation,Industrials,Industrial Machinery & Supplies & Components
-NSC,Norfolk Southern,Industrials,Rail Transportation
-NTRS,Northern Trust,Financials,Asset Management & Custody Banks
-NOC,Northrop Grumman,Industrials,Aerospace & Defense
-NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
-NRG,NRG Energy,Utilities,Independent Power Producers & Energy Traders
-NUE,Nucor,Materials,Steel
-NVDA,Nvidia,Information Technology,Semiconductors
-NVR,"NVR, Inc.",Consumer Discretionary,Homebuilding
-NXPI,NXP Semiconductors,Information Technology,Semiconductors
-ORLY,O'Reilly Automotive,Consumer Discretionary,Automotive Retail
-OXY,Occidental Petroleum,Energy,Oil & Gas Exploration & Production
-OKTA,"Okta, Inc.",Information Technology,Application Software
-ODFL,Old Dominion,Industrials,Cargo Ground Transportation
-OMC,Omnicom Group,Communication Services,Advertising
-ON,ON Semiconductor,Information Technology,Semiconductors
-OKE,Oneok,Energy,Oil & Gas Storage & Transportation
-ORCL,Oracle Corporation,Information Technology,Application Software
-OTIS,Otis Worldwide,Industrials,Industrial Machinery & Supplies & Components
-PCAR,Paccar,Industrials,Construction Machinery & Heavy Transportation Equipment
-PKG,Packaging Corporation of America,Materials,Paper & Plastic Packaging Products & Materials
-PLTR,Palantir Technologies,Information Technology,Application Software
-PANW,Palo Alto Networks,Information Technology,Systems Software
-PH,Parker Hannifin,Industrials,Industrial Machinery & Supplies & Components
-PAYX,Paychex,Industrials,Human Resource & Employment Services
-PYPL,PayPal,Financials,Transaction & Payment Processing Services
-PNR,Pentair,Industrials,Industrial Machinery & Supplies & Components
-PEP,PepsiCo,Consumer Staples,Soft Drinks & Non-alcoholic Beverages
-PFE,Pfizer,Health Care,Pharmaceuticals
-PCG,PG&E Corporation,Utilities,Multi-Utilities
-PM,Philip Morris International,Consumer Staples,Tobacco
-PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing
-PNW,Pinnacle West Capital,Utilities,Multi-Utilities
-PNC,PNC Financial Services,Financials,Diversified Banks
-PPG,PPG Industries,Materials,Specialty Chemicals
-PPL,PPL Corporation,Utilities,Electric Utilities
-PFG,Principal Financial Group,Financials,Life & Health Insurance
-PG,Procter & Gamble,Consumer Staples,Personal Care Products
-PGR,Progressive Corporation,Financials,Property & Casualty Insurance
-PLD,Prologis,Real Estate,Industrial REITs
-PRU,Prudential Financial,Financials,Life & Health Insurance
-PTC,PTC Inc.,Information Technology,Application Software
-PEG,Public Service Enterprise Group,Utilities,Electric Utilities
-PSA,Public Storage,Real Estate,Self-Storage REITs
-PHM,PulteGroup,Consumer Discretionary,Homebuilding
-Q,Qnity Electronics,Information Technology,Semiconductor Materials & Equipment
-QCOM,Qualcomm,Information Technology,Semiconductors
-PWR,Quanta Services,Industrials,Construction & Engineering
-DGX,Quest Diagnostics,Health Care,Health Care Services
-RL,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods"
-RJF,Raymond James Financial,Financials,Investment Banking & Brokerage
-RDDT,Reddit,Communication Services,Interactive Media & Services
-O,Realty Income,Real Estate,Retail REITs
-REG,Regency Centers,Real Estate,Retail REITs
-REGN,Regeneron Pharmaceuticals,Health Care,Biotechnology
-RF,Regions Financial Corporation,Financials,Regional Banks
-RSG,Republic Services,Industrials,Environmental & Facilities Services
-RMD,ResMed,Health Care,Health Care Equipment
-RVTY,Revvity,Health Care,Health Care Equipment
-HOOD,Robinhood Markets,Financials,Investment Banking & Brokerage
-RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance
-ROK,Rockwell Automation,Industrials,Electrical Components & Equipment
-ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services
-ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments
-ROST,Ross Stores,Consumer Discretionary,Apparel Retail
-RCL,Royal Caribbean Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines"
-RTX,RTX Corporation,Industrials,Aerospace & Defense
-SPGI,S&P Global,Financials,Financial Exchanges & Data
-CRM,Salesforce,Information Technology,Application Software
-SNDK,Sandisk,Information Technology,"Technology Hardware, Storage & Peripherals"
-SBAC,SBA Communications,Real Estate,Telecom Tower REITs
-SLB,Schlumberger,Energy,Oil & Gas Equipment & Services
-STX,Seagate Technology,Information Technology,"Technology Hardware, Storage & Peripherals"
-SRE,Sempra,Utilities,Multi-Utilities
-NOW,ServiceNow,Information Technology,Systems Software
-SN,SharkNinja,Consumer Discretionary,Household Appliances
-SHW,Sherwin-Williams,Materials,Specialty Chemicals
-SPG,Simon Property Group,Real Estate,Retail REITs
-SKYD,Skydance,Communication Services,Movies & Entertainment
-SWKS,Skyworks Solutions,Information Technology,Semiconductors
-SJM,J.M. Smucker Company (The),Consumer Staples,Packaged Foods & Meats
-SW,Smurfit Westrock,Materials,Paper & Plastic Packaging Products & Materials
-SNA,Snap-on,Industrials,Industrial Machinery & Supplies & Components
-SOLV,Solventum,Health Care,Health Care Technology
-SO,Southern Company,Utilities,Electric Utilities
-LUV,Southwest Airlines,Industrials,Passenger Airlines
-SWK,Stanley Black & Decker,Industrials,Industrial Machinery & Supplies & Components
-SBUX,Starbucks,Consumer Discretionary,Restaurants
-STT,State Street Corporation,Financials,Asset Management & Custody Banks
-STLD,Steel Dynamics,Materials,Steel
-STE,Steris,Health Care,Health Care Equipment
-SYK,Stryker Corporation,Health Care,Health Care Equipment
-SMCI,Supermicro,Information Technology,"Technology Hardware, Storage & Peripherals"
-SYF,Synchrony Financial,Financials,Consumer Finance
-SNPS,Synopsys,Information Technology,Application Software
-SYY,Sysco,Consumer Staples,Food Distributors
-TMUS,T-Mobile US,Communication Services,Wireless Telecommunication Services
-TROW,T. Rowe Price,Financials,Asset Management & Custody Banks
-TTWO,Take-Two Interactive,Communication Services,Interactive Home Entertainment
-TPR,"Tapestry, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods"
-TRGP,Targa Resources,Energy,Oil & Gas Storage & Transportation
-TGT,Target Corporation,Consumer Staples,Consumer Staples Merchandise Retail
-TEL,TE Connectivity,Information Technology,Electronic Manufacturing Services
-TDY,Teledyne Technologies,Information Technology,Electronic Equipment & Instruments
-TER,Teradyne,Information Technology,Semiconductor Materials & Equipment
-TSLA,"Tesla, Inc.",Consumer Discretionary,Automobile Manufacturers
-TXN,Texas Instruments,Information Technology,Semiconductors
-TPL,Texas Pacific Land Corporation,Energy,Oil & Gas Exploration & Production
-TXT,Textron,Industrials,Aerospace & Defense
-TMO,Thermo Fisher Scientific,Health Care,Life Sciences Tools & Services
-TJX,TJX Companies,Consumer Discretionary,Apparel Retail
-TKO,TKO Group Holdings,Communication Services,Movies & Entertainment
-TSCO,Tractor Supply,Consumer Discretionary,Other Specialty Retail
-TT,Trane Technologies,Industrials,Building Products
-TDG,TransDigm Group,Industrials,Aerospace & Defense
-TRV,Travelers Companies (The),Financials,Property & Casualty Insurance
-TRMB,Trimble Inc.,Information Technology,Application Software
-TFC,Truist Financial,Financials,Diversified Banks
-TWLO,Twilio,Information Technology,Systems Software
-TYL,Tyler Technologies,Information Technology,Application Software
-TSN,Tyson Foods,Consumer Staples,Packaged Foods & Meats
-USB,U.S. Bancorp,Financials,Diversified Banks
-UBER,Uber,Industrials,Passenger Ground Transportation
-UDR,"UDR, Inc.",Real Estate,Multi-Family Residential REITs
-ULTA,Ulta Beauty,Consumer Discretionary,Other Specialty Retail
-UNP,Union Pacific Corporation,Industrials,Rail Transportation
-UAL,United Airlines Holdings,Industrials,Passenger Airlines
-UPS,United Parcel Service,Industrials,Air Freight & Logistics
-URI,United Rentals,Industrials,Trading Companies & Distributors
-UNH,UnitedHealth Group,Health Care,Managed Health Care
-UHS,Universal Health Services,Health Care,Health Care Facilities
-VLO,Valero Energy,Energy,Oil & Gas Refining & Marketing
-VEEV,Veeva Systems,Health Care,Health Care Technology
-VTR,Ventas,Real Estate,Health Care REITs
-VLTO,Veralto,Industrials,Environmental & Facilities Services
-VRSN,Verisign,Information Technology,Internet Services & Infrastructure
-VRSK,Verisk Analytics,Industrials,Research & Consulting Services
-VZ,Verizon,Communication Services,Integrated Telecommunication Services
-VRTX,Vertex Pharmaceuticals,Health Care,Biotechnology
-VRT,Vertiv,Industrials,Electrical Components & Equipment
-VTRS,Viatris,Health Care,Pharmaceuticals
-VICI,Vici Properties,Real Estate,Hotel & Resort REITs
-V,Visa Inc.,Financials,Transaction & Payment Processing Services
-VST,Vistra Corp.,Utilities,Electric Utilities
-VMRK,Vivmark Residential,Real Estate,Multi-Family Residential REITs
-VMC,Vulcan Materials Company,Materials,Construction Materials
-VYLR,Vylor,Consumer Staples,Agricultural Products & Services
-WRB,W. R. Berkley Corporation,Financials,Property & Casualty Insurance
-GWW,W. W. Grainger,Industrials,Industrial Machinery & Supplies & Components
-WAB,Wabtec,Industrials,Construction Machinery & Heavy Transportation Equipment
-WMT,Walmart,Consumer Staples,Consumer Staples Merchandise Retail
-DIS,Walt Disney Company (The),Communication Services,Movies & Entertainment
-WM,Waste Management,Industrials,Environmental & Facilities Services
-WAT,Waters Corporation,Health Care,Life Sciences Tools & Services
-WEC,WEC Energy Group,Utilities,Electric Utilities
-WFC,Wells Fargo,Financials,Diversified Banks
-WELL,Welltower,Real Estate,Health Care REITs
-WST,West Pharmaceutical Services,Health Care,Health Care Supplies
-WDC,Western Digital,Information Technology,"Technology Hardware, Storage & Peripherals"
-WY,Weyerhaeuser,Real Estate,Timber REITs
-WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,Homefurnishing Retail
-WMB,Williams Companies,Energy,Oil & Gas Storage & Transportation
-WTW,Willis Towers Watson,Financials,Insurance Brokers
-WDAY,"Workday, Inc.",Information Technology,Application Software
-WYNN,Wynn Resorts,Consumer Discretionary,Casinos & Gaming
-XEL,Xcel Energy,Utilities,Multi-Utilities
-XYL,Xylem Inc.,Industrials,Industrial Machinery & Supplies & Components
-YUM,Yum! Brands,Consumer Discretionary,Restaurants
-ZBRA,Zebra Technologies,Information Technology,Electronic Equipment & Instruments
-ZBH,Zimmer Biomet,Health Care,Health Care Equipment
-ZTS,Zoetis,Health Care,Pharmaceuticals
+Ticker,Selskapsnavn,Sektor,Industri,Region,Land,Regnskap,Indeks
+MMM,3M,Industrials,Industrial Conglomerates,USA,USA,US GAAP,S&P 500
+AOS,A. O. Smith,Industrials,Building Products,USA,USA,US GAAP,S&P 500
+ABT,Abbott Laboratories,Health Care,Health Care Equipment,USA,USA,US GAAP,S&P 500
+ABBV,AbbVie,Health Care,Biotechnology,USA,USA,US GAAP,S&P 500
+ACN,Accenture,Information Technology,IT Consulting & Other Services,USA,USA,US GAAP,S&P 500
+ADBE,Adobe Inc.,Information Technology,Application Software,USA,USA,US GAAP,S&P 500
+AMD,Advanced Micro Devices,Information Technology,Semiconductors,USA,USA,US GAAP,S&P 500
+AFL,Aflac,Financials,Life & Health Insurance,USA,USA,US GAAP,S&P 500
+A,Agilent Technologies,Health Care,Life Sciences Tools & Services,USA,USA,US GAAP,S&P 500
+APD,Air Products,Materials,Industrial Gases,USA,USA,US GAAP,S&P 500
+ABNB,Airbnb,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",USA,USA,US GAAP,S&P 500
+AKAM,Akamai Technologies,Information Technology,Internet Services & Infrastructure,USA,USA,US GAAP,S&P 500
+ALB,Albemarle Corporation,Materials,Specialty Chemicals,USA,USA,US GAAP,S&P 500
+ARE,Alexandria Real Estate Equities,Real Estate,Office REITs,USA,USA,US GAAP,S&P 500
+ALGN,Align Technology,Health Care,Health Care Supplies,USA,USA,US GAAP,S&P 500
+ALLE,Allegion,Industrials,Building Products,USA,USA,US GAAP,S&P 500
+LNT,Alliant Energy,Utilities,Electric Utilities,USA,USA,US GAAP,S&P 500
+ALL,Allstate,Financials,Property & Casualty Insurance,USA,USA,US GAAP,S&P 500
+GOOGL,Alphabet Inc. (Class A),Communication Services,Interactive Media & Services,USA,USA,US GAAP,S&P 500
+GOOG,Alphabet Inc. (Class C),Communication Services,Interactive Media & Services,USA,USA,US GAAP,S&P 500
+MO,Altria,Consumer Staples,Tobacco,USA,USA,US GAAP,S&P 500
+AMZN,Amazon,Consumer Discretionary,Broadline Retail,USA,USA,US GAAP,S&P 500
+AMCR,Amcor,Materials,Paper & Plastic Packaging Products & Materials,USA,USA,US GAAP,S&P 500
+AEE,Ameren,Utilities,Multi-Utilities,USA,USA,US GAAP,S&P 500
+AEP,American Electric Power,Utilities,Electric Utilities,USA,USA,US GAAP,S&P 500
+AXP,American Express,Financials,Consumer Finance,USA,USA,US GAAP,S&P 500
+AIG,American International Group,Financials,Multi-line Insurance,USA,USA,US GAAP,S&P 500
+AMT,American Tower,Real Estate,Telecom Tower REITs,USA,USA,US GAAP,S&P 500
+AWK,American Water Works,Utilities,Water Utilities,USA,USA,US GAAP,S&P 500
+AMP,Ameriprise Financial,Financials,Asset Management & Custody Banks,USA,USA,US GAAP,S&P 500
+AME,Ametek,Industrials,Electrical Components & Equipment,USA,USA,US GAAP,S&P 500
+AMGN,Amgen,Health Care,Biotechnology,USA,USA,US GAAP,S&P 500
+APH,Amphenol,Information Technology,Electronic Components,USA,USA,US GAAP,S&P 500
+ADI,Analog Devices,Information Technology,Semiconductors,USA,USA,US GAAP,S&P 500
+AON,Aon plc,Financials,Insurance Brokers,USA,USA,US GAAP,S&P 500
+APA,APA Corporation,Energy,Oil & Gas Exploration & Production,USA,USA,US GAAP,S&P 500
+APO,Apollo Global Management,Financials,Asset Management & Custody Banks,USA,USA,US GAAP,S&P 500
+AAPL,Apple Inc.,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,US GAAP,S&P 500
+AMAT,Applied Materials,Information Technology,Semiconductor Materials & Equipment,USA,USA,US GAAP,S&P 500
+APP,AppLovin,Communication Services,Advertising,USA,USA,US GAAP,S&P 500
+APTV,Aptiv,Consumer Discretionary,Automotive Parts & Equipment,USA,USA,US GAAP,S&P 500
+ACGL,Arch Capital Group,Financials,Property & Casualty Insurance,USA,USA,US GAAP,S&P 500
+ADM,Archer Daniels Midland,Consumer Staples,Agricultural Products & Services,USA,USA,US GAAP,S&P 500
+ARES,Ares Management,Financials,Asset Management & Custody Banks,USA,USA,US GAAP,S&P 500
+ANET,Arista Networks,Information Technology,Communications Equipment,USA,USA,US GAAP,S&P 500
+AJG,Arthur J. Gallagher & Co.,Financials,Insurance Brokers,USA,USA,US GAAP,S&P 500
+AIZ,Assurant,Financials,Multi-line Insurance,USA,USA,US GAAP,S&P 500
+T,AT&T,Communication Services,Integrated Telecommunication Services,USA,USA,US GAAP,S&P 500
+ATO,Atmos Energy,Utilities,Gas Utilities,USA,USA,US GAAP,S&P 500
+ADSK,Autodesk,Information Technology,Application Software,USA,USA,US GAAP,S&P 500
+ADP,Automatic Data Processing,Industrials,Human Resource & Employment Services,USA,USA,US GAAP,S&P 500
+AZO,AutoZone,Consumer Discretionary,Automotive Retail,USA,USA,US GAAP,S&P 500
+AVY,Avery Dennison,Materials,Paper & Plastic Packaging Products & Materials,USA,USA,US GAAP,S&P 500
+AXON,Axon Enterprise,Industrials,Aerospace & Defense,USA,USA,US GAAP,S&P 500
+BKR,Baker Hughes,Energy,Oil & Gas Equipment & Services,USA,USA,US GAAP,S&P 500
+BALL,Ball Corporation,Materials,"Metal, Glass & Plastic Containers",USA,USA,US GAAP,S&P 500
+BAC,Bank of America,Financials,Diversified Banks,USA,USA,US GAAP,S&P 500
+BAX,Baxter International,Health Care,Health Care Equipment,USA,USA,US GAAP,S&P 500
+BDX,Becton Dickinson,Health Care,Health Care Equipment,USA,USA,US GAAP,S&P 500
+BRK-B,Berkshire Hathaway,Financials,Multi-Sector Holdings,USA,USA,US GAAP,S&P 500
+BBY,Best Buy,Consumer Discretionary,Computer & Electronics Retail,USA,USA,US GAAP,S&P 500
+BIIB,Biogen,Health Care,Biotechnology,USA,USA,US GAAP,S&P 500
+BLK,BlackRock,Financials,Asset Management & Custody Banks,USA,USA,US GAAP,S&P 500
+BX,Blackstone Inc.,Financials,Asset Management & Custody Banks,USA,USA,US GAAP,S&P 500
+XYZ,"Block, Inc.",Financials,Transaction & Payment Processing Services,USA,USA,US GAAP,S&P 500
+BE,Bloom Energy,Industrials,Electrical Components & Equipment,USA,USA,US GAAP,S&P 500
+BNY,BNY Mellon,Financials,Asset Management & Custody Banks,USA,USA,US GAAP,S&P 500
+BA,Boeing,Industrials,Aerospace & Defense,USA,USA,US GAAP,S&P 500
+BKNG,Booking Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",USA,USA,US GAAP,S&P 500
+BSX,Boston Scientific,Health Care,Health Care Equipment,USA,USA,US GAAP,S&P 500
+BMY,Bristol Myers Squibb,Health Care,Pharmaceuticals,USA,USA,US GAAP,S&P 500
+AVGO,Broadcom,Information Technology,Semiconductors,USA,USA,US GAAP,S&P 500
+BR,Broadridge Financial Solutions,Industrials,Data Processing & Outsourced Services,USA,USA,US GAAP,S&P 500
+BRO,Brown & Brown,Financials,Insurance Brokers,USA,USA,US GAAP,S&P 500
+BF-B,Brown–Forman,Consumer Staples,Distillers & Vintners,USA,USA,US GAAP,S&P 500
+BG,Bunge Global,Consumer Staples,Agricultural Products & Services,USA,USA,US GAAP,S&P 500
+BXP,"BXP, Inc.",Real Estate,Office REITs,USA,USA,US GAAP,S&P 500
+CHRW,C.H. Robinson,Industrials,Air Freight & Logistics,USA,USA,US GAAP,S&P 500
+CDNS,Cadence Design Systems,Information Technology,Application Software,USA,USA,US GAAP,S&P 500
+CPT,Camden Property Trust,Real Estate,Multi-Family Residential REITs,USA,USA,US GAAP,S&P 500
+COF,Capital One,Financials,Consumer Finance,USA,USA,US GAAP,S&P 500
+CAH,Cardinal Health,Health Care,Health Care Distributors,USA,USA,US GAAP,S&P 500
+CCL,Carnival Corporation,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",USA,USA,US GAAP,S&P 500
+CARR,Carrier Global,Industrials,Building Products,USA,USA,US GAAP,S&P 500
+CVNA,Carvana,Consumer Discretionary,Automotive Retail,USA,USA,US GAAP,S&P 500
+CASY,Casey's,Consumer Staples,Food Retail,USA,USA,US GAAP,S&P 500
+CAT,Caterpillar Inc.,Industrials,Construction Machinery & Heavy Transportation Equipment,USA,USA,US GAAP,S&P 500
+CBOE,Cboe Global Markets,Financials,Financial Exchanges & Data,USA,USA,US GAAP,S&P 500
+CBRE,CBRE Group,Real Estate,Real Estate Services,USA,USA,US GAAP,S&P 500
+CDW,CDW Corporation,Information Technology,Technology Distributors,USA,USA,US GAAP,S&P 500
+COR,Cencora,Health Care,Health Care Distributors,USA,USA,US GAAP,S&P 500
+CNC,Centene Corporation,Health Care,Managed Health Care,USA,USA,US GAAP,S&P 500
+CNP,CenterPoint Energy,Utilities,Multi-Utilities,USA,USA,US GAAP,S&P 500
+CF,CF Industries,Materials,Fertilizers & Agricultural Chemicals,USA,USA,US GAAP,S&P 500
+CRL,Charles River Laboratories,Health Care,Life Sciences Tools & Services,USA,USA,US GAAP,S&P 500
+SCHW,Charles Schwab Corporation,Financials,Investment Banking & Brokerage,USA,USA,US GAAP,S&P 500
+CHTR,Charter Communications,Communication Services,Cable & Satellite,USA,USA,US GAAP,S&P 500
+CVX,Chevron Corporation,Energy,Integrated Oil & Gas,USA,USA,US GAAP,S&P 500
+CMG,Chipotle Mexican Grill,Consumer Discretionary,Restaurants,USA,USA,US GAAP,S&P 500
+CB,Chubb Limited,Financials,Property & Casualty Insurance,USA,USA,US GAAP,S&P 500
+CHD,Church & Dwight,Consumer Staples,Household Products,USA,USA,US GAAP,S&P 500
+CIEN,Ciena,Information Technology,Communications Equipment,USA,USA,US GAAP,S&P 500
+CI,Cigna,Health Care,Health Care Services,USA,USA,US GAAP,S&P 500
+CINF,Cincinnati Financial,Financials,Property & Casualty Insurance,USA,USA,US GAAP,S&P 500
+CTAS,Cintas,Industrials,Diversified Support Services,USA,USA,US GAAP,S&P 500
+CSCO,Cisco,Information Technology,Communications Equipment,USA,USA,US GAAP,S&P 500
+C,Citigroup,Financials,Diversified Banks,USA,USA,US GAAP,S&P 500
+CFG,Citizens Financial Group,Financials,Regional Banks,USA,USA,US GAAP,S&P 500
+CLX,Clorox,Consumer Staples,Household Products,USA,USA,US GAAP,S&P 500
+CME,CME Group,Financials,Financial Exchanges & Data,USA,USA,US GAAP,S&P 500
+CMS,CMS Energy,Utilities,Multi-Utilities,USA,USA,US GAAP,S&P 500
+KO,Coca-Cola Company (The),Consumer Staples,Soft Drinks & Non-alcoholic Beverages,USA,USA,US GAAP,S&P 500
+CTSH,Cognizant,Information Technology,IT Consulting & Other Services,USA,USA,US GAAP,S&P 500
+COHR,Coherent Corp.,Information Technology,Electronic Components,USA,USA,US GAAP,S&P 500
+COIN,Coinbase,Financials,Financial Exchanges & Data,USA,USA,US GAAP,S&P 500
+CL,Colgate-Palmolive,Consumer Staples,Household Products,USA,USA,US GAAP,S&P 500
+CMCSA,Comcast,Communication Services,Cable & Satellite,USA,USA,US GAAP,S&P 500
+FIX,Comfort Systems USA,Industrials,Construction & Engineering,USA,USA,US GAAP,S&P 500
+COP,ConocoPhillips,Energy,Oil & Gas Exploration & Production,USA,USA,US GAAP,S&P 500
+ED,Consolidated Edison,Utilities,Multi-Utilities,USA,USA,US GAAP,S&P 500
+STZ,Constellation Brands,Consumer Staples,Distillers & Vintners,USA,USA,US GAAP,S&P 500
+CEG,Constellation Energy,Utilities,Electric Utilities,USA,USA,US GAAP,S&P 500
+COO,Cooper Companies (The),Health Care,Health Care Supplies,USA,USA,US GAAP,S&P 500
+CPRT,Copart,Industrials,Diversified Support Services,USA,USA,US GAAP,S&P 500
+GLW,Corning Inc.,Information Technology,Electronic Components,USA,USA,US GAAP,S&P 500
+CPAY,Corpay,Financials,Transaction & Payment Processing Services,USA,USA,US GAAP,S&P 500
+CSGP,CoStar Group,Real Estate,Real Estate Services,USA,USA,US GAAP,S&P 500
+COST,Costco,Consumer Staples,Consumer Staples Merchandise Retail,USA,USA,US GAAP,S&P 500
+CRH,CRH plc,Materials,Construction Materials,USA,USA,US GAAP,S&P 500
+CRWD,CrowdStrike,Information Technology,Systems Software,USA,USA,US GAAP,S&P 500
+CCI,Crown Castle,Real Estate,Telecom Tower REITs,USA,USA,US GAAP,S&P 500
+CSX,CSX Corporation,Industrials,Rail Transportation,USA,USA,US GAAP,S&P 500
+CMI,Cummins,Industrials,Construction Machinery & Heavy Transportation Equipment,USA,USA,US GAAP,S&P 500
+CVS,CVS Health,Health Care,Health Care Services,USA,USA,US GAAP,S&P 500
+DHR,Danaher Corporation,Health Care,Life Sciences Tools & Services,USA,USA,US GAAP,S&P 500
+DRI,Darden Restaurants,Consumer Discretionary,Restaurants,USA,USA,US GAAP,S&P 500
+DDOG,Datadog,Information Technology,Application Software,USA,USA,US GAAP,S&P 500
+DVA,DaVita,Health Care,Health Care Services,USA,USA,US GAAP,S&P 500
+DECK,Deckers Brands,Consumer Discretionary,Footwear,USA,USA,US GAAP,S&P 500
+DE,Deere & Company,Industrials,Agricultural & Farm Machinery,USA,USA,US GAAP,S&P 500
+DELL,Dell Technologies,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,US GAAP,S&P 500
+DAL,Delta Air Lines,Industrials,Passenger Airlines,USA,USA,US GAAP,S&P 500
+DVN,Devon Energy,Energy,Oil & Gas Exploration & Production,USA,USA,US GAAP,S&P 500
+DXCM,Dexcom,Health Care,Health Care Equipment,USA,USA,US GAAP,S&P 500
+FANG,Diamondback Energy,Energy,Oil & Gas Exploration & Production,USA,USA,US GAAP,S&P 500
+DLR,Digital Realty,Real Estate,Data Center REITs,USA,USA,US GAAP,S&P 500
+DG,Dollar General,Consumer Staples,Consumer Staples Merchandise Retail,USA,USA,US GAAP,S&P 500
+DLTR,Dollar Tree,Consumer Staples,Consumer Staples Merchandise Retail,USA,USA,US GAAP,S&P 500
+D,Dominion Energy,Utilities,Multi-Utilities,USA,USA,US GAAP,S&P 500
+DPZ,Domino's,Consumer Discretionary,Restaurants,USA,USA,US GAAP,S&P 500
+DASH,DoorDash,Consumer Discretionary,Specialized Consumer Services,USA,USA,US GAAP,S&P 500
+DOV,Dover Corporation,Industrials,Industrial Machinery & Supplies & Components,USA,USA,US GAAP,S&P 500
+DOW,Dow Inc.,Materials,Commodity Chemicals,USA,USA,US GAAP,S&P 500
+DHI,D. R. Horton,Consumer Discretionary,Homebuilding,USA,USA,US GAAP,S&P 500
+DTE,DTE Energy,Utilities,Multi-Utilities,USA,USA,US GAAP,S&P 500
+DUK,Duke Energy,Utilities,Electric Utilities,USA,USA,US GAAP,S&P 500
+DD,DuPont,Industrials,Industrial Conglomerates,USA,USA,US GAAP,S&P 500
+ETN,Eaton Corporation,Industrials,Electrical Components & Equipment,USA,USA,US GAAP,S&P 500
+EBAY,eBay Inc.,Consumer Discretionary,Broadline Retail,USA,USA,US GAAP,S&P 500
+ECHO,EchoStar,Communication Services,Wireless Telecommunication Services,USA,USA,US GAAP,S&P 500
+ECL,Ecolab,Materials,Specialty Chemicals,USA,USA,US GAAP,S&P 500
+EIX,Edison International,Utilities,Electric Utilities,USA,USA,US GAAP,S&P 500
+EW,Edwards Lifesciences,Health Care,Health Care Equipment,USA,USA,US GAAP,S&P 500
+ELV,Elevance Health,Health Care,Managed Health Care,USA,USA,US GAAP,S&P 500
+EME,Emcor,Industrials,Construction & Engineering,USA,USA,US GAAP,S&P 500
+EMR,Emerson Electric,Industrials,Electrical Components & Equipment,USA,USA,US GAAP,S&P 500
+ETR,Entergy,Utilities,Electric Utilities,USA,USA,US GAAP,S&P 500
+EOG,EOG Resources,Energy,Oil & Gas Exploration & Production,USA,USA,US GAAP,S&P 500
+EQT,EQT Corporation,Energy,Oil & Gas Exploration & Production,USA,USA,US GAAP,S&P 500
+EFX,Equifax,Industrials,Research & Consulting Services,USA,USA,US GAAP,S&P 500
+EQIX,Equinix,Real Estate,Data Center REITs,USA,USA,US GAAP,S&P 500
+ERIE,Erie Indemnity,Financials,Insurance Brokers,USA,USA,US GAAP,S&P 500
+ESS,Essex Property Trust,Real Estate,Multi-Family Residential REITs,USA,USA,US GAAP,S&P 500
+EL,Estée Lauder Companies (The),Consumer Staples,Personal Care Products,USA,USA,US GAAP,S&P 500
+EG,Everest Group,Financials,Reinsurance,USA,USA,US GAAP,S&P 500
+EVRG,Evergy,Utilities,Electric Utilities,USA,USA,US GAAP,S&P 500
+P,Everpure,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,US GAAP,S&P 500
+ES,Eversource Energy,Utilities,Electric Utilities,USA,USA,US GAAP,S&P 500
+EXC,Exelon,Utilities,Electric Utilities,USA,USA,US GAAP,S&P 500
+EXE,Expand Energy,Energy,Oil & Gas Exploration & Production,USA,USA,US GAAP,S&P 500
+EXPE,Expedia Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",USA,USA,US GAAP,S&P 500
+EXPD,Expeditors International,Industrials,Air Freight & Logistics,USA,USA,US GAAP,S&P 500
+EXR,Extra Space Storage,Real Estate,Self-Storage REITs,USA,USA,US GAAP,S&P 500
+XOM,ExxonMobil,Energy,Integrated Oil & Gas,USA,USA,US GAAP,S&P 500
+FFIV,"F5, Inc.",Information Technology,Communications Equipment,USA,USA,US GAAP,S&P 500
+FDS,FactSet,Financials,Financial Exchanges & Data,USA,USA,US GAAP,S&P 500
+FICO,Fair Isaac,Information Technology,Application Software,USA,USA,US GAAP,S&P 500
+FAST,Fastenal,Industrials,Trading Companies & Distributors,USA,USA,US GAAP,S&P 500
+FRT,Federal Realty Investment Trust,Real Estate,Retail REITs,USA,USA,US GAAP,S&P 500
+FDX,FedEx,Industrials,Air Freight & Logistics,USA,USA,US GAAP,S&P 500
+FDXF,FedEx Freight,Industrials,Cargo Ground Transportation,USA,USA,US GAAP,S&P 500
+FERG,Ferguson Enterprises,Industrials,Trading Companies & Distributors,USA,USA,US GAAP,S&P 500
+FIS,Fidelity National Information Services,Financials,Transaction & Payment Processing Services,USA,USA,US GAAP,S&P 500
+FITB,Fifth Third Bancorp,Financials,Regional Banks,USA,USA,US GAAP,S&P 500
+FSLR,First Solar,Information Technology,Semiconductors,USA,USA,US GAAP,S&P 500
+FE,FirstEnergy,Utilities,Electric Utilities,USA,USA,US GAAP,S&P 500
+FISV,Fiserv,Financials,Transaction & Payment Processing Services,USA,USA,US GAAP,S&P 500
+FLEX,Flex Ltd.,Information Technology,Electronic Manufacturing Services,USA,USA,US GAAP,S&P 500
+F,Ford Motor Company,Consumer Discretionary,Automobile Manufacturers,USA,USA,US GAAP,S&P 500
+FTNT,Fortinet,Information Technology,Systems Software,USA,USA,US GAAP,S&P 500
+FTV,Fortive,Industrials,Industrial Machinery & Supplies & Components,USA,USA,US GAAP,S&P 500
+FOXA,Fox Corporation (Class A),Communication Services,Broadcasting,USA,USA,US GAAP,S&P 500
+FOX,Fox Corporation (Class B),Communication Services,Broadcasting,USA,USA,US GAAP,S&P 500
+BEN,Franklin Resources,Financials,Asset Management & Custody Banks,USA,USA,US GAAP,S&P 500
+FCX,Freeport-McMoRan,Materials,Copper,USA,USA,US GAAP,S&P 500
+GRMN,Garmin,Consumer Discretionary,Consumer Electronics,USA,USA,US GAAP,S&P 500
+IT,Gartner,Information Technology,IT Consulting & Other Services,USA,USA,US GAAP,S&P 500
+GE,GE Aerospace,Industrials,Aerospace & Defense,USA,USA,US GAAP,S&P 500
+GEHC,GE HealthCare,Health Care,Health Care Equipment,USA,USA,US GAAP,S&P 500
+GEV,GE Vernova,Industrials,Heavy Electrical Equipment,USA,USA,US GAAP,S&P 500
+GEN,Gen Digital,Information Technology,Systems Software,USA,USA,US GAAP,S&P 500
+GNRC,Generac,Industrials,Heavy Electrical Equipment,USA,USA,US GAAP,S&P 500
+GD,General Dynamics,Industrials,Aerospace & Defense,USA,USA,US GAAP,S&P 500
+GIS,General Mills,Consumer Staples,Packaged Foods & Meats,USA,USA,US GAAP,S&P 500
+GM,General Motors,Consumer Discretionary,Automobile Manufacturers,USA,USA,US GAAP,S&P 500
+GPC,Genuine Parts Company,Consumer Discretionary,Distributors,USA,USA,US GAAP,S&P 500
+GILD,Gilead Sciences,Health Care,Biotechnology,USA,USA,US GAAP,S&P 500
+GPN,Global Payments,Financials,Transaction & Payment Processing Services,USA,USA,US GAAP,S&P 500
+GL,Globe Life,Financials,Life & Health Insurance,USA,USA,US GAAP,S&P 500
+GDDY,GoDaddy,Information Technology,Internet Services & Infrastructure,USA,USA,US GAAP,S&P 500
+GS,Goldman Sachs,Financials,Investment Banking & Brokerage,USA,USA,US GAAP,S&P 500
+HAL,Halliburton,Energy,Oil & Gas Equipment & Services,USA,USA,US GAAP,S&P 500
+HIG,Hartford (The),Financials,Property & Casualty Insurance,USA,USA,US GAAP,S&P 500
+HAS,Hasbro,Consumer Discretionary,Leisure Products,USA,USA,US GAAP,S&P 500
+HCA,HCA Healthcare,Health Care,Health Care Facilities,USA,USA,US GAAP,S&P 500
+DOC,Healthpeak Properties,Real Estate,Health Care REITs,USA,USA,US GAAP,S&P 500
+HSIC,Henry Schein,Health Care,Health Care Distributors,USA,USA,US GAAP,S&P 500
+HSY,Hershey Company (The),Consumer Staples,Packaged Foods & Meats,USA,USA,US GAAP,S&P 500
+HPE,Hewlett Packard Enterprise,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,US GAAP,S&P 500
+HLT,Hilton Worldwide,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",USA,USA,US GAAP,S&P 500
+HD,Home Depot (The),Consumer Discretionary,Home Improvement Retail,USA,USA,US GAAP,S&P 500
+HONA,Honeywell Aerospace,Industrials,Aerospace & Defense,USA,USA,US GAAP,S&P 500
+HON,Honeywell Technologies,Industrials,Industrial Conglomerates,USA,USA,US GAAP,S&P 500
+HRL,Hormel Foods,Consumer Staples,Packaged Foods & Meats,USA,USA,US GAAP,S&P 500
+HST,Host Hotels & Resorts,Real Estate,Hotel & Resort REITs,USA,USA,US GAAP,S&P 500
+HWM,Howmet Aerospace,Industrials,Aerospace & Defense,USA,USA,US GAAP,S&P 500
+HPQ,HP Inc.,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,US GAAP,S&P 500
+HUBB,Hubbell Incorporated,Industrials,Industrial Machinery & Supplies & Components,USA,USA,US GAAP,S&P 500
+HUM,Humana,Health Care,Managed Health Care,USA,USA,US GAAP,S&P 500
+HBAN,Huntington Bancshares,Financials,Regional Banks,USA,USA,US GAAP,S&P 500
+HII,Huntington Ingalls Industries,Industrials,Aerospace & Defense,USA,USA,US GAAP,S&P 500
+IBM,IBM,Information Technology,IT Consulting & Other Services,USA,USA,US GAAP,S&P 500
+IEX,IDEX Corporation,Industrials,Industrial Machinery & Supplies & Components,USA,USA,US GAAP,S&P 500
+IDXX,Idexx Laboratories,Health Care,Health Care Equipment,USA,USA,US GAAP,S&P 500
+ITW,Illinois Tool Works,Industrials,Industrial Machinery & Supplies & Components,USA,USA,US GAAP,S&P 500
+ILMN,"Illumina, Inc.",Health Care,Life Sciences Tools & Services,USA,USA,US GAAP,S&P 500
+INCY,Incyte,Health Care,Biotechnology,USA,USA,US GAAP,S&P 500
+IR,Ingersoll Rand,Industrials,Industrial Machinery & Supplies & Components,USA,USA,US GAAP,S&P 500
+PODD,Insulet Corporation,Health Care,Health Care Equipment,USA,USA,US GAAP,S&P 500
+INTC,Intel,Information Technology,Semiconductors,USA,USA,US GAAP,S&P 500
+IBKR,Interactive Brokers,Financials,Investment Banking & Brokerage,USA,USA,US GAAP,S&P 500
+ICE,Intercontinental Exchange,Financials,Financial Exchanges & Data,USA,USA,US GAAP,S&P 500
+IFF,International Flavors & Fragrances,Materials,Specialty Chemicals,USA,USA,US GAAP,S&P 500
+IP,International Paper,Materials,Paper & Plastic Packaging Products & Materials,USA,USA,US GAAP,S&P 500
+INTU,Intuit,Information Technology,Application Software,USA,USA,US GAAP,S&P 500
+ISRG,Intuitive Surgical,Health Care,Health Care Equipment,USA,USA,US GAAP,S&P 500
+IVZ,Invesco,Financials,Asset Management & Custody Banks,USA,USA,US GAAP,S&P 500
+INVH,Invitation Homes,Real Estate,Single-Family Residential REITs,USA,USA,US GAAP,S&P 500
+IQV,IQVIA,Health Care,Life Sciences Tools & Services,USA,USA,US GAAP,S&P 500
+IRM,Iron Mountain,Real Estate,Other Specialized REITs,USA,USA,US GAAP,S&P 500
+JBHT,J.B. Hunt,Industrials,Cargo Ground Transportation,USA,USA,US GAAP,S&P 500
+JBL,Jabil,Information Technology,Electronic Manufacturing Services,USA,USA,US GAAP,S&P 500
+JKHY,Jack Henry & Associates,Financials,Transaction & Payment Processing Services,USA,USA,US GAAP,S&P 500
+J,Jacobs Solutions,Industrials,Construction & Engineering,USA,USA,US GAAP,S&P 500
+JNJ,Johnson & Johnson,Health Care,Pharmaceuticals,USA,USA,US GAAP,S&P 500
+JCI,Johnson Controls,Industrials,Building Products,USA,USA,US GAAP,S&P 500
+JPM,JPMorgan Chase,Financials,Diversified Banks,USA,USA,US GAAP,S&P 500
+KDP,Keurig Dr Pepper,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,USA,USA,US GAAP,S&P 500
+KEY,KeyCorp,Financials,Regional Banks,USA,USA,US GAAP,S&P 500
+KEYS,Keysight Technologies,Information Technology,Electronic Equipment & Instruments,USA,USA,US GAAP,S&P 500
+KMB,Kimberly-Clark,Consumer Staples,Household Products,USA,USA,US GAAP,S&P 500
+KIM,Kimco Realty,Real Estate,Retail REITs,USA,USA,US GAAP,S&P 500
+KMI,Kinder Morgan,Energy,Oil & Gas Storage & Transportation,USA,USA,US GAAP,S&P 500
+KKR,KKR & Co.,Financials,Asset Management & Custody Banks,USA,USA,US GAAP,S&P 500
+KLAC,KLA Corporation,Information Technology,Semiconductor Materials & Equipment,USA,USA,US GAAP,S&P 500
+KHC,Kraft Heinz,Consumer Staples,Packaged Foods & Meats,USA,USA,US GAAP,S&P 500
+KR,Kroger,Consumer Staples,Food Retail,USA,USA,US GAAP,S&P 500
+LHX,L3Harris,Industrials,Aerospace & Defense,USA,USA,US GAAP,S&P 500
+LH,Labcorp,Health Care,Health Care Services,USA,USA,US GAAP,S&P 500
+LRCX,Lam Research,Information Technology,Semiconductor Materials & Equipment,USA,USA,US GAAP,S&P 500
+LVS,Las Vegas Sands,Consumer Discretionary,Casinos & Gaming,USA,USA,US GAAP,S&P 500
+LDOS,Leidos,Industrials,Diversified Support Services,USA,USA,US GAAP,S&P 500
+LEN,Lennar,Consumer Discretionary,Homebuilding,USA,USA,US GAAP,S&P 500
+LII,Lennox International,Industrials,Building Products,USA,USA,US GAAP,S&P 500
+LLY,Lilly (Eli),Health Care,Pharmaceuticals,USA,USA,US GAAP,S&P 500
+LIN,Linde plc,Materials,Industrial Gases,USA,USA,US GAAP,S&P 500
+LYV,Live Nation Entertainment,Communication Services,Movies & Entertainment,USA,USA,US GAAP,S&P 500
+LMT,Lockheed Martin,Industrials,Aerospace & Defense,USA,USA,US GAAP,S&P 500
+L,Loews Corporation,Financials,Multi-line Insurance,USA,USA,US GAAP,S&P 500
+LOW,Lowe's,Consumer Discretionary,Home Improvement Retail,USA,USA,US GAAP,S&P 500
+LULU,Lululemon Athletica,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",USA,USA,US GAAP,S&P 500
+LITE,Lumentum,Information Technology,Communications Equipment,USA,USA,US GAAP,S&P 500
+LYB,LyondellBasell,Materials,Specialty Chemicals,USA,USA,US GAAP,S&P 500
+MTB,M&T Bank,Financials,Regional Banks,USA,USA,US GAAP,S&P 500
+MPC,Marathon Petroleum,Energy,Oil & Gas Refining & Marketing,USA,USA,US GAAP,S&P 500
+MAR,Marriott International,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",USA,USA,US GAAP,S&P 500
+MRSH,Marsh McLennan,Financials,Insurance Brokers,USA,USA,US GAAP,S&P 500
+MLM,Martin Marietta Materials,Materials,Construction Materials,USA,USA,US GAAP,S&P 500
+MRVL,Marvell Technology,Information Technology,Semiconductors,USA,USA,US GAAP,S&P 500
+MAS,Masco,Industrials,Building Products,USA,USA,US GAAP,S&P 500
+MA,Mastercard,Financials,Transaction & Payment Processing Services,USA,USA,US GAAP,S&P 500
+MKC,McCormick & Company,Consumer Staples,Packaged Foods & Meats,USA,USA,US GAAP,S&P 500
+MCD,McDonald's,Consumer Discretionary,Restaurants,USA,USA,US GAAP,S&P 500
+MCK,McKesson,Health Care,Health Care Distributors,USA,USA,US GAAP,S&P 500
+MDT,Medtronic,Health Care,Health Care Equipment,USA,USA,US GAAP,S&P 500
+MRK,Merck & Co.,Health Care,Pharmaceuticals,USA,USA,US GAAP,S&P 500
+META,Meta Platforms,Communication Services,Interactive Media & Services,USA,USA,US GAAP,S&P 500
+MET,MetLife,Financials,Life & Health Insurance,USA,USA,US GAAP,S&P 500
+MTD,Mettler Toledo,Health Care,Life Sciences Tools & Services,USA,USA,US GAAP,S&P 500
+MGM,MGM Resorts,Consumer Discretionary,Casinos & Gaming,USA,USA,US GAAP,S&P 500
+MCHP,Microchip Technology,Information Technology,Semiconductors,USA,USA,US GAAP,S&P 500
+MU,Micron Technology,Information Technology,Semiconductors,USA,USA,US GAAP,S&P 500
+MSFT,Microsoft,Information Technology,Systems Software,USA,USA,US GAAP,S&P 500
+MAA,Mid-America Apartment Communities,Real Estate,Multi-Family Residential REITs,USA,USA,US GAAP,S&P 500
+MRNA,Moderna,Health Care,Biotechnology,USA,USA,US GAAP,S&P 500
+MDLZ,Mondelez International,Consumer Staples,Packaged Foods & Meats,USA,USA,US GAAP,S&P 500
+MPWR,Monolithic Power Systems,Information Technology,Semiconductors,USA,USA,US GAAP,S&P 500
+MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,USA,USA,US GAAP,S&P 500
+MCO,Moody's Corporation,Financials,Financial Exchanges & Data,USA,USA,US GAAP,S&P 500
+MS,Morgan Stanley,Financials,Investment Banking & Brokerage,USA,USA,US GAAP,S&P 500
+MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals,USA,USA,US GAAP,S&P 500
+MSI,Motorola Solutions,Information Technology,Communications Equipment,USA,USA,US GAAP,S&P 500
+MSCI,MSCI,Financials,Financial Exchanges & Data,USA,USA,US GAAP,S&P 500
+NDAQ,"Nasdaq, Inc.",Financials,Financial Exchanges & Data,USA,USA,US GAAP,S&P 500
+NTAP,NetApp,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,US GAAP,S&P 500
+NFLX,Netflix,Communication Services,Movies & Entertainment,USA,USA,US GAAP,S&P 500
+NEM,Newmont,Materials,Gold,USA,USA,US GAAP,S&P 500
+NWSA,News Corp (Class A),Communication Services,Publishing,USA,USA,US GAAP,S&P 500
+NWS,News Corp (Class B),Communication Services,Publishing,USA,USA,US GAAP,S&P 500
+NEE,NextEra Energy,Utilities,Multi-Utilities,USA,USA,US GAAP,S&P 500
+NKE,"Nike, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",USA,USA,US GAAP,S&P 500
+NI,NiSource,Utilities,Multi-Utilities,USA,USA,US GAAP,S&P 500
+NDSN,Nordson Corporation,Industrials,Industrial Machinery & Supplies & Components,USA,USA,US GAAP,S&P 500
+NSC,Norfolk Southern,Industrials,Rail Transportation,USA,USA,US GAAP,S&P 500
+NTRS,Northern Trust,Financials,Asset Management & Custody Banks,USA,USA,US GAAP,S&P 500
+NOC,Northrop Grumman,Industrials,Aerospace & Defense,USA,USA,US GAAP,S&P 500
+NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",USA,USA,US GAAP,S&P 500
+NRG,NRG Energy,Utilities,Independent Power Producers & Energy Traders,USA,USA,US GAAP,S&P 500
+NUE,Nucor,Materials,Steel,USA,USA,US GAAP,S&P 500
+NVDA,Nvidia,Information Technology,Semiconductors,USA,USA,US GAAP,S&P 500
+NVR,"NVR, Inc.",Consumer Discretionary,Homebuilding,USA,USA,US GAAP,S&P 500
+NXPI,NXP Semiconductors,Information Technology,Semiconductors,USA,USA,US GAAP,S&P 500
+ORLY,O'Reilly Automotive,Consumer Discretionary,Automotive Retail,USA,USA,US GAAP,S&P 500
+OXY,Occidental Petroleum,Energy,Oil & Gas Exploration & Production,USA,USA,US GAAP,S&P 500
+OKTA,"Okta, Inc.",Information Technology,Application Software,USA,USA,US GAAP,S&P 500
+ODFL,Old Dominion,Industrials,Cargo Ground Transportation,USA,USA,US GAAP,S&P 500
+OMC,Omnicom Group,Communication Services,Advertising,USA,USA,US GAAP,S&P 500
+ON,ON Semiconductor,Information Technology,Semiconductors,USA,USA,US GAAP,S&P 500
+OKE,Oneok,Energy,Oil & Gas Storage & Transportation,USA,USA,US GAAP,S&P 500
+ORCL,Oracle Corporation,Information Technology,Application Software,USA,USA,US GAAP,S&P 500
+OTIS,Otis Worldwide,Industrials,Industrial Machinery & Supplies & Components,USA,USA,US GAAP,S&P 500
+PCAR,Paccar,Industrials,Construction Machinery & Heavy Transportation Equipment,USA,USA,US GAAP,S&P 500
+PKG,Packaging Corporation of America,Materials,Paper & Plastic Packaging Products & Materials,USA,USA,US GAAP,S&P 500
+PLTR,Palantir Technologies,Information Technology,Application Software,USA,USA,US GAAP,S&P 500
+PANW,Palo Alto Networks,Information Technology,Systems Software,USA,USA,US GAAP,S&P 500
+PH,Parker Hannifin,Industrials,Industrial Machinery & Supplies & Components,USA,USA,US GAAP,S&P 500
+PAYX,Paychex,Industrials,Human Resource & Employment Services,USA,USA,US GAAP,S&P 500
+PYPL,PayPal,Financials,Transaction & Payment Processing Services,USA,USA,US GAAP,S&P 500
+PNR,Pentair,Industrials,Industrial Machinery & Supplies & Components,USA,USA,US GAAP,S&P 500
+PEP,PepsiCo,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,USA,USA,US GAAP,S&P 500
+PFE,Pfizer,Health Care,Pharmaceuticals,USA,USA,US GAAP,S&P 500
+PCG,PG&E Corporation,Utilities,Multi-Utilities,USA,USA,US GAAP,S&P 500
+PM,Philip Morris International,Consumer Staples,Tobacco,USA,USA,US GAAP,S&P 500
+PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,USA,USA,US GAAP,S&P 500
+PNW,Pinnacle West Capital,Utilities,Multi-Utilities,USA,USA,US GAAP,S&P 500
+PNC,PNC Financial Services,Financials,Diversified Banks,USA,USA,US GAAP,S&P 500
+PPG,PPG Industries,Materials,Specialty Chemicals,USA,USA,US GAAP,S&P 500
+PPL,PPL Corporation,Utilities,Electric Utilities,USA,USA,US GAAP,S&P 500
+PFG,Principal Financial Group,Financials,Life & Health Insurance,USA,USA,US GAAP,S&P 500
+PG,Procter & Gamble,Consumer Staples,Personal Care Products,USA,USA,US GAAP,S&P 500
+PGR,Progressive Corporation,Financials,Property & Casualty Insurance,USA,USA,US GAAP,S&P 500
+PLD,Prologis,Real Estate,Industrial REITs,USA,USA,US GAAP,S&P 500
+PRU,Prudential Financial,Financials,Life & Health Insurance,USA,USA,US GAAP,S&P 500
+PTC,PTC Inc.,Information Technology,Application Software,USA,USA,US GAAP,S&P 500
+PEG,Public Service Enterprise Group,Utilities,Electric Utilities,USA,USA,US GAAP,S&P 500
+PSA,Public Storage,Real Estate,Self-Storage REITs,USA,USA,US GAAP,S&P 500
+PHM,PulteGroup,Consumer Discretionary,Homebuilding,USA,USA,US GAAP,S&P 500
+Q,Qnity Electronics,Information Technology,Semiconductor Materials & Equipment,USA,USA,US GAAP,S&P 500
+QCOM,Qualcomm,Information Technology,Semiconductors,USA,USA,US GAAP,S&P 500
+PWR,Quanta Services,Industrials,Construction & Engineering,USA,USA,US GAAP,S&P 500
+DGX,Quest Diagnostics,Health Care,Health Care Services,USA,USA,US GAAP,S&P 500
+RL,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",USA,USA,US GAAP,S&P 500
+RJF,Raymond James Financial,Financials,Investment Banking & Brokerage,USA,USA,US GAAP,S&P 500
+RDDT,Reddit,Communication Services,Interactive Media & Services,USA,USA,US GAAP,S&P 500
+O,Realty Income,Real Estate,Retail REITs,USA,USA,US GAAP,S&P 500
+REG,Regency Centers,Real Estate,Retail REITs,USA,USA,US GAAP,S&P 500
+REGN,Regeneron Pharmaceuticals,Health Care,Biotechnology,USA,USA,US GAAP,S&P 500
+RF,Regions Financial Corporation,Financials,Regional Banks,USA,USA,US GAAP,S&P 500
+RSG,Republic Services,Industrials,Environmental & Facilities Services,USA,USA,US GAAP,S&P 500
+RMD,ResMed,Health Care,Health Care Equipment,USA,USA,US GAAP,S&P 500
+RVTY,Revvity,Health Care,Health Care Equipment,USA,USA,US GAAP,S&P 500
+HOOD,Robinhood Markets,Financials,Investment Banking & Brokerage,USA,USA,US GAAP,S&P 500
+RKT,Rocket Companies,Financials,Commercial & Residential Mortgage Finance,USA,USA,US GAAP,S&P 500
+ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,USA,USA,US GAAP,S&P 500
+ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,USA,USA,US GAAP,S&P 500
+ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments,USA,USA,US GAAP,S&P 500
+ROST,Ross Stores,Consumer Discretionary,Apparel Retail,USA,USA,US GAAP,S&P 500
+RCL,Royal Caribbean Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",USA,USA,US GAAP,S&P 500
+RTX,RTX Corporation,Industrials,Aerospace & Defense,USA,USA,US GAAP,S&P 500
+SPGI,S&P Global,Financials,Financial Exchanges & Data,USA,USA,US GAAP,S&P 500
+CRM,Salesforce,Information Technology,Application Software,USA,USA,US GAAP,S&P 500
+SNDK,Sandisk,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,US GAAP,S&P 500
+SBAC,SBA Communications,Real Estate,Telecom Tower REITs,USA,USA,US GAAP,S&P 500
+SLB,Schlumberger,Energy,Oil & Gas Equipment & Services,USA,USA,US GAAP,S&P 500
+STX,Seagate Technology,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,US GAAP,S&P 500
+SRE,Sempra,Utilities,Multi-Utilities,USA,USA,US GAAP,S&P 500
+NOW,ServiceNow,Information Technology,Systems Software,USA,USA,US GAAP,S&P 500
+SN,SharkNinja,Consumer Discretionary,Household Appliances,USA,USA,US GAAP,S&P 500
+SHW,Sherwin-Williams,Materials,Specialty Chemicals,USA,USA,US GAAP,S&P 500
+SPG,Simon Property Group,Real Estate,Retail REITs,USA,USA,US GAAP,S&P 500
+SKYD,Skydance,Communication Services,Movies & Entertainment,USA,USA,US GAAP,S&P 500
+SWKS,Skyworks Solutions,Information Technology,Semiconductors,USA,USA,US GAAP,S&P 500
+SJM,J.M. Smucker Company (The),Consumer Staples,Packaged Foods & Meats,USA,USA,US GAAP,S&P 500
+SW,Smurfit Westrock,Materials,Paper & Plastic Packaging Products & Materials,USA,USA,US GAAP,S&P 500
+SNA,Snap-on,Industrials,Industrial Machinery & Supplies & Components,USA,USA,US GAAP,S&P 500
+SOLV,Solventum,Health Care,Health Care Technology,USA,USA,US GAAP,S&P 500
+SO,Southern Company,Utilities,Electric Utilities,USA,USA,US GAAP,S&P 500
+LUV,Southwest Airlines,Industrials,Passenger Airlines,USA,USA,US GAAP,S&P 500
+SWK,Stanley Black & Decker,Industrials,Industrial Machinery & Supplies & Components,USA,USA,US GAAP,S&P 500
+SBUX,Starbucks,Consumer Discretionary,Restaurants,USA,USA,US GAAP,S&P 500
+STT,State Street Corporation,Financials,Asset Management & Custody Banks,USA,USA,US GAAP,S&P 500
+STLD,Steel Dynamics,Materials,Steel,USA,USA,US GAAP,S&P 500
+STE,Steris,Health Care,Health Care Equipment,USA,USA,US GAAP,S&P 500
+SYK,Stryker Corporation,Health Care,Health Care Equipment,USA,USA,US GAAP,S&P 500
+SMCI,Supermicro,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,US GAAP,S&P 500
+SYF,Synchrony Financial,Financials,Consumer Finance,USA,USA,US GAAP,S&P 500
+SNPS,Synopsys,Information Technology,Application Software,USA,USA,US GAAP,S&P 500
+SYY,Sysco,Consumer Staples,Food Distributors,USA,USA,US GAAP,S&P 500
+TMUS,T-Mobile US,Communication Services,Wireless Telecommunication Services,USA,USA,US GAAP,S&P 500
+TROW,T. Rowe Price,Financials,Asset Management & Custody Banks,USA,USA,US GAAP,S&P 500
+TTWO,Take-Two Interactive,Communication Services,Interactive Home Entertainment,USA,USA,US GAAP,S&P 500
+TPR,"Tapestry, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",USA,USA,US GAAP,S&P 500
+TRGP,Targa Resources,Energy,Oil & Gas Storage & Transportation,USA,USA,US GAAP,S&P 500
+TGT,Target Corporation,Consumer Staples,Consumer Staples Merchandise Retail,USA,USA,US GAAP,S&P 500
+TEL,TE Connectivity,Information Technology,Electronic Manufacturing Services,USA,USA,US GAAP,S&P 500
+TDY,Teledyne Technologies,Information Technology,Electronic Equipment & Instruments,USA,USA,US GAAP,S&P 500
+TER,Teradyne,Information Technology,Semiconductor Materials & Equipment,USA,USA,US GAAP,S&P 500
+TSLA,"Tesla, Inc.",Consumer Discretionary,Automobile Manufacturers,USA,USA,US GAAP,S&P 500
+TXN,Texas Instruments,Information Technology,Semiconductors,USA,USA,US GAAP,S&P 500
+TPL,Texas Pacific Land Corporation,Energy,Oil & Gas Exploration & Production,USA,USA,US GAAP,S&P 500
+TXT,Textron,Industrials,Aerospace & Defense,USA,USA,US GAAP,S&P 500
+TMO,Thermo Fisher Scientific,Health Care,Life Sciences Tools & Services,USA,USA,US GAAP,S&P 500
+TJX,TJX Companies,Consumer Discretionary,Apparel Retail,USA,USA,US GAAP,S&P 500
+TKO,TKO Group Holdings,Communication Services,Movies & Entertainment,USA,USA,US GAAP,S&P 500
+TSCO,Tractor Supply,Consumer Discretionary,Other Specialty Retail,USA,USA,US GAAP,S&P 500
+TT,Trane Technologies,Industrials,Building Products,USA,USA,US GAAP,S&P 500
+TDG,TransDigm Group,Industrials,Aerospace & Defense,USA,USA,US GAAP,S&P 500
+TRV,Travelers Companies (The),Financials,Property & Casualty Insurance,USA,USA,US GAAP,S&P 500
+TRMB,Trimble Inc.,Information Technology,Application Software,USA,USA,US GAAP,S&P 500
+TFC,Truist Financial,Financials,Diversified Banks,USA,USA,US GAAP,S&P 500
+TWLO,Twilio,Information Technology,Systems Software,USA,USA,US GAAP,S&P 500
+TYL,Tyler Technologies,Information Technology,Application Software,USA,USA,US GAAP,S&P 500
+TSN,Tyson Foods,Consumer Staples,Packaged Foods & Meats,USA,USA,US GAAP,S&P 500
+USB,U.S. Bancorp,Financials,Diversified Banks,USA,USA,US GAAP,S&P 500
+UBER,Uber,Industrials,Passenger Ground Transportation,USA,USA,US GAAP,S&P 500
+UDR,"UDR, Inc.",Real Estate,Multi-Family Residential REITs,USA,USA,US GAAP,S&P 500
+ULTA,Ulta Beauty,Consumer Discretionary,Other Specialty Retail,USA,USA,US GAAP,S&P 500
+UNP,Union Pacific Corporation,Industrials,Rail Transportation,USA,USA,US GAAP,S&P 500
+UAL,United Airlines Holdings,Industrials,Passenger Airlines,USA,USA,US GAAP,S&P 500
+UPS,United Parcel Service,Industrials,Air Freight & Logistics,USA,USA,US GAAP,S&P 500
+URI,United Rentals,Industrials,Trading Companies & Distributors,USA,USA,US GAAP,S&P 500
+UNH,UnitedHealth Group,Health Care,Managed Health Care,USA,USA,US GAAP,S&P 500
+UHS,Universal Health Services,Health Care,Health Care Facilities,USA,USA,US GAAP,S&P 500
+VLO,Valero Energy,Energy,Oil & Gas Refining & Marketing,USA,USA,US GAAP,S&P 500
+VEEV,Veeva Systems,Health Care,Health Care Technology,USA,USA,US GAAP,S&P 500
+VTR,Ventas,Real Estate,Health Care REITs,USA,USA,US GAAP,S&P 500
+VLTO,Veralto,Industrials,Environmental & Facilities Services,USA,USA,US GAAP,S&P 500
+VRSN,Verisign,Information Technology,Internet Services & Infrastructure,USA,USA,US GAAP,S&P 500
+VRSK,Verisk Analytics,Industrials,Research & Consulting Services,USA,USA,US GAAP,S&P 500
+VZ,Verizon,Communication Services,Integrated Telecommunication Services,USA,USA,US GAAP,S&P 500
+VRTX,Vertex Pharmaceuticals,Health Care,Biotechnology,USA,USA,US GAAP,S&P 500
+VRT,Vertiv,Industrials,Electrical Components & Equipment,USA,USA,US GAAP,S&P 500
+VTRS,Viatris,Health Care,Pharmaceuticals,USA,USA,US GAAP,S&P 500
+VICI,Vici Properties,Real Estate,Hotel & Resort REITs,USA,USA,US GAAP,S&P 500
+V,Visa Inc.,Financials,Transaction & Payment Processing Services,USA,USA,US GAAP,S&P 500
+VST,Vistra Corp.,Utilities,Electric Utilities,USA,USA,US GAAP,S&P 500
+VMRK,Vivmark Residential,Real Estate,Multi-Family Residential REITs,USA,USA,US GAAP,S&P 500
+VMC,Vulcan Materials Company,Materials,Construction Materials,USA,USA,US GAAP,S&P 500
+VYLR,Vylor,Consumer Staples,Agricultural Products & Services,USA,USA,US GAAP,S&P 500
+WRB,W. R. Berkley Corporation,Financials,Property & Casualty Insurance,USA,USA,US GAAP,S&P 500
+GWW,W. W. Grainger,Industrials,Industrial Machinery & Supplies & Components,USA,USA,US GAAP,S&P 500
+WAB,Wabtec,Industrials,Construction Machinery & Heavy Transportation Equipment,USA,USA,US GAAP,S&P 500
+WMT,Walmart,Consumer Staples,Consumer Staples Merchandise Retail,USA,USA,US GAAP,S&P 500
+DIS,Walt Disney Company (The),Communication Services,Movies & Entertainment,USA,USA,US GAAP,S&P 500
+WM,Waste Management,Industrials,Environmental & Facilities Services,USA,USA,US GAAP,S&P 500
+WAT,Waters Corporation,Health Care,Life Sciences Tools & Services,USA,USA,US GAAP,S&P 500
+WEC,WEC Energy Group,Utilities,Electric Utilities,USA,USA,US GAAP,S&P 500
+WFC,Wells Fargo,Financials,Diversified Banks,USA,USA,US GAAP,S&P 500
+WELL,Welltower,Real Estate,Health Care REITs,USA,USA,US GAAP,S&P 500
+WST,West Pharmaceutical Services,Health Care,Health Care Supplies,USA,USA,US GAAP,S&P 500
+WDC,Western Digital,Information Technology,"Technology Hardware, Storage & Peripherals",USA,USA,US GAAP,S&P 500
+WY,Weyerhaeuser,Real Estate,Timber REITs,USA,USA,US GAAP,S&P 500
+WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,Homefurnishing Retail,USA,USA,US GAAP,S&P 500
+WMB,Williams Companies,Energy,Oil & Gas Storage & Transportation,USA,USA,US GAAP,S&P 500
+WTW,Willis Towers Watson,Financials,Insurance Brokers,USA,USA,US GAAP,S&P 500
+WDAY,"Workday, Inc.",Information Technology,Application Software,USA,USA,US GAAP,S&P 500
+WYNN,Wynn Resorts,Consumer Discretionary,Casinos & Gaming,USA,USA,US GAAP,S&P 500
+XEL,Xcel Energy,Utilities,Multi-Utilities,USA,USA,US GAAP,S&P 500
+XYL,Xylem Inc.,Industrials,Industrial Machinery & Supplies & Components,USA,USA,US GAAP,S&P 500
+YUM,Yum! Brands,Consumer Discretionary,Restaurants,USA,USA,US GAAP,S&P 500
+ZBRA,Zebra Technologies,Information Technology,Electronic Equipment & Instruments,USA,USA,US GAAP,S&P 500
+ZBH,Zimmer Biomet,Health Care,Health Care Equipment,USA,USA,US GAAP,S&P 500
+ZTS,Zoetis,Health Care,Pharmaceuticals,USA,USA,US GAAP,S&P 500
+AKRBP.OL,Aker BP,Energy,oil: crude producers,Norden,Norge,IFRS,OBX
+BWLPG.OL,BW LPG,Consumer Discretionary,marine transportation,Norden,Norge,IFRS,OBX
+DNB.OL,DNB Bank,Financials,banks,Norden,Norge,IFRS,OBX
+EQNR.OL,Equinor,Energy,integrated oil and gas,Norden,Norge,IFRS,OBX
+FRO.OL,Frontline,Consumer Discretionary,marine transportation,Norden,Norge,IFRS,OBX
+GJF.OL,Gjensidige Forsikring,Financials,full line insurance,Norden,Norge,IFRS,OBX
+GOGL.OL,Golden Ocean Group,Consumer Discretionary,marine transportation,Norden,Norge,IFRS,OBX
+HAFNI.OL,Hafnia Limited,Consumer Discretionary,marine transportation,Norden,Norge,IFRS,OBX
+HAUTO.OL,Höegh Autoliners ASA,Consumer Discretionary,marine transportation,Norden,Norge,IFRS,OBX
+KOG.OL,Kongsberg Gruppen,Industrials,diversified industrials,Norden,Norge,IFRS,OBX
+MOWI.OL,Mowi,Consumer Staples,"farming, fishing, ranching and plantations",Norden,Norge,IFRS,OBX
+MPCC.OL,MPC Container Ships,Consumer Discretionary,marine transportation,Norden,Norge,IFRS,OBX
+NOD.OL,Nordic Semiconductor,Information Technology,semiconductors,Norden,Norge,IFRS,OBX
+NHY.OL,Norsk Hydro,Materials,aluminum,Norden,Norge,IFRS,OBX
+NAS.OL,Norwegian Air Shuttle,Consumer Discretionary,airlines,Norden,Norge,IFRS,OBX
+ORK.OL,Orkla,Consumer Staples,food products,Norden,Norge,IFRS,OBX
+SALM.OL,SalMar,Consumer Staples,"farming, fishing, ranching and plantations",Norden,Norge,IFRS,OBX
+STB.OL,Storebrand,Financials,life insurance,Norden,Norge,IFRS,OBX
+SUBC.OL,Subsea 7,Energy,oil equipment and services,Norden,Norge,IFRS,OBX
+TEL.OL,Telenor,Communication Services,telecommunications services,Norden,Norge,IFRS,OBX
+TGS.OL,TGS ASA,Energy,oil equipment and services,Norden,Norge,IFRS,OBX
+TOM.OL,Tomra Systems,Industrials,machinery: industrial,Norden,Norge,IFRS,OBX
+VAR.OL,Vår Energi ASA,Energy,offshore drilling and other services,Norden,Norge,IFRS,OBX
+WAWI.OL,Wallenius Wilhelmsen,Consumer Discretionary,marine transportation,Norden,Norge,IFRS,OBX
+YAR.OL,Yara International,Materials,fertilizers,Norden,Norge,IFRS,OBX
+ABB.ST,ABB Ltd,Industrials,Industrials,Norden,Sverige,IFRS,OMXS30
+ADDT-B.ST,Addtech B,Industrials,Industrials,Norden,Sverige,IFRS,OMXS30
+ALFA.ST,Alfa Laval,Industrials,Industrials,Norden,Sverige,IFRS,OMXS30
+ASSA-B.ST,Assa Abloy B,Industrials,Industrials,Norden,Sverige,IFRS,OMXS30
+AZN.ST,AstraZeneca,Health Care,Health Care,Norden,Sverige,IFRS,OMXS30
+ATCO-A.ST,Atlas Copco A,Industrials,Industrials,Norden,Sverige,IFRS,OMXS30
+BOL.ST,Boliden,Materials,Materials,Norden,Sverige,IFRS,OMXS30
+EPI-A.ST,Epiroc A,Industrials,Industrials,Norden,Sverige,IFRS,OMXS30
+EQT.ST,EQT,Financials,Financials,Norden,Sverige,IFRS,OMXS30
+ERIC-B.ST,Ericsson B,Information Technology,Information Technology,Norden,Sverige,IFRS,OMXS30
+ESSITY-B.ST,Essity B,Consumer Staples,Consumer Staples,Norden,Sverige,IFRS,OMXS30
+EVO.ST,Evolution,Consumer Discretionary,Consumer Discretionary,Norden,Sverige,IFRS,OMXS30
+SHB-A.ST,Handelsbanken A,Financials,Financials,Norden,Sverige,IFRS,OMXS30
+HM-B.ST,Hennes & Mauritz B,Consumer Discretionary,Consumer Discretionary,Norden,Sverige,IFRS,OMXS30
+HEXA-B.ST,Hexagon B,Information Technology,Information Technology,Norden,Sverige,IFRS,OMXS30
+INDU-C.ST,Industrivärden C,Financials,Financials,Norden,Sverige,IFRS,OMXS30
+INVE-B.ST,Investor B,Financials,Financials,Norden,Sverige,IFRS,OMXS30
+LIFCO-B.ST,Lifco B,Industrials,Industrials,Norden,Sverige,IFRS,OMXS30
+NIBE-B.ST,Nibe Industrier B,Industrials,Industrials,Norden,Sverige,IFRS,OMXS30
+NDA-SE.ST,Nordea Bank Abp,Financials,Financials,Norden,Sverige,IFRS,OMXS30
+SAAB-B.ST,Saab B,Industrials,Industrials,Norden,Sverige,IFRS,OMXS30
+SAND.ST,Sandvik,Industrials,Industrials,Norden,Sverige,IFRS,OMXS30
+SCA-B.ST,SCA B,Materials,Materials,Norden,Sverige,IFRS,OMXS30
+SEB-A.ST,SEB A,Financials,Financials,Norden,Sverige,IFRS,OMXS30
+SKA-B.ST,Skanska B,Industrials,Industrials,Norden,Sverige,IFRS,OMXS30
+SKF-B.ST,SKF B,Industrials,Industrials,Norden,Sverige,IFRS,OMXS30
+SWED-A.ST,Swedbank A,Financials,Financials,Norden,Sverige,IFRS,OMXS30
+TEL2-B.ST,Tele2 B,Communication Services,Communication Services,Norden,Sverige,IFRS,OMXS30
+TELIA.ST,Telia Company,Communication Services,Communication Services,Norden,Sverige,IFRS,OMXS30
+VOLV-B.ST,Volvo B,Industrials,Industrials,Norden,Sverige,IFRS,OMXS30
+MAERSK-A.CO,A.P. Møller-Mærsk (class A),Industrials,Industrial Goods and Services,Norden,Danmark,IFRS,OMXC25
+MAERSK-B.CO,A.P. Møller-Mærsk (class B),Industrials,Industrial Goods and Services,Norden,Danmark,IFRS,OMXC25
+ALSYDB.CO,AL Sydbank,Financials,Banks,Norden,Danmark,IFRS,OMXC25
+AMBU-B.CO,Ambu,Health Care,Health Care,Norden,Danmark,IFRS,OMXC25
+CARL-B.CO,Carlsberg Group,Consumer Staples,"Food, Beverage and Tobacco",Norden,Danmark,IFRS,OMXC25
+COLO-B.CO,Coloplast,Health Care,Health Care,Norden,Danmark,IFRS,OMXC25
+DANSKE.CO,Danske Bank,Financials,Banks,Norden,Danmark,IFRS,OMXC25
+DEMANT.CO,Demant,Health Care,Health Care,Norden,Danmark,IFRS,OMXC25
+DSV.CO,DSV,Industrials,Industrial Goods and Services,Norden,Danmark,IFRS,OMXC25
+FLS.CO,FLSmidth & Co.,Materials,Construction and Materials,Norden,Danmark,IFRS,OMXC25
+GMAB.CO,Genmab,Health Care,Health Care,Norden,Danmark,IFRS,OMXC25
+GN.CO,GN Store Nord,Health Care,Health Care,Norden,Danmark,IFRS,OMXC25
+ISS.CO,ISS,Industrials,Industrial Goods and Services,Norden,Danmark,IFRS,OMXC25
+JYSK.CO,Jyske Bank,Financials,Banks,Norden,Danmark,IFRS,OMXC25
+NKT.CO,NKT,Industrials,Industrial Goods and Services,Norden,Danmark,IFRS,OMXC25
+NDA.CO,Nordea Bank Abp,Financials,Banks,Norden,Danmark,IFRS,OMXC25
+NOVO-B.CO,Novo Nordisk,Health Care,Health Care,Norden,Danmark,IFRS,OMXC25
+NSIS-B.CO,Novonesis,Health Care,Health Care,Norden,Danmark,IFRS,OMXC25
+PNDORA.CO,Pandora,Consumer Discretionary,Consumer Products and Services,Norden,Danmark,IFRS,OMXC25
+ROCK-B.CO,Rockwool International,Materials,Construction and Materials,Norden,Danmark,IFRS,OMXC25
+RBREW.CO,Royal Unibrew,Consumer Staples,"Food, Beverage and Tobacco",Norden,Danmark,IFRS,OMXC25
+TRYG.CO,Tryg,Financials,Insurance,Norden,Danmark,IFRS,OMXC25
+VWS.CO,Vestas Wind Systems,Energy,Energy,Norden,Danmark,IFRS,OMXC25
+ZEAL.CO,Zealand Pharma,Health Care,Health Care,Norden,Danmark,IFRS,OMXC25
+ORSTED.CO,Ørsted,Utilities,Utilities,Norden,Danmark,IFRS,OMXC25
+ELISA.HE,Elisa,Communication Services,Communication Services,Norden,Finland,IFRS,OMXH25
+FORTUM.HE,Fortum,Utilities,Utilities,Norden,Finland,IFRS,OMXH25
+HIAB.HE,Hiab,Industrials,Industrials,Norden,Finland,IFRS,OMXH25
+HUH1V.HE,Huhtamäki,Industrials,Industrials,Norden,Finland,IFRS,OMXH25
+KALMAR.HE,Kalmar  B,Industrials,Industrials,Norden,Finland,IFRS,OMXH25
+KEMIRA.HE,Kemira,Materials,Materials,Norden,Finland,IFRS,OMXH25
+KESKOB.HE,Kesko B,Consumer Staples,Consumer Staples,Norden,Finland,IFRS,OMXH25
+KOJAMO.HE,Kojamo,Real Estate,Real Estate,Norden,Finland,IFRS,OMXH25
+KNEBV.HE,KONE,Industrials,Industrials,Norden,Finland,IFRS,OMXH25
+KCR.HE,Konecranes,Industrials,Industrials,Norden,Finland,IFRS,OMXH25
+MANTA.HE,Mandatum,Financials,Financials,Norden,Finland,IFRS,OMXH25
+METSO.HE,Metso,Industrials,Industrials,Norden,Finland,IFRS,OMXH25
+NESTE.HE,Neste,Energy,Energy,Norden,Finland,IFRS,OMXH25
+NOKIA.HE,Nokia,Information Technology,Information Technology,Norden,Finland,IFRS,OMXH25
+TYRES.HE,Nokian Tyres,Consumer Discretionary,Consumer Discretionary,Norden,Finland,IFRS,OMXH25
+NDA-FI.HE,Nordea,Financials,Financials,Norden,Finland,IFRS,OMXH25
+ORNBV.HE,Orion,Health Care,Health Care,Norden,Finland,IFRS,OMXH25
+OUT1V.HE,Outokumpu,Materials,Materials,Norden,Finland,IFRS,OMXH25
+QTCOM.HE,Qt Group,Information Technology,Information Technology,Norden,Finland,IFRS,OMXH25
+SAMPO.HE,Sampo A,Financials,Financials,Norden,Finland,IFRS,OMXH25
+STERV.HE,Stora Enso R,Materials,Materials,Norden,Finland,IFRS,OMXH25
+TIETO.HE,TietoEVRY,Information Technology,Information Technology,Norden,Finland,IFRS,OMXH25
+UPM.HE,UPM-Kymmene,Materials,Materials,Norden,Finland,IFRS,OMXH25
+VALMT.HE,Valmet,Industrials,Industrials,Norden,Finland,IFRS,OMXH25
+WRT1V.HE,Wärtsilä,Industrials,Industrials,Norden,Finland,IFRS,OMXH25
+ADS.DE,Adidas,Consumer Discretionary,Apparel,Europa,Tyskland,IFRS,DAX
+AIR.PA,Airbus,Industrials,Aerospace & Defence,Europa,Frankrike,IFRS,"DAX, CAC 40"
+ALV.DE,Allianz,Financials,Financial Services,Europa,Tyskland,IFRS,DAX
+BAS.DE,BASF,Materials,Chemicals,Europa,Tyskland,IFRS,DAX
+BAYN.DE,Bayer,Health Care,Pharmaceuticals,Europa,Tyskland,IFRS,DAX
+BEI.DE,Beiersdorf,Consumer Discretionary,Consumer goods,Europa,Tyskland,IFRS,DAX
+BMW.DE,BMW,Consumer Discretionary,Automotive,Europa,Tyskland,IFRS,DAX
+BNR.DE,Brenntag,Industrials,Distribution,Europa,Tyskland,IFRS,DAX
+CBK.DE,Commerzbank,Financials,Financial Services,Europa,Tyskland,IFRS,DAX
+CON.DE,Continental,Consumer Discretionary,Automotive,Europa,Tyskland,IFRS,DAX
+DTG.DE,Daimler Truck,Consumer Discretionary,Automotive,Europa,Tyskland,IFRS,DAX
+DBK.DE,Deutsche Bank,Financials,Financial Services,Europa,Tyskland,IFRS,DAX
+DB1.DE,Deutsche Börse,Financials,Financial Services,Europa,Tyskland,IFRS,DAX
+DHL.DE,Deutsche Post,Industrials,Logistics,Europa,Tyskland,IFRS,DAX
+DTE.DE,Deutsche Telekom,Communication Services,Telecommunication,Europa,Tyskland,IFRS,DAX
+EOAN.DE,E.ON,Utilities,Utilities,Europa,Tyskland,IFRS,DAX
+FRE.DE,Fresenius,Health Care,Healthcare,Europa,Tyskland,IFRS,"DAX, MDAX"
+FME.DE,Fresenius Medical Care,Health Care,Healthcare,Europa,Tyskland,IFRS,DAX
+G1A.DE,GEA Group,Industrials,Mechanical Engineering,Europa,Tyskland,IFRS,"DAX, MDAX"
+HNR1.DE,Hannover Re,Financials,Insurance,Europa,Tyskland,IFRS,DAX
+HEI.DE,Heidelberg Materials,Materials,Construction Materials,Europa,Tyskland,IFRS,DAX
+HEN3.DE,Henkel,Consumer Discretionary,Consumer Goods,Europa,Tyskland,IFRS,DAX
+IFX.DE,Infineon Technologies,Information Technology,Technology,Europa,Tyskland,IFRS,DAX
+MBG.DE,Mercedes-Benz Group,Consumer Discretionary,Automotive,Europa,Tyskland,IFRS,DAX
+MRK.DE,Merck,Health Care,Pharmaceuticals,Europa,Tyskland,IFRS,DAX
+MTX.DE,MTU Aero Engines,Industrials,Aerospace & Defence,Europa,Tyskland,IFRS,DAX
+MUV2.DE,Munich Re,Financials,Financial Services,Europa,Tyskland,IFRS,DAX
+PAH3.DE,Porsche SE,Consumer Discretionary,Automotive,Europa,Tyskland,IFRS,DAX
+QIA.DE,Qiagen,Health Care,Biotech,Europa,Tyskland,IFRS,DAX
+RHM.DE,Rheinmetall,Industrials,Aerospace & Defence,Europa,Tyskland,IFRS,DAX
+RWE.DE,RWE,Utilities,Utilities,Europa,Tyskland,IFRS,DAX
+SAP.DE,SAP,Information Technology,Technology,Europa,Tyskland,IFRS,DAX
+G24.DE,Scout24,Consumer Discretionary,E-Commerce,Europa,Tyskland,IFRS,"DAX, MDAX"
+SIE.DE,Siemens,Industrials,Industrials,Europa,Tyskland,IFRS,DAX
+ENR.DE,Siemens Energy,Energy,Energy technology,Europa,Tyskland,IFRS,DAX
+SHL.DE,Siemens Healthineers,Health Care,Medical Equipment,Europa,Tyskland,IFRS,DAX
+SY1.DE,Symrise,Materials,Chemicals,Europa,Tyskland,IFRS,DAX
+VOW3.DE,Volkswagen Group,Consumer Discretionary,Automotive,Europa,Tyskland,IFRS,DAX
+VNA.DE,Vonovia,Real Estate,Real Estate,Europa,Tyskland,IFRS,DAX
+ZAL.DE,Zalando,Consumer Discretionary,E-Commerce,Europa,Tyskland,IFRS,DAX
+AIXA.DE,Aixtron,Information Technology,Semiconductor industry,Europa,Tyskland,IFRS,MDAX
+AT1.DE,Aroundtown,Real Estate,Real estate,Europa,Tyskland,IFRS,MDAX
+NDA.DE,Aurubis,Materials,Metals,Europa,Tyskland,IFRS,MDAX
+BC8.DE,Bechtle,Information Technology,IT services,Europa,Tyskland,IFRS,MDAX
+BFSA.DE,Befesa,Industrials,Waste management,Europa,Tyskland,IFRS,MDAX
+GBF.DE,Bilfinger,Annet,,Europa,Tyskland,IFRS,MDAX
+AFX.DE,Carl Zeiss Meditec,Information Technology,Medical technology,Europa,Tyskland,IFRS,MDAX
+EVD.DE,CTS Eventim,Consumer Discretionary,Leisure-events,Europa,Tyskland,IFRS,MDAX
+DHER.DE,Delivery Hero,Consumer Discretionary,Delivery service,Europa,Tyskland,IFRS,MDAX
+LHA.DE,Lufthansa,Consumer Discretionary,Airlines,Europa,Tyskland,IFRS,MDAX
+ECV.DE,Encavis,Utilities,Renewable energy,Europa,Tyskland,IFRS,MDAX
+EVK.DE,Evonik,Materials,Chemistry,Europa,Tyskland,IFRS,MDAX
+EVT.DE,Evotec,Information Technology,Biotechnology,Europa,Tyskland,IFRS,MDAX
+FRA.DE,Fraport,Industrials,Airport operator,Europa,Tyskland,IFRS,MDAX
+FNTN.DE,Freenet,Communication Services,Telecommunications,Europa,Tyskland,IFRS,MDAX
+FPE3.DE,Fuchs Petrolub,Materials,Chemistry,Europa,Tyskland,IFRS,MDAX
+GXI.DE,Gerresheimer,Materials,Packaging,Europa,Tyskland,IFRS,MDAX
+HLE.DE,Hella,Consumer Discretionary,Automotive,Europa,Tyskland,IFRS,MDAX
+HFG.DE,HelloFresh,Consumer Discretionary,Meal kit,Europa,Tyskland,IFRS,MDAX
+HAG.DE,Hensoldt,Industrials,Defence,Europa,Tyskland,IFRS,MDAX
+HOT.DE,Hochtief,Industrials,Construction,Europa,Tyskland,IFRS,MDAX
+BOSS.DE,Hugo Boss,Consumer Discretionary,"Clothing, Accessories",Europa,Tyskland,IFRS,MDAX
+JEN.DE,Jenoptik,Annet,,Europa,Tyskland,IFRS,MDAX
+JUN3.DE,Jungheinrich,Industrials,"Intralogistics, Mechanical engineering",Europa,Tyskland,IFRS,MDAX
+SDF.DE,K+S,Materials,Mining (fertilizer and salt),Europa,Tyskland,IFRS,MDAX
+KGX.DE,KION Group,Annet,Handling equipment,Europa,Tyskland,IFRS,MDAX
+KBX.DE,Knorr-Bremse,Annet,Manufacturing,Europa,Tyskland,IFRS,MDAX
+KRN.DE,Krones,Annet,,Europa,Tyskland,IFRS,MDAX
+LXS.DE,Lanxess,Materials,Chemistry,Europa,Tyskland,IFRS,MDAX
+LEG.DE,LEG Immobilien,Real Estate,Real estate,Europa,Tyskland,IFRS,MDAX
+NEM.DE,Nemetschek,Information Technology,Software,Europa,Tyskland,IFRS,MDAX
+NDX1.DE,Nordex,Annet,,Europa,Tyskland,IFRS,MDAX
+PUM.DE,Puma,Consumer Discretionary,Sports equipment,Europa,Tyskland,IFRS,MDAX
+RAA.DE,Rational,Annet,Manufacturing,Europa,Tyskland,IFRS,MDAX
+RDC.DE,Redcare Pharmacy,Health Care,Pharmacy,Europa,Tyskland,IFRS,MDAX
+RRTL.DE,RTL Group,Communication Services,Media,Europa,Tyskland,IFRS,MDAX
+WAF.DE,Siltronic,Information Technology,Semiconductor industry,Europa,Tyskland,IFRS,MDAX
+STM.DE,Stabilus,Consumer Discretionary,Automotive,Europa,Tyskland,IFRS,MDAX
+SAX.DE,Ströer,Communication Services,Media,Europa,Tyskland,IFRS,MDAX
+TEG.DE,TAG Tegernsee Immobilien und Beteiligung,Real Estate,Real estate,Europa,Tyskland,IFRS,MDAX
+TLX.DE,Talanx,Real Estate,Real Estate,Europa,Tyskland,IFRS,MDAX
+TMV.DE,TeamViewer,Information Technology,Software,Europa,Tyskland,IFRS,MDAX
+TKA.DE,ThyssenKrupp,Annet,Conglomerate,Europa,Tyskland,IFRS,MDAX
+8TRA.DE,Traton,Annet,,Europa,Tyskland,IFRS,MDAX
+TUI1.DE,TUI,Annet,Tourism,Europa,Tyskland,IFRS,MDAX
+UTDI.DE,United Internet,Communication Services,Telecommunications,Europa,Tyskland,IFRS,MDAX
+WCH.DE,Wacker Chemie,Materials,Chemistry,Europa,Tyskland,IFRS,MDAX
+AC.PA,Accor,Consumer Discretionary,Consumer Services,Europa,Frankrike,IFRS,CAC 40
+AI.PA,Air Liquide,Materials,Basic Materials,Europa,Frankrike,IFRS,CAC 40
+MT.AS,ArcelorMittal,Materials,Basic Materials,Europa,Nederland,IFRS,"CAC 40, AEX"
+CS.PA,Axa,Financials,Financial Services,Europa,Frankrike,IFRS,CAC 40
+BNP.PA,BNP Paribas,Financials,Financial Services,Europa,Frankrike,IFRS,CAC 40
+EN.PA,Bouygues,Industrials,Industrials,Europa,Frankrike,IFRS,CAC 40
+BVI.PA,Bureau Veritas,Industrials,Industrials,Europa,Frankrike,IFRS,CAC 40
+CAP.PA,Capgemini,Information Technology,Technology,Europa,Frankrike,IFRS,CAC 40
+CA.PA,Carrefour,Consumer Discretionary,Consumer Defensive,Europa,Frankrike,IFRS,CAC 40
+ACA.PA,Crédit Agricole,Financials,Financial Services,Europa,Frankrike,IFRS,CAC 40
+BN.PA,Danone,Consumer Discretionary,Consumer Defensive,Europa,Frankrike,IFRS,CAC 40
+DSY.PA,Dassault Systèmes,Information Technology,Technology,Europa,Frankrike,IFRS,CAC 40
+FGR.PA,Eiffage,Industrials,Industrials,Europa,Frankrike,IFRS,CAC 40
+ENGI.PA,Engie,Utilities,Utilities,Europa,Frankrike,IFRS,CAC 40
+EL.PA,EssilorLuxottica,Health Care,Healthcare,Europa,Frankrike,IFRS,CAC 40
+ERF.PA,Eurofins Scientific,Health Care,Healthcare,Europa,Frankrike,IFRS,CAC 40
+ENX.PA,Euronext,Financials,Financial Services,Europa,Frankrike,IFRS,CAC 40
+RMS.PA,Hermès,Consumer Discretionary,Consumer Cyclical,Europa,Frankrike,IFRS,CAC 40
+KER.PA,Kering,Consumer Discretionary,Consumer Cyclical,Europa,Frankrike,IFRS,CAC 40
+OR.PA,L'Oréal,Consumer Discretionary,Consumer Defensive,Europa,Frankrike,IFRS,CAC 40
+LR.PA,Legrand,Industrials,Industrials,Europa,Frankrike,IFRS,CAC 40
+MC.PA,LVMH,Consumer Discretionary,Consumer Cyclical,Europa,Frankrike,IFRS,CAC 40
+ML.PA,Michelin,Industrials,Industrials,Europa,Frankrike,IFRS,CAC 40
+ORA.PA,Orange,Communication Services,Communication Services,Europa,Frankrike,IFRS,CAC 40
+RI.PA,Pernod Ricard,Consumer Discretionary,Consumer Defensive,Europa,Frankrike,IFRS,CAC 40
+PUB.PA,Publicis,Communication Services,Communication Services,Europa,Frankrike,IFRS,CAC 40
+RNO.PA,Renault,Consumer Discretionary,Consumer Cyclical,Europa,Frankrike,IFRS,CAC 40
+SAF.PA,Safran,Industrials,Industrials,Europa,Frankrike,IFRS,CAC 40
+SGO.PA,Saint-Gobain,Industrials,Industrials,Europa,Frankrike,IFRS,CAC 40
+SAN.PA,Sanofi,Health Care,Healthcare,Europa,Frankrike,IFRS,CAC 40
+SU.PA,Schneider Electric,Industrials,Industrials,Europa,Frankrike,IFRS,CAC 40
+GLE.PA,Société Générale,Financials,Financial Services,Europa,Frankrike,IFRS,CAC 40
+STLAP.PA,Stellantis,Consumer Discretionary,Consumer Cyclical,Europa,Frankrike,IFRS,CAC 40
+STMPA.PA,STMicroelectronics,Information Technology,Technology,Europa,Frankrike,IFRS,CAC 40
+HO.PA,Thales,Industrials,Industrials,Europa,Frankrike,IFRS,CAC 40
+TTE.PA,TotalEnergies,Energy,Energy,Europa,Frankrike,IFRS,CAC 40
+URW.PA,Unibail-Rodamco-Westfield,Real Estate,Real Estate,Europa,Frankrike,IFRS,CAC 40
+VIE.PA,Veolia,Industrials,Industrials,Europa,Frankrike,IFRS,CAC 40
+DG.PA,Vinci,Industrials,Industrials,Europa,Frankrike,IFRS,CAC 40
+ABN.AS,ABN AMRO,Financials,Financials,Europa,Nederland,IFRS,AEX
+ADYEN.AS,Adyen,Industrials,Industrials,Europa,Nederland,IFRS,AEX
+AGN.AS,Aegon,Financials,Financials,Europa,Nederland,IFRS,AEX
+AD.AS,Ahold Delhaize,Consumer Staples,Consumer Staples,Europa,Nederland,IFRS,AEX
+AKZA.AS,AkzoNobel,Materials,Basic Materials,Europa,Nederland,IFRS,AEX
+ASM.AS,ASM International,Information Technology,Technology,Europa,Nederland,IFRS,AEX
+ASML.AS,ASML Holding,Information Technology,Technology,Europa,Nederland,IFRS,AEX
+ASRNL.AS,ASR Nederland,Financials,Financials,Europa,Nederland,IFRS,AEX
+BESI.AS,BE Semiconductors,Information Technology,Technology,Europa,Nederland,IFRS,AEX
+DSFIR.AS,DSM Firmenich AG,Consumer Staples,Consumer Staples,Europa,Nederland,IFRS,AEX
+EXO.AS,Exor,Financials,Financials,Europa,Nederland,IFRS,AEX
+HEIA.AS,Heineken,Consumer Staples,Consumer Staples,Europa,Nederland,IFRS,AEX
+IMCD.AS,IMCD,Materials,Basic Materials,Europa,Nederland,IFRS,AEX
+INGA.AS,ING Group,Financials,Financials,Europa,Nederland,IFRS,AEX
+KPN.AS,KPN,Communication Services,Telecommunications,Europa,Nederland,IFRS,AEX
+NN.AS,NN Group,Financials,Financials,Europa,Nederland,IFRS,AEX
+PHIA.AS,Philips,Health Care,Health Care,Europa,Nederland,IFRS,AEX
+PRX.AS,Prosus,Information Technology,Technology,Europa,Nederland,IFRS,AEX
+RAND.AS,Randstad,Industrials,Industrials,Europa,Nederland,IFRS,AEX
+REN.AS,RELX,Consumer Discretionary,Consumer Discretionary,Europa,Nederland,IFRS,AEX
+SHELL.AS,Shell plc,Energy,Energy,Europa,Nederland,IFRS,AEX
+UMG.AS,Universal Music Group,Consumer Discretionary,Consumer Discretionary,Europa,Nederland,IFRS,AEX
+UNA.AS,Unilever,Consumer Staples,Consumer Staples,Europa,Nederland,IFRS,AEX
+WKL.AS,Wolters Kluwer,Consumer Discretionary,Consumer Discretionary,Europa,Nederland,IFRS,AEX
+ABI.BR,AB InBev,Consumer Staples,Consumer Staples,Europa,Belgia,IFRS,BEL 20
+ACKB.BR,Ackermans & van Haaren,Industrials,Industrials,Europa,Belgia,IFRS,BEL 20
+AED.BR,Aedifica,Real Estate,Real Estate,Europa,Belgia,IFRS,BEL 20
+AGS.BR,Ageas,Financials,Financials,Europa,Belgia,IFRS,BEL 20
+ARGX.BR,arGEN-X,Health Care,Health Care,Europa,Belgia,IFRS,BEL 20
+APAM.BR,Aperam,Materials,Basic Materials,Europa,Belgia,IFRS,BEL 20
+AZE.BR,Azelis Group,Industrials,Industrials,Europa,Belgia,IFRS,BEL 20
+DIE.BR,D'Ieteren,Consumer Discretionary,Consumer Discretionary,Europa,Belgia,IFRS,BEL 20
+ELI.BR,Elia Group,Utilities,Utilities,Europa,Belgia,IFRS,BEL 20
+GBLB.BR,GBL,Financials,Financials,Europa,Belgia,IFRS,BEL 20
+KBC.BR,KBC,Financials,Financials,Europa,Belgia,IFRS,BEL 20
+LOTB.BR,Lotus Bakeries,Consumer Staples,Consumer Staples,Europa,Belgia,IFRS,BEL 20
+MELE.BR,Melexis,Information Technology,Electronic Equipment,Europa,Belgia,IFRS,BEL 20
+MONT.BR,Montea,Real Estate,Real Estate,Europa,Belgia,IFRS,BEL 20
+SOF.BR,Sofina,Financials,Financials,Europa,Belgia,IFRS,BEL 20
+SOLB.BR,Solvay,Materials,Basic Materials,Europa,Belgia,IFRS,BEL 20
+SYENS.BR,Syensqo,Materials,Basic Materials,Europa,Belgia,IFRS,BEL 20
+UCB.BR,UCB,Health Care,Health Care,Europa,Belgia,IFRS,BEL 20
+UMI.BR,Umicore,Materials,Basic Materials,Europa,Belgia,IFRS,BEL 20
+WDP.BR,WDP,Real Estate,Real Estate,Europa,Belgia,IFRS,BEL 20
+ACS.MC,ACS,Industrials,Construction,Europa,Spania,IFRS,IBEX 35
+ACX.MC,Acerinox,Materials,Steel,Europa,Spania,IFRS,IBEX 35
+AMS.MC,Amadeus IT Group,Annet,Tourism,Europa,Spania,IFRS,IBEX 35
+ANA.MC,Acciona,Industrials,Construction,Europa,Spania,IFRS,IBEX 35
+ANE.MC,Acciona Energía,Energy,Energy,Europa,Spania,IFRS,IBEX 35
+BBVA.MC,BBVA,Financials,Financial Services,Europa,Spania,IFRS,IBEX 35
+BKT.MC,Bankinter,Financials,Financial Services,Europa,Spania,IFRS,IBEX 35
+CABK.MC,CaixaBank,Financials,Financial Services,Europa,Spania,IFRS,IBEX 35
+CLNX.MC,Cellnex Telecom,Communication Services,Telecommunications,Europa,Spania,IFRS,IBEX 35
+COL.MC,Inmobiliaria Colonial,Real Estate,Real Estate,Europa,Spania,IFRS,IBEX 35
+AENA.MC,AENA,Annet,Aviation,Europa,Spania,IFRS,IBEX 35
+ELE.MC,Endesa,Energy,Energy,Europa,Spania,IFRS,IBEX 35
+ENG.MC,Enagás,Energy,Energy,Europa,Spania,IFRS,IBEX 35
+FDR.MC,Fluidra,Annet,Manufacturing,Europa,Spania,IFRS,IBEX 35
+FER.MC,Ferrovial,Annet,Infrastructure,Europa,Spania,IFRS,IBEX 35
+GRF.MC,Grifols,Health Care,Pharmaceuticals,Europa,Spania,IFRS,IBEX 35
+IAG.MC,International Airlines Group,Annet,Aviation,Europa,Spania,IFRS,IBEX 35
+IBE.MC,Iberdrola,Energy,Energy,Europa,Spania,IFRS,IBEX 35
+IDR.MC,Indra,Information Technology,Information Technology,Europa,Spania,IFRS,IBEX 35
+ITX.MC,Inditex,Consumer Discretionary,Textile,Europa,Spania,IFRS,IBEX 35
+LOG.MC,Logista,Industrials,Logistics,Europa,Spania,IFRS,IBEX 35
+MAP.MC,Mapfre,Financials,Insurance,Europa,Spania,IFRS,IBEX 35
+MRL.MC,Merlin Properties,Real Estate,Real Estate,Europa,Spania,IFRS,IBEX 35
+MTS.MC,ArcelorMittal,Materials,Steel,Europa,Spania,IFRS,IBEX 35
+NTGY.MC,Naturgy,Energy,Energy,Europa,Spania,IFRS,IBEX 35
+PUIG.MC,Puig,Annet,Clothes and Cosmetics,Europa,Spania,IFRS,IBEX 35
+RED.MC,Redeia Corporación,Energy,Energy,Europa,Spania,IFRS,IBEX 35
+REP.MC,Repsol,Energy,Oil and Gas,Europa,Spania,IFRS,IBEX 35
+ROVI.MC,Laboratorios Rovi,Health Care,Pharmaceuticals,Europa,Spania,IFRS,IBEX 35
+SAB.MC,Banco Sabadell,Financials,Financial Services,Europa,Spania,IFRS,IBEX 35
+SAN.MC,Santander,Financials,Financial Services,Europa,Spania,IFRS,IBEX 35
+SCYR.MC,Sacyr,Industrials,Construction,Europa,Spania,IFRS,IBEX 35
+SLR.MC,Solaria,Energy,Solar Energy,Europa,Spania,IFRS,IBEX 35
+TEF.MC,Telefónica,Communication Services,Telecommunications,Europa,Spania,IFRS,IBEX 35
+UNI.MC,Unicaja,Financials,Financial Services,Europa,Spania,IFRS,IBEX 35
+A2A.MI,A2A,Utilities,Utilities,Europa,Italia,IFRS,FTSE MIB
+AMP.MI,Amplifon,Health Care,Health Care,Europa,Italia,IFRS,FTSE MIB
+AVIO.MI,Avio,Industrials,Aerospace,Europa,Italia,IFRS,FTSE MIB
+AZM.MI,Azimut,Financials,Financial Services,Europa,Italia,IFRS,FTSE MIB
+BGN.MI,Banca Generali,Financials,Banks,Europa,Italia,IFRS,FTSE MIB
+BMED.MI,Banca Mediolanum,Financials,Financial Services,Europa,Italia,IFRS,FTSE MIB
+BMPS.MI,Banca Monte dei Paschi di Siena,Financials,Banks,Europa,Italia,IFRS,FTSE MIB
+BAMI.MI,Banco BPM,Financials,Banks,Europa,Italia,IFRS,FTSE MIB
+BPE.MI,BPER Banca,Financials,Banks,Europa,Italia,IFRS,FTSE MIB
+BC.MI,Brunello Cucinelli,Consumer Discretionary,Consumer Products and Services,Europa,Italia,IFRS,FTSE MIB
+BZU.MI,Buzzi,Materials,Construction and Materials,Europa,Italia,IFRS,FTSE MIB
+CPR.MI,Campari,Consumer Staples,"Food, Beverage and Tobacco",Europa,Italia,IFRS,FTSE MIB
+ENEL.MI,Enel,Utilities,Utilities,Europa,Italia,IFRS,FTSE MIB
+ENI.MI,Eni,Energy,Energy,Europa,Italia,IFRS,FTSE MIB
+RACE.MI,Ferrari,Consumer Discretionary,Automobiles and Parts,Europa,Italia,IFRS,FTSE MIB
+FCT.MI,Fincantieri,Industrials,Shipbuilding,Europa,Italia,IFRS,FTSE MIB
+FBK.MI,FinecoBank,Financials,Banks,Europa,Italia,IFRS,FTSE MIB
+G.MI,Generali,Financials,Insurance,Europa,Italia,IFRS,FTSE MIB
+HER.MI,Hera,Utilities,Utilities,Europa,Italia,IFRS,FTSE MIB
+ISP.MI,Intesa Sanpaolo,Financials,Banks,Europa,Italia,IFRS,FTSE MIB
+INW.MI,INWIT,Communication Services,Telecommunications,Europa,Italia,IFRS,FTSE MIB
+IG.MI,Italgas,Utilities,Utilities,Europa,Italia,IFRS,FTSE MIB
+LDO.MI,Leonardo,Industrials,Industrial Goods and Services,Europa,Italia,IFRS,FTSE MIB
+LTMC.MI,Lottomatica Group,Consumer Discretionary,Gambling,Europa,Italia,IFRS,FTSE MIB
+MB.MI,Mediobanca,Financials,Banks,Europa,Italia,IFRS,FTSE MIB
+MONC.MI,Moncler,Consumer Discretionary,Consumer Products and Services,Europa,Italia,IFRS,FTSE MIB
+NEXI.MI,Nexi,Industrials,Industrial Goods and Services,Europa,Italia,IFRS,FTSE MIB
+PIRC.MI,Pirelli & C.,Consumer Discretionary,Automobiles and Parts,Europa,Italia,IFRS,FTSE MIB
+PST.MI,Poste italiane,Financials,Financial Services,Europa,Italia,IFRS,FTSE MIB
+PRY.MI,Prysmian,Industrials,Industrial Goods and Services,Europa,Italia,IFRS,FTSE MIB
+SPM.MI,Saipem,Energy,Energy,Europa,Italia,IFRS,FTSE MIB
+SRG.MI,Snam,Energy,Energy,Europa,Italia,IFRS,FTSE MIB
+STLAM.MI,Stellantis,Consumer Discretionary,Automobiles and Parts,Europa,Italia,IFRS,FTSE MIB
+STMMI.MI,STMicroelectronics,Information Technology,Technology,Europa,Italia,IFRS,FTSE MIB
+TPRO.MI,Technoprobe,Information Technology,Technology,Europa,Italia,IFRS,FTSE MIB
+TIT.MI,Telecom Italia,Communication Services,Telecommunications,Europa,Italia,IFRS,FTSE MIB
+TEN.MI,Tenaris,Energy,Energy,Europa,Italia,IFRS,FTSE MIB
+TRN.MI,Terna,Utilities,Utilities,Europa,Italia,IFRS,FTSE MIB
+UCG.MI,UniCredit,Financials,Banks,Europa,Italia,IFRS,FTSE MIB
+UNI.MI,Unipol,Financials,Insurance,Europa,Italia,IFRS,FTSE MIB
+NOVN.SW,Novartis International AG,Health Care,Health care,Europa,Sveits,IFRS,SMI
+ROG.SW,Roche Holding AG,Health Care,Health care,Europa,Sveits,IFRS,SMI
+NESN.SW,Nestlé SA,Consumer Staples,Retail staples,Europa,Sveits,IFRS,SMI
+ABBN.SW,ABB Ltd,Industrials,Industrials,Europa,Sveits,IFRS,SMI
+UBSG.SW,UBS Group AG,Financials,Financials,Europa,Sveits,IFRS,SMI
+CFR.SW,Compagnie Financière Richemont SA,Consumer Discretionary,Retail discretionary,Europa,Sveits,IFRS,SMI
+ZURN.SW,Zurich Insurance Group AG,Financials,Financials,Europa,Sveits,IFRS,SMI
+HOLN.SW,Holcim Limited,Materials,Materials,Europa,Sveits,IFRS,SMI
+SREN.SW,Swiss Reinsurance Company Ltd,Financials,Financials,Europa,Sveits,IFRS,SMI
+LONN.SW,Lonza Group AG,Health Care,Healthcare,Europa,Sveits,IFRS,SMI
+SDZ.SW,Sandoz,Health Care,Healthcare,Europa,Sveits,IFRS,SMI
+GIVN.SW,Givaudan SA,Materials,Materials,Europa,Sveits,IFRS,SMI
+ALC.SW,Alcon Inc,Health Care,Health care,Europa,Sveits,IFRS,SMI
+SIKA.SW,Sika AG,Materials,Materials,Europa,Sveits,IFRS,SMI
+AMRZ.SW,Amrize AG,Materials,Materials,Europa,Sveits,IFRS,SMI
+SLHN.SW,Swiss Life Holding AG,Financials,Financials,Europa,Sveits,IFRS,SMI
+GALD.SW,Galderma,Health Care,Healthcare,Europa,Sveits,IFRS,SMI
+GEBN.SW,Geberit AG,Industrials,Industrials,Europa,Sveits,IFRS,SMI
+PGHN.SW,Partners Group Holding AG,Financials,Financials,Europa,Sveits,IFRS,SMI
+LOGN.SW,Logitech International SA,Information Technology,Information technology,Europa,Sveits,IFRS,SMI
+III.L,3i,Financials,Investment Banking and Brokerage Services,Europa,Storbritannia,IFRS,FTSE 100
+ABDN.L,Aberdeen Group,Financials,Investment Banking and Brokerage Services,Europa,Storbritannia,IFRS,FTSE 100
+ADM.L,Admiral Group,Financials,Non-life Insurance,Europa,Storbritannia,IFRS,FTSE 100
+AAF.L,Airtel Africa,Communication Services,Telecommunications Service Providers,Europa,Storbritannia,IFRS,FTSE 100
+ALW.L,Alliance Witan,Annet,Closed End Investments,Europa,Storbritannia,IFRS,FTSE 100
+AAL.L,Anglo American plc,Materials,Industrial Metals and Mining,Europa,Storbritannia,IFRS,FTSE 100
+ANTO.L,Antofagasta plc,Materials,Industrial Metals and Mining,Europa,Storbritannia,IFRS,FTSE 100
+ABF.L,Associated British Foods,Consumer Staples,Food Producers,Europa,Storbritannia,IFRS,FTSE 100
+AZN.L,AstraZeneca,Information Technology,"Pharmaceuticals, Biotechnology and Marijuana Producers",Europa,Storbritannia,IFRS,FTSE 100
+AUTO.L,Autotrader Group,Information Technology,Software and Computer Services,Europa,Storbritannia,IFRS,FTSE 100
+AV.L,Aviva,Financials,Life Insurance,Europa,Storbritannia,IFRS,FTSE 100
+BAB.L,Babcock International,Industrials,Aerospace and Defense,Europa,Storbritannia,IFRS,FTSE 100
+BA.L,BAE Systems,Industrials,Aerospace and Defense,Europa,Storbritannia,IFRS,FTSE 100
+BBY.L,Balfour Beatty,Materials,Construction and Materials,Europa,Storbritannia,IFRS,FTSE 100
+BARC.L,Barclays,Financials,Banks,Europa,Storbritannia,IFRS,FTSE 100
+BTRW.L,Barratt Redrow,Consumer Staples,Household Goods and Home Construction,Europa,Storbritannia,IFRS,FTSE 100
+BP.L,BP,Utilities,Non-Renewable Energy,Europa,Storbritannia,IFRS,FTSE 100
+BATS.L,British American Tobacco,Consumer Staples,Tobacco,Europa,Storbritannia,IFRS,FTSE 100
+BLND.L,British Land,Real Estate,Real Estate Investment Trusts,Europa,Storbritannia,IFRS,FTSE 100
+BT-A.L,BT Group,Communication Services,Telecommunications Service Providers,Europa,Storbritannia,IFRS,FTSE 100
+BNZL.L,Bunzl,Industrials,General Industrials,Europa,Storbritannia,IFRS,FTSE 100
+BRBY.L,Burberry Group,Consumer Staples,Personal Goods,Europa,Storbritannia,IFRS,FTSE 100
+CNA.L,Centrica,Utilities,"Gas, Water and Multi-utilities",Europa,Storbritannia,IFRS,FTSE 100
+CCEP.L,Coca-Cola Europacific Partners,Consumer Staples,Beverages,Europa,Storbritannia,IFRS,FTSE 100
+CCH.L,Coca-Cola HBC,Consumer Staples,Beverages,Europa,Storbritannia,IFRS,FTSE 100
+CPG.L,Compass Group,Consumer Discretionary,Consumer Services,Europa,Storbritannia,IFRS,FTSE 100
+CCC.L,Computacenter,Information Technology,Software and Computer Services,Europa,Storbritannia,IFRS,FTSE 100
+CTEC.L,Convatec,Health Care,Medical Equipment and Services,Europa,Storbritannia,IFRS,FTSE 100
+CRDA.L,Croda International,Materials,Chemicals,Europa,Storbritannia,IFRS,FTSE 100
+DCC.L,DCC Energy,Industrials,Industrial Support Services,Europa,Storbritannia,IFRS,FTSE 100
+DGE.L,Diageo,Consumer Staples,Beverages,Europa,Storbritannia,IFRS,FTSE 100
+DPLM.L,Diploma,Industrials,Industrial Support Services,Europa,Storbritannia,IFRS,FTSE 100
+EZJ.L,EasyJet,Consumer Discretionary,Travel and Leisure,Europa,Storbritannia,IFRS,FTSE 100
+EDV.L,Endeavour Mining,Materials,Precious Metals and Mining,Europa,Storbritannia,IFRS,FTSE 100
+EXPN.L,Experian,Industrials,Industrial Support Services,Europa,Storbritannia,IFRS,FTSE 100
+FCIT.L,F & C Investment Trust,Annet,Closed End Investments,Europa,Storbritannia,IFRS,FTSE 100
+FRES.L,Fresnillo plc,Materials,Precious Metals and Mining,Europa,Storbritannia,IFRS,FTSE 100
+GAW.L,Games Workshop,Consumer Discretionary,Leisure Goods,Europa,Storbritannia,IFRS,FTSE 100
+GLEN.L,Glencore,Materials,Industrial Metals and Mining,Europa,Storbritannia,IFRS,FTSE 100
+GSK.L,GSK plc,Information Technology,"Pharmaceuticals, Biotechnology and Marijuana Producers",Europa,Storbritannia,IFRS,FTSE 100
+HLN.L,Haleon,Information Technology,"Pharmaceuticals, Biotechnology and Marijuana Producers",Europa,Storbritannia,IFRS,FTSE 100
+HLMA.L,Halma plc,Utilities,Electronic and Electrical Equipment,Europa,Storbritannia,IFRS,FTSE 100
+HSX.L,Hiscox,Financials,Non-life Insurance,Europa,Storbritannia,IFRS,FTSE 100
+HWDN.L,Howdens Joinery,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 100
+HSBA.L,HSBC,Financials,Banks,Europa,Storbritannia,IFRS,FTSE 100
+ICG.L,ICG,Financials,Investment Banking and Brokerage Services,Europa,Storbritannia,IFRS,FTSE 100
+IGG.L,IG Group,Financials,Investment Banking and Brokerage Services,Europa,Storbritannia,IFRS,FTSE 100
+IHG.L,IHG Hotels & Resorts,Consumer Discretionary,Travel and Leisure,Europa,Storbritannia,IFRS,FTSE 100
+IMI.L,IMI,Utilities,Electronic and Electrical Equipment,Europa,Storbritannia,IFRS,FTSE 100
+IMB.L,Imperial Brands,Consumer Staples,Tobacco,Europa,Storbritannia,IFRS,FTSE 100
+INF.L,Informa,Communication Services,Media,Europa,Storbritannia,IFRS,FTSE 100
+IAG.L,International Airlines Group,Consumer Discretionary,Travel and Leisure,Europa,Storbritannia,IFRS,FTSE 100
+ITRK.L,Intertek,Industrials,Industrial Support Services,Europa,Storbritannia,IFRS,FTSE 100
+INVP.L,Investec,Financials,Banks,Europa,Storbritannia,IFRS,FTSE 100
+ITH.L,Ithaca Energy,Utilities,Non-Renewable Energy,Europa,Storbritannia,IFRS,FTSE 100
+JD.L,JD Sports,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 100
+BGEO.L,Lion Finance Group,Financials,Banks,Europa,Storbritannia,IFRS,FTSE 100
+KGF.L,Kingfisher plc,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 100
+LAND.L,Land Securities,Real Estate,Real Estate Investment Trusts,Europa,Storbritannia,IFRS,FTSE 100
+LGEN.L,Legal & General,Financials,Life Insurance,Europa,Storbritannia,IFRS,FTSE 100
+LLOY.L,Lloyds Banking Group,Financials,Banks,Europa,Storbritannia,IFRS,FTSE 100
+LMP.L,LondonMetric Property,Real Estate,Real Estate Investment Trusts,Europa,Storbritannia,IFRS,FTSE 100
+LSEG.L,London Stock Exchange Group,Financials,Finance and Credit Services,Europa,Storbritannia,IFRS,FTSE 100
+MNG.L,M&G,Financials,Investment Banking and Brokerage Services,Europa,Storbritannia,IFRS,FTSE 100
+MKS.L,Marks & Spencer,Consumer Staples,"Personal Care, Drug and Grocery Stores",Europa,Storbritannia,IFRS,FTSE 100
+MRO.L,Melrose Industries,Industrials,Aerospace and Defense,Europa,Storbritannia,IFRS,FTSE 100
+MTLN.L,Metlen Energy & Metals,Utilities,"Gas, Water and Multi-utilities",Europa,Storbritannia,IFRS,FTSE 100
+NG.L,National Grid plc,Utilities,"Gas, Water and Multi-utilities",Europa,Storbritannia,IFRS,FTSE 100
+NWG.L,NatWest Group,Financials,Banks,Europa,Storbritannia,IFRS,FTSE 100
+NXT.L,Next plc,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 100
+PSON.L,Pearson plc,Communication Services,Media,Europa,Storbritannia,IFRS,FTSE 100
+PSH.L,Pershing Square Holdings,Annet,Closed End Investments,Europa,Storbritannia,IFRS,FTSE 100
+PCT.L,Polar Capital Technology Trust,Annet,Closed End Investments,Europa,Storbritannia,IFRS,FTSE 100
+PRU.L,Prudential plc,Financials,Life Insurance,Europa,Storbritannia,IFRS,FTSE 100
+RKT.L,Reckitt,Consumer Staples,"Personal Care, Drug and Grocery Stores",Europa,Storbritannia,IFRS,FTSE 100
+REL.L,RELX,Information Technology,Software and Computer Services,Europa,Storbritannia,IFRS,FTSE 100
+RTO.L,Rentokil Initial,Industrials,Industrial Support Services,Europa,Storbritannia,IFRS,FTSE 100
+RIO.L,Rio Tinto,Materials,Industrial Metals and Mining,Europa,Storbritannia,IFRS,FTSE 100
+RR.L,Rolls-Royce Holdings,Industrials,Aerospace and Defense,Europa,Storbritannia,IFRS,FTSE 100
+SGE.L,Sage Group,Information Technology,Software and Computer Services,Europa,Storbritannia,IFRS,FTSE 100
+SBRY.L,Sainsbury's,Consumer Staples,"Personal Care, Drug and Grocery Stores",Europa,Storbritannia,IFRS,FTSE 100
+SMT.L,Scottish Mortgage Investment Trust,Annet,Closed End Investments,Europa,Storbritannia,IFRS,FTSE 100
+SGRO.L,Segro,Real Estate,Real Estate Investment Trusts,Europa,Storbritannia,IFRS,FTSE 100
+SVT.L,Severn Trent,Utilities,"Gas, Water and Multi-utilities",Europa,Storbritannia,IFRS,FTSE 100
+SHEL.L,Shell plc,Utilities,Non-Renewable Energy,Europa,Storbritannia,IFRS,FTSE 100
+SMIN.L,Smiths Group,Industrials,General Industrials,Europa,Storbritannia,IFRS,FTSE 100
+SN.L,Smith & Nephew,Health Care,Medical Equipment and Services,Europa,Storbritannia,IFRS,FTSE 100
+SPX.L,Spirax Group,Industrials,Industrial Engineering,Europa,Storbritannia,IFRS,FTSE 100
+SSE.L,SSE plc,Utilities,Electricity,Europa,Storbritannia,IFRS,FTSE 100
+STAN.L,Standard Chartered,Financials,Banks,Europa,Storbritannia,IFRS,FTSE 100
+SDLF.L,Standard Life,Financials,Life Insurance,Europa,Storbritannia,IFRS,FTSE 100
+STJ.L,St. James's Place,Financials,Investment Banking and Brokerage Services,Europa,Storbritannia,IFRS,FTSE 100
+TSCO.L,Tesco,Consumer Staples,"Personal Care, Drug and Grocery Stores",Europa,Storbritannia,IFRS,FTSE 100
+BBOX.L,Tritax Big Box REIT,Real Estate,Real Estate Investment Trusts,Europa,Storbritannia,IFRS,FTSE 100
+ULVR.L,Unilever,Consumer Staples,"Personal Care, Drug and Grocery Stores",Europa,Storbritannia,IFRS,FTSE 100
+UU.L,United Utilities,Utilities,"Gas, Water and Multi-utilities",Europa,Storbritannia,IFRS,FTSE 100
+VOD.L,Vodafone Group,Communication Services,Telecommunications Service Providers,Europa,Storbritannia,IFRS,FTSE 100
+WEIR.L,Weir,Industrials,Industrial Engineering,Europa,Storbritannia,IFRS,FTSE 100
+WTB.L,Whitbread,Consumer Discretionary,Travel and Leisure,Europa,Storbritannia,IFRS,FTSE 100
+WPP.L,WPP,Communication Services,Media,Europa,Storbritannia,IFRS,FTSE 100
+3IN.L,3i Infrastructure,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+FOUR.L,4imprint,Communication Services,Media,Europa,Storbritannia,IFRS,FTSE 250
+AAS.L,Aberdeen Asia Focus,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+ASL.L,Aberforth Smaller Companies Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+AEP.L,AEP Plantations,Consumer Staples,Food Producers,Europa,Storbritannia,IFRS,FTSE 250
+ALFA.L,Alfa Financial Software,Information Technology,Software and Computer Services,Europa,Storbritannia,IFRS,FTSE 250
+ATT.L,Allianz Technology Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+AMRQ.L,Amaroq,Materials,Industrial Metals and Mining,Europa,Storbritannia,IFRS,FTSE 250
+AO.L,AO World,Consumer Discretionary,Retail,Europa,Storbritannia,IFRS,FTSE 250
+APN.L,Applied Nutrition,Consumer Staples,Food Producers,Europa,Storbritannia,IFRS,FTSE 250
+ASHM.L,Ashmore Group,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+AIE.L,Ashoka India Equity Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+ASC.L,ASOS,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 250
+ATYM.L,Atalaya Mining,Materials,Industrial Metals and Mining,Europa,Storbritannia,IFRS,FTSE 250
+ATG.L,Auction Technology Group,Information Technology,Software and Computer Services,Europa,Storbritannia,IFRS,FTSE 250
+AGT.L,AVI Global Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+AVON.L,Avon Technologies,Industrials,Industrial Goods and Services,Europa,Storbritannia,IFRS,FTSE 250
+BME.L,B&M,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 250
+BGFD.L,Baillie Gifford Japan Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+USA.L,Baillie Gifford US Growth Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+BCG.L,Baltic Classifieds,Consumer Discretionary,Consumer Digital Services,Europa,Storbritannia,IFRS,FTSE 250
+BNKR.L,Bankers Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+BAG.L,A.G. Barr,Consumer Staples,Beverages,Europa,Storbritannia,IFRS,FTSE 250
+AJB.L,AJ Bell,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+BWY.L,Bellway,Consumer Discretionary,Home Construction,Europa,Storbritannia,IFRS,FTSE 250
+BKG.L,Berkeley Group Holdings,Consumer Staples,Household goods & home construction,Europa,Storbritannia,IFRS,FTSE 250
+BHMG.L,BH Macro,Annet,Hedge Funds,Europa,Storbritannia,IFRS,FTSE 250
+BYG.L,Big Yellow Group,Real Estate,Real Estate Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+BPCR.L,Biopharma Credit,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+BRGE.L,BlackRock Greater Europe Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+BRSC.L,BlackRock Smaller Companies Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+BRWM.L,BlackRock World Mining Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+BMY.L,Bloomsbury Publishing,Communication Services,Media,Europa,Storbritannia,IFRS,FTSE 250
+BOY.L,Bodycote,Industrials,Industrial Engineering,Europa,Storbritannia,IFRS,FTSE 250
+BREE.L,Breedon Group,Materials,Construction & Materials,Europa,Storbritannia,IFRS,FTSE 250
+BPT.L,Bridgepoint Group,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+BUT.L,Brunner Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+BYIT.L,Bytes Technology Group,Industrials,Aerospace & Defence,Europa,Storbritannia,IFRS,FTSE 250
+CLDN.L,Caledonia Investments,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+CGT.L,Capital Gearing Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+CWR.L,Ceres Power,Energy,Alternative Energy,Europa,Storbritannia,IFRS,FTSE 250
+CHG.L,Chemring Group,Industrials,Aerospace & Defence,Europa,Storbritannia,IFRS,FTSE 250
+CSN.L,Chesnara,Financials,Life Insurance,Europa,Storbritannia,IFRS,FTSE 250
+CTY.L,City of London Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+CKN.L,Clarkson,Consumer Discretionary,Industrial Transportation,Europa,Storbritannia,IFRS,FTSE 250
+CBG.L,Close Brothers Group,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+CMCX.L,CMC Markets,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+COA.L,Coats Group,Consumer Staples,Consumer Staples,Europa,Storbritannia,IFRS,FTSE 250
+CORD.L,Cordiant Digital Infrastructure,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+COST.L,Costain Group,Industrials,Engineering and Construction,Europa,Storbritannia,IFRS,FTSE 250
+CWK.L,Cranswick,Consumer Staples,Food Producers,Europa,Storbritannia,IFRS,FTSE 250
+CURY.L,Currys,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 250
+CVSG.L,CVS Group,Health Care,Health Care,Europa,Storbritannia,IFRS,FTSE 250
+DLN.L,Derwent London,Real Estate,Real Estate Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+DSCV.L,discoverIE,Industrials,Support Services,Europa,Storbritannia,IFRS,FTSE 250
+DOM.L,Domino's Pizza,Consumer Discretionary,Travel & Leisure,Europa,Storbritannia,IFRS,FTSE 250
+DRX.L,Drax Group,Utilities,Electricity,Europa,Storbritannia,IFRS,FTSE 250
+DOCS.L,Dr. Martens,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 250
+DNLM.L,Dunelm Group,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 250
+EDIN.L,Edinburgh Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+EWI.L,Edinburgh Worldwide Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+ELM.L,Elementis,Materials,Chemicals,Europa,Storbritannia,IFRS,FTSE 250
+ENOG.L,Energean,Energy,Oil & Gas Producers,Europa,Storbritannia,IFRS,FTSE 250
+ENQ.L,EnQuest,Energy,Oil & Gas Producers,Europa,Storbritannia,IFRS,FTSE 250
+ENT.L,Entain,Consumer Discretionary,Travel & leisure,Europa,Storbritannia,IFRS,FTSE 250
+ESCT.L,European Smaller Companies Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+EWG.L,Eurowag,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+FCSS.L,Fidelity China Special Situations,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+FEML.L,Fidelity Emerging Markets,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+FEV.L,Fidelity European Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+FSV.L,Fidelity Special Values,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+FGT.L,Finsbury Growth & Income Trust,Annet,Equity Investments,Europa,Storbritannia,IFRS,FTSE 250
+FGP.L,FirstGroup,Consumer Discretionary,Travel & Leisure,Europa,Storbritannia,IFRS,FTSE 250
+FGEN.L,Foresight Environmental Infrastructure,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+FSG.L,Foresight Group,Financials,Investment Banking and Brokerage Services,Europa,Storbritannia,IFRS,FTSE 250
+FRAS.L,Frasers Group,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 250
+FCH.L,Funding Circle,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+GFRD.L,Galliford Try,Industrials,Construction,Europa,Storbritannia,IFRS,FTSE 250
+GAMA.L,Gamma Communications,Communication Services,Telecommunications,Europa,Storbritannia,IFRS,FTSE 250
+GCP.L,GCP Infrastructure Investments,Financials,General Financial,Europa,Storbritannia,IFRS,FTSE 250
+GEN.L,Genuit Group,Materials,Construction & Materials,Europa,Storbritannia,IFRS,FTSE 250
+GNS.L,Genus,Information Technology,Pharmaceuticals & Biotechnology,Europa,Storbritannia,IFRS,FTSE 250
+DATA.L,GlobalData,Industrials,Industrial Goods and Services,Europa,Storbritannia,IFRS,FTSE 250
+GSCT.L,Global Smaller Companies Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+GDWN.L,Goodwin,Industrials,General Industrials,Europa,Storbritannia,IFRS,FTSE 250
+GFTU.L,Grafton Group,Industrials,Support Services,Europa,Storbritannia,IFRS,FTSE 250
+GRI.L,Grainger,Real Estate,Real Estate Investment & Services,Europa,Storbritannia,IFRS,FTSE 250
+GPE.L,Great Portland Estates,Real Estate,Real Estate Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+UKW.L,Greencoat UK Wind,Utilities,"Gas, Water & Multiutilities",Europa,Storbritannia,IFRS,FTSE 250
+GNC.L,Greencore,Consumer Staples,"Food, Beverage and Tobacco",Europa,Storbritannia,IFRS,FTSE 250
+GRG.L,Greggs,Consumer Staples,Food & Drug Retailers,Europa,Storbritannia,IFRS,FTSE 250
+HFD.L,Halfords,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 250
+HMSO.L,Hammerson,Real Estate,Real Estate Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+HANA.L,Hansa Investment Company,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+HBR.L,Harbour Energy,Energy,Oil & Gas Producers,Europa,Storbritannia,IFRS,FTSE 250
+HVPE.L,HarbourVest Global Private Equity,Annet,Equity Investments,Europa,Storbritannia,IFRS,FTSE 250
+HAS.L,Hays,Industrials,Support Services,Europa,Storbritannia,IFRS,FTSE 250
+HTWS.L,Helios Towers,Communication Services,Telecomms,Europa,Storbritannia,IFRS,FTSE 250
+HFEL.L,Henderson Far East Income,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+HSL.L,Henderson Smaller Companies Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+HRI.L,Herald Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+HGT.L,Hg Capital Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+HICL.L,HICL Infrastructure Company,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+HIK.L,Hikma Pharmaceuticals,Information Technology,Pharmaceuticals and Biotechnology,Europa,Storbritannia,IFRS,FTSE 250
+HILS.L,Hill & Smith,Industrials,Industrial Engineering,Europa,Storbritannia,IFRS,FTSE 250
+HFG.L,Hilton Food Group,Consumer Staples,Food Producers,Europa,Storbritannia,IFRS,FTSE 250
+HOC.L,Hochschild Mining,Materials,Basic Resources,Europa,Storbritannia,IFRS,FTSE 250
+BOWL.L,Hollywood Bowl Group,Consumer Discretionary,Travel and leisure,Europa,Storbritannia,IFRS,FTSE 250
+HTG.L,Hunting,Energy,"Oil, Gas and Coal",Europa,Storbritannia,IFRS,FTSE 250
+ICGT.L,ICG Enterprise Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+INCH.L,Inchcape,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 250
+IHP.L,IntegraFin Holdings,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+INPP.L,International Public Partnerships,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+IWG.L,International Workplace Group,Industrials,Support Services,Europa,Storbritannia,IFRS,FTSE 250
+IAD.L,Invesco Asia Dragon Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+IGET.L,Invesco Global Equity Income Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+IPO.L,IP Group,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+ITV.L,ITV,Communication Services,Media,Europa,Storbritannia,IFRS,FTSE 250
+JMAT.L,Johnson Matthey,Materials,Chemicals,Europa,Storbritannia,IFRS,FTSE 250
+JSG.L,Johnson Service Group,Industrials,Industrial Support Services,Europa,Storbritannia,IFRS,FTSE 250
+JAM.L,JPMorgan American Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+JCH.L,JPMorgan Claverhouse Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+JEMI.L,JPMorgan Emerging Markets Dividend Income,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+JMGI.L,JPMorgan Emerging Markets Growth & Income,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+JEDT.L,JPMorgan European Discovery,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+JEGI.L,JPMorgan European Growth & Income,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+JGGI.L,JPMorgan Global Growth & Income,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+JFJ.L,JPMorgan Japanese Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+JUP.L,Jupiter Fund Management,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+KNOS.L,Kainos,Information Technology,Software & Computer Services,Europa,Storbritannia,IFRS,FTSE 250
+KLR.L,Keller Group,Materials,Construction & Materials,Europa,Storbritannia,IFRS,FTSE 250
+KIE.L,Kier Group,Materials,Construction & Materials,Europa,Storbritannia,IFRS,FTSE 250
+LRE.L,Lancashire Holdings,Financials,Nonlife Insurance,Europa,Storbritannia,IFRS,FTSE 250
+LWDB.L,Law Debenture,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+EMG.L,Man Group,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+MEGP.L,ME Group International,Consumer Discretionary,Leisure Goods,Europa,Storbritannia,IFRS,FTSE 250
+MRC.L,Mercantile Investment Trust,Annet,Collective Investments,Europa,Storbritannia,IFRS,FTSE 250
+MRCH.L,Merchants Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+MNO.L,Meridian Mining,Materials,Industrial Metals and Mining,Europa,Storbritannia,IFRS,FTSE 250
+MTRO.L,Metro Bank,Financials,Banks,Europa,Storbritannia,IFRS,FTSE 250
+PAGE.L,Michael Page,Industrials,Support Services,Europa,Storbritannia,IFRS,FTSE 250
+MAB.L,Mitchells & Butlers,Consumer Discretionary,Travel & Leisure,Europa,Storbritannia,IFRS,FTSE 250
+MTO.L,Mitie,Industrials,Support Services,Europa,Storbritannia,IFRS,FTSE 250
+GROW.L,Molten Ventures,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+MNDI.L,Mondi,Materials,Containers & packaging,Europa,Storbritannia,IFRS,FTSE 250
+MNKS.L,Monks Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+MONY.L,MONY Group,Communication Services,Media,Europa,Storbritannia,IFRS,FTSE 250
+MOON.L,Moonpig,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 250
+MGAM.L,Morgan Advanced Materials,Utilities,Electronic & Electrical Equipment,Europa,Storbritannia,IFRS,FTSE 250
+MGNS.L,Morgan Sindall Group,Materials,Construction & Materials,Europa,Storbritannia,IFRS,FTSE 250
+MUT.L,Murray Income Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+MYI.L,Murray International Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+NCC.L,NCC Group,Information Technology,Software and Computer Services,Europa,Storbritannia,IFRS,FTSE 250
+NBPE.L,Neuberger Private Equity Partners,Annet,Collective Investments,Europa,Storbritannia,IFRS,FTSE 250
+N91.L,Ninety One,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+NAIT.L,North American Income Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+NAS.L,North Atlantic Smaller Companies Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+OCI.L,Oakley Capital Investments,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+OCDO.L,Ocado Group,Consumer Staples,Food & drug retailers,Europa,Storbritannia,IFRS,FTSE 250
+OSB.L,OSB Group,Financials,Banks,Europa,Storbritannia,IFRS,FTSE 250
+OXB.L,Oxford Biomedica,Information Technology,Pharmaceuticals and Biotechnology,Europa,Storbritannia,IFRS,FTSE 250
+OXIG.L,Oxford Instruments,Utilities,Electronic & Electrical Equipment,Europa,Storbritannia,IFRS,FTSE 250
+ONT.L,Oxford Nanopore Technologies,Health Care,Health Care,Europa,Storbritannia,IFRS,FTSE 250
+PHI.L,Pacific Horizon Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+PAF.L,Pan African Resources,Materials,Precious Metals and Mining,Europa,Storbritannia,IFRS,FTSE 250
+PINT.L,Pantheon Infrastructure,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+PIN.L,Pantheon International,Annet,Equity Investments,Europa,Storbritannia,IFRS,FTSE 250
+PAG.L,Paragon Banking Group,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+PEY.L,Partners Group Private Equity,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+PPET.L,Patria Private Equity Trust,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+PNN.L,Pennon Group,Utilities,"Gas, Water & Multiutilities",Europa,Storbritannia,IFRS,FTSE 250
+PSN.L,Persimmon,Consumer Staples,Household goods & home construction,Europa,Storbritannia,IFRS,FTSE 250
+PNL.L,Personal Assets Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+PETS.L,Pets at Home,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 250
+PTEC.L,Playtech,Information Technology,Software & Computer Services,Europa,Storbritannia,IFRS,FTSE 250
+PLUS.L,Plus500,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+PCGH.L,Polar Capital Global Healthcare Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+POLN.L,Pollen Street Group,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+PPH.L,PPHE Hotel Group,Consumer Discretionary,Travel and Leisure,Europa,Storbritannia,IFRS,FTSE 250
+PFD.L,Premier Foods,Consumer Staples,Food & Drug Retailers,Europa,Storbritannia,IFRS,FTSE 250
+PHP.L,Primary Health Properties,Real Estate,Real Estate Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+PRN.L,Princes Group,Consumer Staples,Food and drink,Europa,Storbritannia,IFRS,FTSE 250
+QQ.L,Qinetiq,Industrials,Aerospace & Defence,Europa,Storbritannia,IFRS,FTSE 250
+QLT.L,Quilter,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+RNK.L,Rank Group,Consumer Discretionary,Travel and Leisure,Europa,Storbritannia,IFRS,FTSE 250
+RPI.L,Raspberry Pi Holdings,Information Technology,Technology,Europa,Storbritannia,IFRS,FTSE 250
+RAT.L,Rathbones,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+RSW.L,Renishaw,Utilities,Electronic & Electrical Equipment,Europa,Storbritannia,IFRS,FTSE 250
+RHIM.L,RHI Magnesita,Industrials,Support Services,Europa,Storbritannia,IFRS,FTSE 250
+RMV.L,Rightmove,Communication Services,Media,Europa,Storbritannia,IFRS,FTSE 250
+RCP.L,RIT Capital Partners,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+ROSE.L,Rosebank Industries,Industrials,Industrial Goods and Services,Europa,Storbritannia,IFRS,FTSE 250
+ROR.L,Rotork,Industrials,Industrial Engineering,Europa,Storbritannia,IFRS,FTSE 250
+RS1.L,RS Group,Industrials,Industrials,Europa,Storbritannia,IFRS,FTSE 250
+RTW.L,RTW Biotech Opportunities,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+RICA.L,Ruffer Investment Company,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+SAFE.L,Safestore,Real Estate,Real Estate Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+SAGA.L,Saga,Consumer Discretionary,Travel and Leisure,Europa,Storbritannia,IFRS,FTSE 250
+SVS.L,Savills,Real Estate,Real Estate Investment & Services,Europa,Storbritannia,IFRS,FTSE 250
+MNTN.L,Schiehallion Fund,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+ATR.L,Schroder Asian Total Return Investment Company,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+SDP.L,Schroder AsiaPacific Fund,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+SOI.L,Schroder Oriental Income Fund,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+SAIN.L,Scottish American Investment Company,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+SEIT.L,SDCL Efficiency Income Trust,Energy,Energy,Europa,Storbritannia,IFRS,FTSE 250
+SEQI.L,Sequoia Economic Infrastructure Income Fund,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+SSIT.L,Seraphim Space Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+SRP.L,Serco,Industrials,Support Services,Europa,Storbritannia,IFRS,FTSE 250
+SHC.L,Shaftesbury Capital,Real Estate,Real Estate Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+SHAW.L,Shawbrook Bank,Financials,Banking,Europa,Storbritannia,IFRS,FTSE 250
+SRE.L,Sirius Real Estate,Real Estate,Real Estate,Europa,Storbritannia,IFRS,FTSE 250
+SCT.L,Softcat,Information Technology,Software & Computer Services,Europa,Storbritannia,IFRS,FTSE 250
+SSPG.L,SSP Group,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 250
+SUPR.L,Supermarket Income REIT,Real Estate,Real Estate Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+SYNC.L,Syncona,Information Technology,Pharmaceuticals & Biotechnology,Europa,Storbritannia,IFRS,FTSE 250
+THRL.L,Target Healthcare REIT,Real Estate,Real Estate Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+TATE.L,Tate & Lyle,Consumer Staples,Food Producers,Europa,Storbritannia,IFRS,FTSE 250
+TW.L,Taylor Wimpey,Consumer Staples,Household goods & home construction,Europa,Storbritannia,IFRS,FTSE 250
+TBCG.L,TBC Bank,Financials,Banks,Europa,Storbritannia,IFRS,FTSE 250
+TEP.L,Telecom Plus,Communication Services,Telecomms,Europa,Storbritannia,IFRS,FTSE 250
+TMPL.L,Temple Bar Investment Trust,Annet,Collective Investments,Europa,Storbritannia,IFRS,FTSE 250
+TEM.L,Templeton Emerging Markets Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+TRIG.L,The Renewables Infrastructure Group,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+THG.L,THG,Annet,Personal Products,Europa,Storbritannia,IFRS,FTSE 250
+TCAP.L,TP ICAP,Industrials,Support Services,Europa,Storbritannia,IFRS,FTSE 250
+TRN.L,Trainline,Consumer Discretionary,Industrial Transportation,Europa,Storbritannia,IFRS,FTSE 250
+TPK.L,Travis Perkins,Industrials,Support Services,Europa,Storbritannia,IFRS,FTSE 250
+TRY.L,TR Property Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+TRST.L,Trustpilot,Information Technology,Technology,Europa,Storbritannia,IFRS,FTSE 250
+TFIF.L,Twentyfour Income Fund,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+UTG.L,Unite Group,Real Estate,Real estate investment trusts,Europa,Storbritannia,IFRS,FTSE 250
+UEM.L,Utilico Emerging Markets,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+VSVS.L,Vesuvius,Industrials,General Industrials,Europa,Storbritannia,IFRS,FTSE 250
+VCT.L,Victrex,Materials,Chemicals,Europa,Storbritannia,IFRS,FTSE 250
+VEIL.L,Vietnam Enterprise Investments,Financials,General Financial,Europa,Storbritannia,IFRS,FTSE 250
+VOF.L,VinaCapital Vietnam Opportunity Fund,Financials,General Financial,Europa,Storbritannia,IFRS,FTSE 250
+VTY.L,Vistry Group,Consumer Discretionary,Home Construction,Europa,Storbritannia,IFRS,FTSE 250
+VLX.L,Volex,Industrials,Industrial Goods and Services,Europa,Storbritannia,IFRS,FTSE 250
+FAN.L,Volution Group,Materials,Construction & Materials,Europa,Storbritannia,IFRS,FTSE 250
+WOSG.L,Watches of Switzerland,Consumer Staples,Personal Goods,Europa,Storbritannia,IFRS,FTSE 250
+JDW.L,Wetherspoons,Consumer Discretionary,Travel & Leisure,Europa,Storbritannia,IFRS,FTSE 250
+SMWH.L,WHSmith,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 250
+WIX.L,Wickes,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 250
+WIZZ.L,Wizz Air,Consumer Discretionary,Travel & Leisure,Europa,Storbritannia,IFRS,FTSE 250
+WKP.L,Workspace Group,Real Estate,Real Estate Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+WWH.L,Worldwide Healthcare Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+XPP.L,XP Power,Industrials,Industrial Goods and Services,Europa,Storbritannia,IFRS,FTSE 250
+XPS.L,XPS Pensions,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
+YNGA.L,Young's,Consumer Discretionary,Travel and Leisure,Europa,Storbritannia,IFRS,FTSE 250
+ZIG.L,Zigup,Industrials,Support Services,Europa,Storbritannia,IFRS,FTSE 250
+ALTR.LS,Altri,Materials,Basic Resources,Europa,Portugal,IFRS,PSI
+BCP.LS,Banco Comercial Português,Financials,Banks,Europa,Portugal,IFRS,PSI
+COR.LS,Corticeira Amorim,Industrials,Industrial Goods & Services,Europa,Portugal,IFRS,PSI
+CTT.LS,CTT Correios de Portugal,Industrials,Industrial Goods & Services,Europa,Portugal,IFRS,PSI
+EDPR.LS,EDP Renováveis,Utilities,Utilities,Europa,Portugal,IFRS,PSI
+EDP.LS,Energias de Portugal,Utilities,Utilities,Europa,Portugal,IFRS,PSI
+GALP.LS,Galp Energia,Energy,Energy,Europa,Portugal,IFRS,PSI
+IBS.LS,Ibersol,Consumer Discretionary,Travel & Leisure,Europa,Portugal,IFRS,PSI
+JMT.LS,Jerónimo Martins,Consumer Staples,"Personal Care, Drug & Grocery Stores",Europa,Portugal,IFRS,PSI
+EGL.LS,Mota-Engil,Materials,Construction & Materials,Europa,Portugal,IFRS,PSI
+NOS.LS,NOS,Communication Services,Telecommunications,Europa,Portugal,IFRS,PSI
+NBA.LS,Novabase,Information Technology,Technology,Europa,Portugal,IFRS,PSI
+PHR.LS,Pharol,Communication Services,Telecommunications,Europa,Portugal,IFRS,PSI
+RENE.LS,Redes Energéticas Nacionais,Utilities,Utilities,Europa,Portugal,IFRS,PSI
+SEM.LS,Semapa,Materials,Basic Resources,Europa,Portugal,IFRS,PSI
+SON.LS,Sonae,Consumer Staples,"Personal Care, Drug & Grocery Stores",Europa,Portugal,IFRS,PSI
+SONC.LS,Sonae Capital,Financials,Financial Services,Europa,Portugal,IFRS,PSI
+NVG.LS,The Navigator Company,Materials,Basic Resources,Europa,Portugal,IFRS,PSI

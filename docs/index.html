@@ -140,6 +140,7 @@ footer :focus-visible{outline-color:var(--graabla-lys)}
         <button class="tab" data-v="all" aria-pressed="false">Alle selskaper</button>
       </div>
       <label class="felt">Søk<input id="q" type="search" placeholder="Ticker eller navn" size="20"></label>
+      <label class="felt">Region<select id="reg"><option value="">Alle regioner</option></select></label>
       <label class="felt">Sektor<select id="sec"><option value="">Alle sektorer</option></select></label>
     </div>
     <div class="tabellramme" tabindex="0" role="region" aria-label="Resultattabell, kan rulles"><table id="tbl"></table></div>
@@ -151,7 +152,7 @@ footer :focus-visible{outline-color:var(--graabla-lys)}
 
 <section id="backtest" aria-labelledby="h-bt">
   <h2 id="h-bt">Backtest</h2>
-  <div class="tekst"><p>Har filtrene gitt bedre avkastning enn markedet? Vi viser to tester mot SPY (S&amp;P 500, inkludert utbytte). Fremovertesten er den ærlige. Den historiske er bare en grov pekepinn.</p></div>
+  <div class="tekst"><p>Har filtrene gitt bedre avkastning enn markedet? Vi viser to tester mot SPY (S&amp;P 500, inkludert utbytte). Testene gjelder bare amerikanske selskaper. Europa har ikke egen referanse ennå. Fremovertesten er den ærlige. Den historiske er bare en grov pekepinn.</p></div>
 
   <div class="figurkort" id="fw">
     <p class="figurnr">Figur 1</p>
@@ -195,6 +196,9 @@ footer :focus-visible{outline-color:var(--graabla-lys)}
     <li>FCF vekst krever både punkt til punkt CAGR og log lineær trend over fire år over terskelen, slik at enkeltår ikke avgjør alene.</li>
     <li>Finans og eiendom er utelatt fordi nøkkeltallene ikke er meningsfulle der.</li>
     <li>Manglende data er egen kategori og telles i kolonnen Mangler. Et selskap med manglende data består ikke trinnet.</li>
+    <li>Europeiske selskaper rapporterer etter IFRS. Leasingforpliktelser regnes da som gjeld, i tråd med at EBITDA er før leasingkostnad.</li>
+    <li>Under IFRS 16 ligger leasingbetalinger i finansieringsaktiviteter og ikke i driftskontantstrømmen. FCF for europeiske selskaper, særlig i varehandel og transport, er derfor høyere enn for sammenlignbare amerikanske selskaper. Sammenlign først og fremst innen samme region.</li>
+    <li>Kurser i pence (London) er omregnet. Selskaper der valutaenheten er uklar utelates.</li>
     <li>Terskelverdiene er tommelfingerregler, ikke utledet fra data.</li>
   </ul></details>
 </section>
@@ -202,7 +206,8 @@ footer :focus-visible{outline-color:var(--graabla-lys)}
 <section id="om-dataene" aria-labelledby="h-om">
   <h2 id="h-om">Om dataene</h2>
   <div class="tekst">
-    <p>Dataene hentes fra Yahoo Finance via biblioteket yfinance hver søndag. De er ikke kontrollert mot selskapenes regnskaper og kan inneholde feil. Universet er S&amp;P 500 uten finans og eiendom.</p>
+    <p>Dataene hentes fra Yahoo Finance via biblioteket yfinance hver søndag. De er ikke kontrollert mot selskapenes regnskaper og kan inneholde feil.</p>
+    <p>Universet er S&amp;P 500 og sammensetningen av disse europeiske indeksene: OBX, OMXS30, OMXC25, OMXH25, DAX, MDAX, CAC 40, AEX, BEL 20, IBEX 35, FTSE MIB, SMI, FTSE 100, FTSE 250 og PSI. Listene hentes fra Wikipedia hver uke, uten finans og eiendom. Det betyr at små og mellomstore selskaper utenfor indeksene ikke er med, og at enkelte tickere kan mangle data hos Yahoo. Sektor for europeiske selskaper er oversatt fra kildens navn og er omtrentlig.</p>
     <p>Endringer i metode og terskler ligger i <a href="https://github.com/christlist/fcf-screener/commits/main">endringsloggen på GitHub</a>. Feil kan meldes som <a href="https://github.com/christlist/fcf-screener/issues">sak i repoet</a>.</p>
     <p class="meta">Dette er en mekanisk screening for læringsformål og er ikke investeringsråd.</p>
   </div>
@@ -211,13 +216,13 @@ footer :focus-visible{outline-color:var(--graabla-lys)}
 
 <footer><div class="wrap">
   <div><h2>FCF Quality Screener</h2><p id="foot-dato"></p></div>
-  <div><h2>Kilde</h2><p>Yahoo Finance via yfinance. Univers: S&amp;P 500.</p></div>
+  <div><h2>Kilde</h2><p>Yahoo Finance via yfinance. Univers: S&amp;P 500 og store europeiske indekser.</p></div>
   <div><h2>Åpen kildekode</h2><p><a href="https://github.com/christlist/fcf-screener">github.com/christlist/fcf-screener</a></p></div>
 </div></footer>
 
 <script>
 const COLS=[
- ["ticker","Ticker","t"],["name","Selskap","t"],["sector","Sektor","t"],
+ ["ticker","Ticker","t"],["name","Selskap","t"],["country","Land","t"],["sector","Sektor","t"],
  ["fcf_yield_pct","FCF yield, %","n1","pass_fcf_yield"],
  ["fcf_ni_ratio","FCF/NI","n2","pass_fcf_ni"],
  ["roic_pct","ROIC, %","n1","pass_roic"],
@@ -235,7 +240,8 @@ const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&g
 function rows(){
   let r=D.rader.filter(x=>x.status=="OK");
   if(view=="t2")r=r.filter(x=>x.pass_trinn2);else if(view=="t1")r=r.filter(x=>x.pass_trinn1);
-  const q=$("q").value.toLowerCase(),s=$("sec").value;
+  const q=$("q").value.toLowerCase(),s=$("sec").value,g=$("reg").value;
+  if(g)r=r.filter(x=>(x.region||"USA")==g);
   if(q)r=r.filter(x=>(x.ticker+" "+(x.name||"")).toLowerCase().includes(q));
   if(s)r=r.filter(x=>x.sector==s);
   return r.sort((a,b)=>{const x=a[sortK],y=b[sortK];if(x==null)return 1;if(y==null)return -1;
@@ -269,12 +275,14 @@ fetch("data.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   $("funn").textContent=`${F.i.format(n2)} av ${F.i.format(ok.length)} selskaper består begge trinn`;
   $("sub").textContent=`Sist oppdatert ${dato}. Oppdateres automatisk hver søndag.`;
   $("foot-dato").textContent=`Sist oppdatert ${dato}.`;
-  $("tabellunder").textContent=`Selskaper i S&P 500 uten finans og eiendom. Tall fra siste fire kvartaler (TTM), ellers siste regnskapsår. Terskler står under Metode.`;
+  $("tabellunder").textContent=`${F.i.format(d.univers)} selskaper i S&P 500 og store europeiske indekser, uten finans og eiendom. Tall fra siste fire kvartaler (TTM), ellers siste regnskapsår. Terskler står under Metode. Europeiske tall er ikke direkte sammenlignbare med amerikanske, se Metode.`;
   const c=[[d.univers,"selskaper i universet"],[ok.length,"med brukbare data"],[n1,"består trinn 1"],[n2,"består trinn 2"],[d.rader.length-ok.length,"uten data"]];
   $("kort").innerHTML=c.map(a=>`<div class="kort"><span class="etikett">${a[1]}</span><span class="tall">${F.i.format(a[0])}</span></div>`).join("");
   const k=d.config,p=(v)=>F.n1.format(v).replace(",0","");
   $("m1").innerHTML=`<ul><li>FCF yield minst ${p(k.FCF_YIELD_MIN_PCT)} % (FCF delt på markedsverdi)</li><li>FCF/resultat minst ${p(k.FCF_NI_RATIO_MIN)}</li><li>ROIC minst ${p(k.ROIC_MIN_PCT)} %</li><li>Netto gjeld/EBITDA under ${p(k.NET_DEBT_EBITDA_MAX)}</li></ul>`;
   $("m2").innerHTML=`<ul><li>FCF CAGR over 3 år minst ${p(k.FCF_CAGR_3Y_MIN_PCT)} %${k.CAGR_REQUIRE_ROBUST?", og trend over fire år over samme terskel":""}</li><li>CapEx/omsetning vises som informasjon, ikke som filter</li></ul>`;
+  const regs=[...new Set(ok.map(x=>x.region||"USA"))];
+  $("reg").innerHTML='<option value="">Alle regioner</option>'+["USA","Norden","Europa"].filter(x=>regs.includes(x)).map(x=>`<option>${x}</option>`).join("");
   const secs=[...new Set(ok.map(x=>x.sector).filter(Boolean))].sort((a,b)=>a.localeCompare(b,"nb"));
   $("sec").innerHTML='<option value="">Alle sektorer</option>'+secs.map(s=>`<option>${esc(s)}</option>`).join("");
   draw();
@@ -286,7 +294,7 @@ fetch("data.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
 document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{
   document.querySelectorAll(".tab").forEach(x=>x.setAttribute("aria-pressed","false"));
   b.setAttribute("aria-pressed","true");view=b.dataset.v;D&&draw()});
-$("q").oninput=()=>D&&draw();$("sec").onchange=()=>D&&draw();
+$("q").oninput=()=>D&&draw();$("sec").onchange=()=>D&&draw();$("reg").onchange=()=>D&&draw();
 
 /* ───── Backtest ───── */
 const PCT=(v,d=1)=>v==null?"?":(v>=0?"+":"")+NB(d).format(v*100)+" %";
@@ -351,7 +359,7 @@ fetch("historisk.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
   const dk=d.dekning.map(x=>`${x.dato}: ${x.valgt} av ${x.med_data} med data`).join("; ");
   $("hs-adv").innerHTML=li([
     "Bare trinn 1 er testet. Vekstfilteret trenger fire regnskapsår før handelsdatoen, og Yahoo leverer ikke så langt tilbake.",
-    "Universet er dagens S&P 500 uten finans og eiendom. Selskaper som har falt ut er ikke med (survivorship bias), noe som gir for gode tall.",
+    "Gjelder bare USA. Universet er dagens S&P 500 uten finans og eiendom. Selskaper som har falt ut er ikke med (survivorship bias), noe som gir for gode tall.",
     "Regnskapene er hentet nå og kan være revidert siden de ble publisert. Vi antar at de var kjent "+m.lag_dager+" dager etter regnskapsårets slutt.",
     "Markedsverdi er anslått som kurs ganger antall aksjer i siste regnskap, justert for aksjesplitt.",
     "Utvalg: "+dk+".",

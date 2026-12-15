@@ -21,7 +21,7 @@ CFG = {
     # Univers
     # Finans og eiendom utelates: FCF, ROIC og netto gjeld/EBITDA er ikke meningsfulle der.
     "EXCLUDE_KEYWORDS": ["financ", "bank", "insurance", "reit", "real estate",
-                         "capital markets", "asset management", "mortgage"],
+                         "capital markets", "asset management", "mortgage", "property", "assurance", "brokerage"],
 
     # Henting
     "SLEEP_SECONDS": 0.6,
