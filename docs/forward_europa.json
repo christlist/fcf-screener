@@ -1,5 +1,5 @@
 {
- "oppdatert": "2026-12-17T11:55:24+00:00",
+ "oppdatert": "2026-12-17T13:46:09+00:00",
  "antall_lister": 2,
  "status": "ok",
  "referanse": "STOXX 600",
@@ -16,8 +16,8 @@
   },
   {
    "d": "2026-12-17",
-   "strategi": 100.83,
-   "spy": 100.79
+   "strategi": 101.06,
+   "spy": 100.96
   }
  ],
  "perioder": [
@@ -26,20 +26,20 @@
    "fra": "2026-12-16",
    "til": "2026-12-17",
    "n": 32,
-   "strategi": 0.0083,
-   "spy": 0.0079
+   "strategi": 0.0106,
+   "spy": 0.0096
   }
  ],
  "statistikk": {
   "strategi": {
-   "total": 0.008317736010779786,
+   "total": 0.010568309820248034,
    "cagr": null,
    "maks_nedgang": 0.0,
    "volatilitet": null,
    "dager": 1
   },
   "spy": {
-   "total": 0.007858888379446816,
+   "total": 0.009623132373730359,
    "cagr": null,
    "maks_nedgang": 0.0,
    "volatilitet": null,
