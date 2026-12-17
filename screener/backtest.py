@@ -42,9 +42,10 @@ def shares_at(bs):
     return float(s.iloc[0]), s.index[0]
 
 
-def screen_as_of(frames, splits, price, date, cfg=None, lag_days=LAG_DAYS):
+def screen_as_of(frames, splits, price, date, cfg=None, lag_days=LAG_DAYS, fx=1.0):
     """Trinn 1 slik det kunne vært regnet ut på 'date' med årsregnskap tilgjengelig da.
-    Markedsverdi er anslått som kurs ganger antall aksjer i siste regnskap, splittjustert."""
+    Markedsverdi er anslått som kurs ganger antall aksjer i siste regnskap, splittjustert.
+    fx er omregning fra regnskapsvaluta til kursenheten (100 for pence)."""
     cfg = cfg or CFG
     cut = pd.Timestamp(date) - pd.Timedelta(days=lag_days)
     cf = cutoff_slice(frames.get("cf_a"), cut)
@@ -57,7 +58,7 @@ def screen_as_of(frames, splits, price, date, cfg=None, lag_days=LAG_DAYS):
         return None
     shares, fye = sh
     mcap = price * shares * split_factor_after(splits, fye)
-    r = compute_metrics({"marketCap": mcap}, cf, None, inc, None, bs, None, fx=1.0, cfg=cfg)
+    r = compute_metrics({"marketCap": mcap}, cf, None, inc, None, bs, None, fx=fx, cfg=cfg)
     return classify(r)
 
 
@@ -130,3 +131,81 @@ def run_periods(adj, periods, bench="SPY"):
     s, sp = chain_nav(adj, periods)
     b, bp = chain_nav(adj, sp_periods)
     return s, b, sp, bp
+
+
+# ───────────── valuta ─────────────
+
+MINOR_TO_MAJOR = {"GBp": ("GBP", 100.0), "GBX": ("GBP", 100.0)}
+
+
+def fx_ticker(cur):
+    """Yahoo-symbol for enheter av valutaen per euro, for eksempel EURNOK=X."""
+    return f"EUR{cur}=X"
+
+
+def major_currencies(currencies):
+    """Hovedenheter (uten euro) som trenger kurs mot euro."""
+    out = set()
+    for c in currencies:
+        if not c:
+            continue
+        c = MINOR_TO_MAJOR.get(c, (c, 1.0))[0]
+        if c != "EUR":
+            out.add(c)
+    return sorted(out)
+
+
+def currencies_needed(cur_by_ticker):
+    return major_currencies(cur_by_ticker.values())
+
+
+def fx_multiplier(fx, fin, cur, date):
+    """Multiplikator som gjør beløp i regnskapsvaluta om til kursenheten (pence regnes med) per date.
+    fx har kolonner som EURNOK=X (enheter per euro). None hvis kurs mangler."""
+    if not fin or not cur:
+        return None
+    cur_major, mult = MINOR_TO_MAJOR.get(cur, (cur, 1.0))
+    if fin == cur_major:
+        return mult
+
+    def rate(c):
+        if c == "EUR":
+            return 1.0
+        col = fx_ticker(c)
+        if col not in fx.columns:
+            return None
+        s = fx[col].loc[:pd.Timestamp(date)].dropna()
+        return float(s.iloc[-1]) if len(s) else None
+    rf, rm = rate(fin), rate(cur_major)
+    if rf is None or rm is None or rf <= 0:
+        return None
+    return rm / rf * mult
+
+
+def to_eur(adj, cur_by_ticker, fx):
+    """Regner kurser i lokal valuta om til euro. fx har kolonner som EURNOK=X (enheter per euro).
+    Kolonner uten kjent valuta, og kolonner som allerede er i euro (som fondet), beholdes.
+    Manglende kurs gir NaN slik at aksjen faller ut i stedet for å regnes feil."""
+    out = adj.copy()
+    for t in adj.columns:
+        cur = cur_by_ticker.get(t)
+        if cur is None or cur == "EUR":
+            continue
+        cur, div = MINOR_TO_MAJOR.get(cur, (cur, 1.0))
+        col = fx_ticker(cur)
+        if cur == "EUR":
+            out[t] = adj[t] / div
+        elif col in fx.columns:
+            rate = fx[col].reindex(adj.index).ffill()
+            out[t] = adj[t] / div / rate
+        else:
+            out[t] = np.nan
+    return out
+
+
+def pick_benchmark(adj, candidates, start):
+    """Første kandidat som har kurs ved startdatoen."""
+    for c in candidates:
+        if c in adj.columns and adj[c].loc[:pd.Timestamp(start)].dropna().shape[0] > 0:
+            return c
+    return None

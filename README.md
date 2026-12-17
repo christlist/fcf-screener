@@ -21,6 +21,8 @@ python -m screener.run --sector "Information Technology"
 
 Resultat skrives til `docs/data.json` og `docs/screener.csv`.
 
+Backtest: `python -m screener.run_forward` (fremovertest) og `python -m screener.run_historical` (historisk, kjøres bare hvis filen mangler). USA sammenlignes med SPY og Europa med STOXX 600 (iShares-fondet EXSA.DE, med reserve XSX6.DE og MEUD.PA), og europeiske kurser regnes om til euro. Slett `docs/historisk*.json` for å kjøre den historiske testen på nytt.
+
 ## Eget univers
 
 Legg en CSV eller Excel-fil med kolonnene `Ticker`, `Selskapsnavn`, `Sektor` (og gjerne `Industri`) i `data/` og bytt filen i workflowen med `--universe data/min_fil.xlsx`. Standard er S&P 500 og store europeiske indekser (`data/universe.csv`), bygget av `python -m screener.universe` (USA fra `data/universe_usa.csv`, Europa fra Wikipedia). Regioner: USA, Norden, Europa. Bruk `--region Norden` for et utvalg. Ticker skrives i Yahoo-format (for eksempel `BRK-B`, `EQNR.OL`).

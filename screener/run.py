@@ -107,6 +107,8 @@ def fetch_ticker(ticker, meta, cfg=CFG):
         if not info.get("marketCap"):
             r["status"] = "Mangler markedsverdi"
             return r
+        r["currency"] = info.get("currency")
+        r["fin_currency"] = info.get("financialCurrency")
         minor = cap_is_minor(info)
         if minor is None:
             r["status"] = "Uklar valutaenhet"

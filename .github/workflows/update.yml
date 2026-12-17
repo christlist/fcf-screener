@@ -15,7 +15,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 180
+    timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,14 +30,13 @@ jobs:
         run: python -m screener.universe
       - name: Kjør screening
         run: python -m screener.run
-      - name: Fremovertest mot SPY
+      - name: Fremovertest (USA mot SPY, Europa mot STOXX 600)
         continue-on-error: true
         run: python -m screener.run_forward
-      - name: Historisk test (kjøres bare hvis docs/historisk.json mangler)
+      - name: Historisk test (hver region kjøres bare hvis filen mangler)
         continue-on-error: true
-        timeout-minutes: 90
-        run: |
-          if [ ! -f docs/historisk.json ]; then python -m screener.run_historical; else echo "Finnes allerede"; fi
+        timeout-minutes: 150
+        run: python -m screener.run_historical
       - name: Lagre resultat
         run: |
           git config user.name "github-actions[bot]"

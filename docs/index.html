@@ -152,7 +152,11 @@ footer :focus-visible{outline-color:var(--graabla-lys)}
 
 <section id="backtest" aria-labelledby="h-bt">
   <h2 id="h-bt">Backtest</h2>
-  <div class="tekst"><p>Har filtrene gitt bedre avkastning enn markedet? Vi viser to tester mot SPY (S&amp;P 500, inkludert utbytte). Testene gjelder bare amerikanske selskaper. Europa har ikke egen referanse ennå. Fremovertesten er den ærlige. Den historiske er bare en grov pekepinn.</p></div>
+  <div class="tekst"><p>Har filtrene gitt bedre avkastning enn markedet? Vi viser to tester mot et bredt marked: amerikanske selskaper mot SPY (S&amp;P 500) og europeiske mot STOXX 600, begge inkludert utbytte. Europeiske aksjer er regnet om til euro. Fremovertesten er den ærlige. Den historiske er bare en grov pekepinn.</p>
+  <div class="verktoy"><div class="bryter" role="group" aria-label="Velg marked for backtest">
+    <button class="tab" data-reg="usa" aria-pressed="true">USA mot SPY</button>
+    <button class="tab" data-reg="europa" aria-pressed="false">Europa mot STOXX 600</button></div></div>
+  </div>
 
   <div class="figurkort" id="fw">
     <p class="figurnr">Figur 1</p>
@@ -301,6 +305,7 @@ const PCT=(v,d=1)=>v==null?"?":(v>=0?"+":"")+NB(d).format(v*100)+" %";
 const MND=new Intl.DateTimeFormat("nb-NO",{month:"short",year:"numeric"});
 const DAG=new Intl.DateTimeFormat("nb-NO",{day:"numeric",month:"long",year:"numeric"});
 function niceStep(r){const e=Math.pow(10,Math.floor(Math.log10(r))),f=r/e;return (f<1.5?1:f<3?2:f<7?5:10)*e}
+let BL="SPY";
 function lineChart(pts,summary){
   const W=900,H=380,m={l:52,r:120,t:16,b:34};
   const xs=pts.map(p=>new Date(p.d).getTime()),x0=xs[0],x1=xs[xs.length-1];
@@ -317,15 +322,15 @@ function lineChart(pts,summary){
    <path d="${path("spy")}" fill="none" stroke="#5A6C7E" stroke-width="2.5" stroke-linejoin="round"/>
    <path d="${path("strategi")}" fill="none" stroke="#172339" stroke-width="2.5" stroke-linejoin="round"/>
    <text class="lbl-s" x="${W-m.r+8}" y="${ys+4}">Strategi ${NB(0).format(last.strategi)}</text>
-   <text class="lbl-b" x="${W-m.r+8}" y="${yb+4}">SPY ${NB(0).format(last.spy)}</text></svg>`;
+   <text class="lbl-b" x="${W-m.r+8}" y="${yb+4}">${esc(BL)} ${NB(0).format(last.spy)}</text></svg>`;
 }
 function perTable(per,hasList){
   return `<div class="tabellramme"><table><caption>Avkastning per periode</caption><thead><tr>
-   <th class="v"><button>${hasList?"Liste fra":"Fra"}</button></th><th class="v"><button>Til</button></th><th><button>Antall aksjer</button></th><th><button>Strategi</button></th><th><button>SPY</button></th><th><button>Differanse</button></th></tr></thead><tbody>`+
+   <th class="v"><button>${hasList?"Liste fra":"Fra"}</button></th><th class="v"><button>Til</button></th><th><button>Antall aksjer</button></th><th><button>Strategi</button></th><th><button>${esc(BL)}</button></th><th><button>Differanse</button></th></tr></thead><tbody>`+
    per.map(p=>`<tr><td class="v">${esc(hasList?p.liste:p.fra)}</td><td class="v">${esc(p.til)}</td><td>${p.n}</td><td>${PCT(p.strategi)}</td><td>${PCT(p.spy)}</td><td>${PCT(p.strategi-p.spy)}</td></tr>`).join("")+"</tbody></table></div>";
 }
 function nokkel(st){
-  const c=(l,s,b)=>`<div><span class="meta">${l}</span><b>${s}</b><span class="meta">SPY ${b}</span></div>`;
+  const c=(l,s,b)=>`<div><span class="meta">${l}</span><b>${s}</b><span class="meta">${esc(BL)} ${b}</span></div>`;
   const S=st.strategi,B=st.spy;
   return c("Total avkastning",PCT(S.total),PCT(B.total))+c("Årlig avkastning (CAGR)",S.cagr==null?"for kort":PCT(S.cagr),B.cagr==null?"for kort":PCT(B.cagr))+c("Største nedgang",PCT(S.maks_nedgang),PCT(B.maks_nedgang))+c("Volatilitet per år",S.volatilitet==null?"?":NB(1).format(S.volatilitet*100)+" %",B.volatilitet==null?"?":NB(1).format(B.volatilitet*100)+" %");
 }
@@ -334,37 +339,50 @@ function btShow(id,m){$(id+"-fig").hidden=m!="fig";$(id+"-tab").hidden=m!="tab";
 document.querySelectorAll("[data-bt]").forEach(b=>b.onclick=()=>btShow(b.dataset.bt,b.dataset.m));
 const li=a=>a.map(t=>`<li>${t}</li>`).join("");
 
-fetch("forward.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-  $("fw-under").textContent=d.metode;
-  if(d.status!="ok"||!d.serie||d.serie.length<2){
-    $("fw-tittel").textContent="Fremovertesten har startet";
-    $("fw-fig").innerHTML=`<p class="tom">Første liste ble lagret ${esc(d.fra||"")}. Kursene kommer etter neste handelsdag, og grafen fylles ut uke for uke. Antall lagrede lister: ${d.antall_lister}.</p>`;
-    $("fw-tab").innerHTML="";return}
-  const S=d.statistikk.strategi,B=d.statistikk.spy;
-  $("fw-tittel").textContent=`Siden ${DAG.format(new Date(d.fra))}: strategien ${PCT(S.total)}, SPY ${PCT(B.total)}`;
-  $("fw-fig").innerHTML=lineChart(d.serie,`Verdiutvikling fra 100. Strategien er ${NB(0).format(d.serie.at(-1).strategi)} og SPY ${NB(0).format(d.serie.at(-1).spy)} per ${d.til}.`);
-  $("fw-tab").innerHTML=perTable(d.perioder,true);
-  $("fw-nokkel").innerHTML=nokkel(d.statistikk);
-  $("fw-adv").innerHTML=li(["Perioden er kort. Uker og måneder sier lite om evnen til å slå markedet.","Like vekter i strategien mot kapitalvektet SPY gir en forskjell som ikke skyldes filtrene alene.","Ingen transaksjonskostnader eller skatt."]);
-}).catch(()=>{$("fw-fig").innerHTML='<p class="tom">Ingen data ennå. Neste kjøring av workflowen oppretter dem.</p>'});
-
-fetch("historisk.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
-  if(d.status!="ok"){throw 0}
-  const S=d.statistikk.strategi,B=d.statistikk.spy,m=d.metode;
-  $("hs-tittel").innerHTML=`Trinn 1 fra ${MND.format(new Date(m.datoer[0]))}: ${PCT(S.total)} mot ${PCT(B.total)} for SPY <span class="merke-ind">Indikativ</span>`;
-  $("hs-under").textContent=`${m.filter}, ${m.rebalansering}. Rebalansering ${m.datoer.map(x=>DAG.format(new Date(x))).join(", ")}. Til ${DAG.format(new Date(m.til))}. Avkastning inkluderer utbytte.`;
-  $("hs-fig").innerHTML=lineChart(d.serie,`Verdiutvikling fra 100. Strategien er ${NB(0).format(d.serie.at(-1).strategi)} og SPY ${NB(0).format(d.serie.at(-1).spy)} per ${m.til}.`);
-  $("hs-tab").innerHTML=perTable(d.perioder,false);
-  $("hs-nokkel").innerHTML=nokkel(d.statistikk);
-  const dk=d.dekning.map(x=>`${x.dato}: ${x.valgt} av ${x.med_data} med data`).join("; ");
-  $("hs-adv").innerHTML=li([
-    "Bare trinn 1 er testet. Vekstfilteret trenger fire regnskapsår før handelsdatoen, og Yahoo leverer ikke så langt tilbake.",
-    "Gjelder bare USA. Universet er dagens S&P 500 uten finans og eiendom. Selskaper som har falt ut er ikke med (survivorship bias), noe som gir for gode tall.",
-    "Regnskapene er hentet nå og kan være revidert siden de ble publisert. Vi antar at de var kjent "+m.lag_dager+" dager etter regnskapsårets slutt.",
-    "Markedsverdi er anslått som kurs ganger antall aksjer i siste regnskap, justert for aksjesplitt.",
-    "Utvalg: "+dk+".",
-    "Terskelverdiene er valgt i dag og ikke testet utenfor utvalget. Like vekter mot kapitalvektet SPY. Ingen kostnader eller skatt."]);
-}).catch(()=>{$("hs-fig").innerHTML='<p class="tom">Ingen data ennå. Den historiske testen kjøres ved neste kjøring av workflowen.</p>'});
+const REG={
+ usa:{fw:"forward.json",hs:"historisk.json",bl:"SPY",
+  fwAdv:["Perioden er kort. Uker og måneder sier lite om evnen til å slå markedet.","Like vekter i strategien mot kapitalvektet SPY gir en forskjell som ikke skyldes filtrene alene.","Ingen transaksjonskostnader eller skatt."],
+  hsAdv:["Gjelder bare USA. Universet er dagens S&P 500 uten finans og eiendom. Selskaper som har falt ut er ikke med (survivorship bias), noe som gir for gode tall."]},
+ europa:{fw:"forward_europa.json",hs:"historisk_europa.json",bl:"STOXX 600",
+  fwAdv:["Perioden er kort. Uker og måneder sier lite om evnen til å slå markedet.","Avkastningen er regnet i euro. Kroner, svenske kroner, danske kroner, franc og pund er omregnet, så valutabevegelser er med i både strategi og referanse.","Like vekter i strategien mot kapitalvektet STOXX 600 gir en forskjell som ikke skyldes filtrene alene. Referansen er et børshandlet fond (iShares STOXX Europe 600).","Ingen transaksjonskostnader eller skatt."],
+  hsAdv:["Gjelder europeiske indeksselskaper (OBX, OMXS30, DAX, FTSE 100 og så videre) uten finans og eiendom. Selskaper som har falt ut er ikke med (survivorship bias), noe som gir for gode tall.","Regnskap i annen valuta enn kursen er omregnet med kursen på handelsdatoen. FCF for IFRS selskaper er før leasingbetalinger og er høyere enn for amerikanske selskaper.","Avkastningen er regnet i euro mot et børshandlet STOXX 600 fond."]}
+};
+function btReset(){["fw","hs"].forEach(id=>{$(id+"-fig").innerHTML="";$(id+"-tab").innerHTML="";$(id+"-nokkel").innerHTML="";$(id+"-adv").innerHTML="";$(id+"-under").textContent=""});
+  $("fw-tittel").textContent="Fremovertest";$("hs-tittel").innerHTML='Historisk test <span class="merke-ind">Indikativ</span>';btShow("fw","fig");btShow("hs","fig")}
+function loadBT(reg){
+  const c=REG[reg];BL=c.bl;btReset();
+  fetch(c.fw).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+    BL=c.bl;$("fw-under").textContent=d.metode;
+    if(d.status!="ok"||!d.serie||d.serie.length<2){
+      $("fw-tittel").textContent="Fremovertesten har startet";
+      $("fw-fig").innerHTML=`<p class="tom">${d.fra?`Første liste ble lagret ${esc(d.fra)}. Kursene kommer etter neste handelsdag, og grafen fylles ut uke for uke.`:"Første liste lagres ved neste ukentlige kjøring."} Antall lagrede lister: ${d.antall_lister}.</p>`;return}
+    const S=d.statistikk.strategi,B=d.statistikk.spy;
+    $("fw-tittel").textContent=`Siden ${DAG.format(new Date(d.fra))}: strategien ${PCT(S.total)}, ${c.bl} ${PCT(B.total)}`;
+    $("fw-fig").innerHTML=lineChart(d.serie,`Verdiutvikling fra 100. Strategien er ${NB(0).format(d.serie.at(-1).strategi)} og ${c.bl} ${NB(0).format(d.serie.at(-1).spy)} per ${d.til}.`);
+    $("fw-tab").innerHTML=perTable(d.perioder,true);
+    $("fw-nokkel").innerHTML=nokkel(d.statistikk);
+    $("fw-adv").innerHTML=li(c.fwAdv);
+  }).catch(()=>{$("fw-fig").innerHTML='<p class="tom">Ingen data ennå. Neste kjøring av workflowen oppretter dem.</p>'});
+  fetch(c.hs).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+    if(d.status!="ok")throw 0;BL=c.bl;
+    const S=d.statistikk.strategi,B=d.statistikk.spy,m=d.metode;
+    $("hs-tittel").innerHTML=`Trinn 1 fra ${MND.format(new Date(m.datoer[0]))}: ${PCT(S.total)} mot ${PCT(B.total)} for ${esc(c.bl)} <span class="merke-ind">Indikativ</span>`;
+    $("hs-under").textContent=`${m.filter}, ${m.rebalansering}. Rebalansering ${m.datoer.map(x=>DAG.format(new Date(x))).join(", ")}. Til ${DAG.format(new Date(m.til))}. Avkastning inkluderer utbytte.`;
+    $("hs-fig").innerHTML=lineChart(d.serie,`Verdiutvikling fra 100. Strategien er ${NB(0).format(d.serie.at(-1).strategi)} og ${c.bl} ${NB(0).format(d.serie.at(-1).spy)} per ${m.til}.`);
+    $("hs-tab").innerHTML=perTable(d.perioder,false);
+    $("hs-nokkel").innerHTML=nokkel(d.statistikk);
+    const dk=d.dekning.map(x=>`${x.dato}: ${x.valgt} av ${x.med_data} med data`).join("; ");
+    $("hs-adv").innerHTML=li(c.hsAdv.concat([
+      "Bare trinn 1 er testet. Vekstfilteret trenger fire regnskapsår før handelsdatoen, og Yahoo leverer ikke så langt tilbake.",
+      "Regnskapene er hentet nå og kan være revidert siden de ble publisert. Vi antar at de var kjent "+m.lag_dager+" dager etter regnskapsårets slutt.",
+      "Markedsverdi er anslått som kurs ganger antall aksjer i siste regnskap, justert for aksjesplitt.",
+      "Utvalg: "+dk+".",
+      "Terskelverdiene er valgt i dag og ikke testet utenfor utvalget. Like vekter mot kapitalvektet referanse. Ingen kostnader eller skatt."]));
+  }).catch(()=>{$("hs-fig").innerHTML='<p class="tom">Ingen data ennå. Den historiske testen kjøres ved neste kjøring av workflowen.</p>'});
+}
+document.querySelectorAll("[data-reg]").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll("[data-reg]").forEach(x=>x.setAttribute("aria-pressed",x==b));loadBT(b.dataset.reg)});
+loadBT("usa");
 </script>
 </body>
 </html>

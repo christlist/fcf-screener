@@ -91,3 +91,50 @@ def test_screen_as_of_uses_only_known_data_and_split_adjusted_cap():
 def test_screen_as_of_no_data_before_first_report():
     assert screen_as_of(hist_frames(), None, 100.0, "2022-06-30") is None
     assert shares_at(None) is None
+
+
+def test_to_eur_converts_by_currency_and_pence():
+    from screener.backtest import currencies_needed, pick_benchmark, to_eur
+    adj = prices(NO=[110.0] * 10, UK=[2000.0] * 10, EU=[50.0] * 10, BM=[100.0] * 10)
+    fx = pd.DataFrame({"EURNOK=X": [11.0] * 10, "EURGBP=X": [0.8] * 10}, index=IDX)
+    cur = {"NO": "NOK", "UK": "GBp", "EU": "EUR"}
+    out = to_eur(adj, cur, fx)
+    assert abs(out["NO"].iloc[0] - 10.0) < 1e-12              # 110 NOK / 11 = 10 EUR
+    assert abs(out["UK"].iloc[0] - 25.0) < 1e-12              # 2000 pence = 20 GBP / 0.8 = 25 EUR
+    assert out["EU"].iloc[0] == 50.0 and out["BM"].iloc[0] == 100.0
+    assert currencies_needed(cur) == ["GBP", "NOK"]
+    cur["SE"] = "SEK"
+    adj["SE"] = 1.0
+    assert to_eur(adj, cur, fx)["SE"].isna().all()           # mangler kurs, aksjen faller ut
+    assert pick_benchmark(adj, ["XXX", "BM"], IDX[0]) == "BM"
+    assert pick_benchmark(adj, ["XXX"], IDX[0]) is None
+
+
+def test_screen_as_of_fx_for_pence():
+    r = screen_as_of(hist_frames(), None, 200.0, "2024-06-30", fx=100.0)
+    assert abs(r["fcf_yield_pct"] - 110 * 100 / 2000 * 100) < 1e-9
+
+
+def test_fx_multiplier_cross_rates_and_pence():
+    from screener.backtest import fx_multiplier
+    fx = pd.DataFrame({"EURUSD=X": [1.25] * 10, "EURGBP=X": [0.8] * 10, "EURNOK=X": [10.0] * 10}, index=IDX)
+    d = IDX[5]
+    assert fx_multiplier(fx, "GBP", "GBp", d) == 100.0
+    assert fx_multiplier(fx, "NOK", "NOK", d) == 1.0
+    assert abs(fx_multiplier(fx, "USD", "GBP", d) - 0.8 / 1.25) < 1e-12          # 1 USD i pund
+    assert abs(fx_multiplier(fx, "USD", "GBp", d) - 0.8 / 1.25 * 100) < 1e-9     # i pence
+    assert abs(fx_multiplier(fx, "EUR", "NOK", d) - 10.0) < 1e-12
+    assert fx_multiplier(fx, "SEK", "NOK", d) is None
+    assert fx_multiplier(fx, None, "NOK", d) is None
+    assert fx_multiplier(fx, "USD", "GBP", IDX[0] - pd.Timedelta(days=30)) is None
+
+
+def test_select_rows_by_region():
+    from screener.run_historical import select_rows
+    rows = [dict(ticker="A", status="OK", region="USA", fx=1.0),
+            dict(ticker="B", status="OK", region="USA", fx=0.9),
+            dict(ticker="C", status="OK", region="Europa", currency="GBp", fin_currency="USD"),
+            dict(ticker="D", status="OK", region="Norden", currency="NOK"),
+            dict(ticker="E", status="Feil", region="Europa", currency="EUR", fin_currency="EUR")]
+    assert [r["ticker"] for r in select_rows(rows, "usa")] == ["A"]
+    assert [r["ticker"] for r in select_rows(rows, "europa")] == ["C"]
