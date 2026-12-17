@@ -138,3 +138,16 @@ def test_select_rows_by_region():
             dict(ticker="E", status="Feil", region="Europa", currency="EUR", fin_currency="EUR")]
     assert [r["ticker"] for r in select_rows(rows, "usa")] == ["A"]
     assert [r["ticker"] for r in select_rows(rows, "europa")] == ["C"]
+
+
+def test_start_price_uses_previous_close_on_exchange_holiday():
+    a = np.linspace(100, 110, 10)
+    b = np.linspace(100, 120, 10)
+    b[4] = np.nan                                  # børsen var stengt på startdagen
+    adj = prices(A=a, B=b, SPY=[100] * 10)
+    nav, rets = chain_nav(adj, [{"start": IDX[4], "end": IDX[9], "tickers": ["A", "B"]}])
+    assert rets[0]["n"] == 2                       # B skal ikke droppes
+    b4 = b[3]                                      # forrige kjente kurs
+    assert abs(rets[0]["avk"] - ((a[9] / a[4] + b[9] / b4) / 2 - 1)) < 1e-12
+    adj2 = prices(A=a, B=[np.nan] * 10, SPY=[100] * 10)   # aldri kurs: droppes fortsatt
+    assert chain_nav(adj2, [{"start": IDX[4], "end": IDX[9], "tickers": ["A", "B"]}])[1][0]["n"] == 1

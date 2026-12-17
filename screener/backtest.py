@@ -88,6 +88,8 @@ def chain_nav(adj, periods):
     Returnerer (NAV som Series fra 100, liste med periodeavkastning)."""
     nav = 100.0
     parts, per = [], []
+    # Børser har ulike fridager. Bruk forrige kjente kurs (maks fem dager) i stedet for å droppe aksjen.
+    adj = adj.ffill(limit=5)
     for i, p in enumerate(periods):
         sub = adj.loc[p["start"]:p["end"]]
         tk = [t for t in p["tickers"] if t in sub.columns and pd.notna(sub[t].iloc[0]) and sub[t].iloc[0] > 0]
