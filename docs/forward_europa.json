@@ -1,0 +1,83 @@
+{
+ "oppdatert": "2026-12-17T11:55:24+00:00",
+ "antall_lister": 2,
+ "status": "ok",
+ "referanse": "STOXX 600",
+ "valuta": "EUR",
+ "metode": "Hver søndag lagres listen over europeiske selskaper som består trinn 2. Strategien kjøper like store andeler ved første handelsdag etter at listen ble publisert og bytter til ny liste neste uke. Avkastning inkluderer utbytte og er regnet om til euro, så valutabevegelser er med. Ingen transaksjonskostnader eller skatt.",
+ "fra": "2026-12-15",
+ "referanse_ticker": "EXSA.DE",
+ "til": "2026-12-17",
+ "serie": [
+  {
+   "d": "2026-12-16",
+   "strategi": 100.0,
+   "spy": 100.0
+  },
+  {
+   "d": "2026-12-17",
+   "strategi": 100.83,
+   "spy": 100.79
+  }
+ ],
+ "perioder": [
+  {
+   "liste": "2026-12-15",
+   "fra": "2026-12-16",
+   "til": "2026-12-17",
+   "n": 32,
+   "strategi": 0.0083,
+   "spy": 0.0079
+  }
+ ],
+ "statistikk": {
+  "strategi": {
+   "total": 0.008317736010779786,
+   "cagr": null,
+   "maks_nedgang": 0.0,
+   "volatilitet": null,
+   "dager": 1
+  },
+  "spy": {
+   "total": 0.007858888379446816,
+   "cagr": null,
+   "maks_nedgang": 0.0,
+   "volatilitet": null,
+   "dager": 1
+  }
+ },
+ "siste_liste": [
+  "AAF.L",
+  "AMS.MC",
+  "AO.L",
+  "ASML.AS",
+  "BBY.L",
+  "BCG.L",
+  "BYIT.L",
+  "COST.L",
+  "ENR.DE",
+  "EVO.ST",
+  "EZJ.L",
+  "FOUR.L",
+  "GAW.L",
+  "GBF.DE",
+  "GFRD.L",
+  "HILS.L",
+  "HOT.DE",
+  "HWDN.L",
+  "IAG.L",
+  "IAG.MC",
+  "IDR.MC",
+  "KNEBV.HE",
+  "LOGN.SW",
+  "MONC.MI",
+  "MOON.L",
+  "NEM.DE",
+  "NOVN.SW",
+  "NXT.L",
+  "PNDORA.CO",
+  "PUIG.MC",
+  "QQ.L",
+  "SUBC.OL"
+ ]
+}

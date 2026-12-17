@@ -1,7 +1,77 @@
 {
- "oppdatert": "2026-12-15T08:55:37+00:00",
- "antall_lister": 2,
- "status": "venter",
+ "oppdatert": "2026-12-17T11:55:21+00:00",
+ "antall_lister": 3,
+ "status": "ok",
+ "referanse": "SPY",
+ "valuta": "USD",
  "metode": "Hver søndag lagres listen over amerikanske selskaper som består trinn 2. Strategien kjøper like store andeler ved første handelsdag etter at listen ble publisert og bytter til ny liste neste uke. Avkastning inkluderer utbytte. Ingen transaksjonskostnader eller skatt.",
- "fra": "2026-12-14"
+ "fra": "2026-12-14",
+ "referanse_ticker": "SPY",
+ "til": "2026-12-16",
+ "serie": [
+  {
+   "d": "2026-12-15",
+   "strategi": 100.0,
+   "spy": 100.0
+  },
+  {
+   "d": "2026-12-16",
+   "strategi": 101.34,
+   "spy": 101.1
+  }
+ ],
+ "perioder": [
+  {
+   "liste": "2026-12-14",
+   "fra": "2026-12-15",
+   "til": "2026-12-16",
+   "n": 26,
+   "strategi": 0.0134,
+   "spy": 0.011
+  }
+ ],
+ "statistikk": {
+  "strategi": {
+   "total": 0.013401590718436607,
+   "cagr": null,
+   "maks_nedgang": 0.0,
+   "volatilitet": null,
+   "dager": 1
+  },
+  "spy": {
+   "total": 0.011008346296260685,
+   "cagr": null,
+   "maks_nedgang": 0.0,
+   "volatilitet": null,
+   "dager": 1
+  }
+ },
+ "siste_liste": [
+  "ACN",
+  "ADBE",
+  "ALLE",
+  "AOS",
+  "BBY",
+  "BKNG",
+  "BR",
+  "CAH",
+  "CL",
+  "COR",
+  "DLTR",
+  "DXCM",
+  "FIX",
+  "GDDY",
+  "HAS",
+  "INTU",
+  "JBL",
+  "LII",
+  "MAS",
+  "NEM",
+  "PAYX",
+  "RL",
+  "SNA",
+  "TPR",
+  "TT",
+  "WSM"
+ ]
 }
