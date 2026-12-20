@@ -1,13 +1,13 @@
 {
- "oppdatert": "2026-12-17T13:46:07+00:00",
- "antall_lister": 3,
+ "oppdatert": "2026-12-20T10:44:00+00:00",
+ "antall_lister": 4,
  "status": "ok",
  "referanse": "SPY",
  "valuta": "USD",
  "metode": "Hver søndag lagres listen over amerikanske selskaper som består trinn 2. Strategien kjøper like store andeler ved første handelsdag etter at listen ble publisert og bytter til ny liste neste uke. Avkastning inkluderer utbytte. Ingen transaksjonskostnader eller skatt.",
  "fra": "2026-12-14",
  "referanse_ticker": "SPY",
- "til": "2026-12-16",
+ "til": "2026-12-18",
  "serie": [
   {
    "d": "2026-12-15",
@@ -18,6 +18,16 @@
    "d": "2026-12-16",
    "strategi": 101.34,
    "spy": 101.1
+  },
+  {
+   "d": "2026-12-17",
+   "strategi": 101.83,
+   "spy": 104.44
+  },
+  {
+   "d": "2026-12-18",
+   "strategi": 103.22,
+   "spy": 105.98
   }
  ],
  "perioder": [
@@ -28,22 +38,30 @@
    "n": 26,
    "strategi": 0.0134,
    "spy": 0.011
+  },
+  {
+   "liste": "2026-12-15",
+   "fra": "2026-12-16",
+   "til": "2026-12-18",
+   "n": 26,
+   "strategi": 0.0185,
+   "spy": 0.0483
   }
  ],
  "statistikk": {
   "strategi": {
-   "total": 0.013401590718436607,
+   "total": 0.032181559768658774,
    "cagr": null,
    "maks_nedgang": 0.0,
    "volatilitet": null,
-   "dager": 1
+   "dager": 3
   },
   "spy": {
-   "total": 0.011008346296260685,
+   "total": 0.05982186186428673,
    "cagr": null,
    "maks_nedgang": 0.0,
    "volatilitet": null,
-   "dager": 1
+   "dager": 3
   }
  },
  "siste_liste": [
@@ -56,19 +74,17 @@
   "BR",
   "CAH",
   "CL",
-  "COR",
-  "DLTR",
   "DXCM",
   "FIX",
   "GDDY",
   "HAS",
   "INTU",
-  "JBL",
   "LII",
   "MAS",
   "NEM",
   "PAYX",
   "RL",
+  "ROST",
   "SNA",
   "TPR",
   "TT",

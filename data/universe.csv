@@ -876,6 +876,7 @@ III.L,3i,Financials,Investment Banking and Brokerage Services,Europa,Storbritann
 ABDN.L,Aberdeen Group,Financials,Investment Banking and Brokerage Services,Europa,Storbritannia,IFRS,FTSE 100
 ADM.L,Admiral Group,Financials,Non-life Insurance,Europa,Storbritannia,IFRS,FTSE 100
 AAF.L,Airtel Africa,Communication Services,Telecommunications Service Providers,Europa,Storbritannia,IFRS,FTSE 100
+AMC.L,Airtel Mobile Commerce,Financials,Investment Banking and Brokerage Services,Europa,Storbritannia,IFRS,FTSE 100
 ALW.L,Alliance Witan,Annet,Closed End Investments,Europa,Storbritannia,IFRS,FTSE 100
 AAL.L,Anglo American plc,Materials,Industrial Metals and Mining,Europa,Storbritannia,IFRS,FTSE 100
 ANTO.L,Antofagasta plc,Materials,Industrial Metals and Mining,Europa,Storbritannia,IFRS,FTSE 100
@@ -918,7 +919,6 @@ HSX.L,Hiscox,Financials,Non-life Insurance,Europa,Storbritannia,IFRS,FTSE 100
 HWDN.L,Howdens Joinery,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 100
 HSBA.L,HSBC,Financials,Banks,Europa,Storbritannia,IFRS,FTSE 100
 ICG.L,ICG,Financials,Investment Banking and Brokerage Services,Europa,Storbritannia,IFRS,FTSE 100
-IGG.L,IG Group,Financials,Investment Banking and Brokerage Services,Europa,Storbritannia,IFRS,FTSE 100
 IHG.L,IHG Hotels & Resorts,Consumer Discretionary,Travel and Leisure,Europa,Storbritannia,IFRS,FTSE 100
 IMI.L,IMI,Utilities,Electronic and Electrical Equipment,Europa,Storbritannia,IFRS,FTSE 100
 IMB.L,Imperial Brands,Consumer Staples,Tobacco,Europa,Storbritannia,IFRS,FTSE 100
@@ -1082,6 +1082,7 @@ HOC.L,Hochschild Mining,Materials,Basic Resources,Europa,Storbritannia,IFRS,FTSE
 BOWL.L,Hollywood Bowl Group,Consumer Discretionary,Travel and leisure,Europa,Storbritannia,IFRS,FTSE 250
 HTG.L,Hunting,Energy,"Oil, Gas and Coal",Europa,Storbritannia,IFRS,FTSE 250
 ICGT.L,ICG Enterprise Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+IGG.L,IG Group,Financials,Investment Banking and Brokerage Services,Europa,Storbritannia,IFRS,FTSE 250
 INCH.L,Inchcape,Consumer Discretionary,Retailers,Europa,Storbritannia,IFRS,FTSE 250
 IHP.L,IntegraFin Holdings,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
 INPP.L,International Public Partnerships,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
@@ -1140,7 +1141,6 @@ PAF.L,Pan African Resources,Materials,Precious Metals and Mining,Europa,Storbrit
 PINT.L,Pantheon Infrastructure,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
 PIN.L,Pantheon International,Annet,Equity Investments,Europa,Storbritannia,IFRS,FTSE 250
 PAG.L,Paragon Banking Group,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
-PEY.L,Partners Group Private Equity,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
 PPET.L,Patria Private Equity Trust,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
 PNN.L,Pennon Group,Utilities,"Gas, Water & Multiutilities",Europa,Storbritannia,IFRS,FTSE 250
 PSN.L,Persimmon,Consumer Staples,Household goods & home construction,Europa,Storbritannia,IFRS,FTSE 250
@@ -1176,10 +1176,10 @@ ATR.L,Schroder Asian Total Return Investment Company,Annet,Investment Trusts,Eur
 SDP.L,Schroder AsiaPacific Fund,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
 SOI.L,Schroder Oriental Income Fund,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
 SAIN.L,Scottish American Investment Company,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
-SEIT.L,SDCL Efficiency Income Trust,Energy,Energy,Europa,Storbritannia,IFRS,FTSE 250
 SEQI.L,Sequoia Economic Infrastructure Income Fund,Financials,Financial Services,Europa,Storbritannia,IFRS,FTSE 250
 SSIT.L,Seraphim Space Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
 SRP.L,Serco,Industrials,Support Services,Europa,Storbritannia,IFRS,FTSE 250
+SER.L,Serica Energy,Utilities,Non-Renewable Energy,Europa,Storbritannia,IFRS,FTSE 250
 SHC.L,Shaftesbury Capital,Real Estate,Real Estate Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
 SHAW.L,Shawbrook Bank,Financials,Banking,Europa,Storbritannia,IFRS,FTSE 250
 SRE.L,Sirius Real Estate,Real Estate,Real Estate,Europa,Storbritannia,IFRS,FTSE 250
@@ -1194,6 +1194,7 @@ TBCG.L,TBC Bank,Financials,Banks,Europa,Storbritannia,IFRS,FTSE 250
 TEP.L,Telecom Plus,Communication Services,Telecomms,Europa,Storbritannia,IFRS,FTSE 250
 TMPL.L,Temple Bar Investment Trust,Annet,Collective Investments,Europa,Storbritannia,IFRS,FTSE 250
 TEM.L,Templeton Emerging Markets Investment Trust,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
+TBTG.L,The Beauty Tech Group,Consumer Staples,"Personal Care, Drug and Grocery Stores",Europa,Storbritannia,IFRS,FTSE 250
 TRIG.L,The Renewables Infrastructure Group,Annet,Investment Trusts,Europa,Storbritannia,IFRS,FTSE 250
 THG.L,THG,Annet,Personal Products,Europa,Storbritannia,IFRS,FTSE 250
 TCAP.L,TP ICAP,Industrials,Support Services,Europa,Storbritannia,IFRS,FTSE 250
@@ -1208,7 +1209,6 @@ VSVS.L,Vesuvius,Industrials,General Industrials,Europa,Storbritannia,IFRS,FTSE 2
 VCT.L,Victrex,Materials,Chemicals,Europa,Storbritannia,IFRS,FTSE 250
 VEIL.L,Vietnam Enterprise Investments,Financials,General Financial,Europa,Storbritannia,IFRS,FTSE 250
 VOF.L,VinaCapital Vietnam Opportunity Fund,Financials,General Financial,Europa,Storbritannia,IFRS,FTSE 250
-VTY.L,Vistry Group,Consumer Discretionary,Home Construction,Europa,Storbritannia,IFRS,FTSE 250
 VLX.L,Volex,Industrials,Industrial Goods and Services,Europa,Storbritannia,IFRS,FTSE 250
 FAN.L,Volution Group,Materials,Construction & Materials,Europa,Storbritannia,IFRS,FTSE 250
 WOSG.L,Watches of Switzerland,Consumer Staples,Personal Goods,Europa,Storbritannia,IFRS,FTSE 250
@@ -1233,10 +1233,8 @@ IBS.LS,Ibersol,Consumer Discretionary,Travel & Leisure,Europa,Portugal,IFRS,PSI
 JMT.LS,Jerónimo Martins,Consumer Staples,"Personal Care, Drug & Grocery Stores",Europa,Portugal,IFRS,PSI
 EGL.LS,Mota-Engil,Materials,Construction & Materials,Europa,Portugal,IFRS,PSI
 NOS.LS,NOS,Communication Services,Telecommunications,Europa,Portugal,IFRS,PSI
-NBA.LS,Novabase,Information Technology,Technology,Europa,Portugal,IFRS,PSI
-PHR.LS,Pharol,Communication Services,Telecommunications,Europa,Portugal,IFRS,PSI
 RENE.LS,Redes Energéticas Nacionais,Utilities,Utilities,Europa,Portugal,IFRS,PSI
 SEM.LS,Semapa,Materials,Basic Resources,Europa,Portugal,IFRS,PSI
 SON.LS,Sonae,Consumer Staples,"Personal Care, Drug & Grocery Stores",Europa,Portugal,IFRS,PSI
-SONC.LS,Sonae Capital,Financials,Financial Services,Europa,Portugal,IFRS,PSI
+TDSA.LS,Teixeira Duarte,Industrials,Construction & Engineering,Europa,Portugal,IFRS,PSI
 NVG.LS,The Navigator Company,Materials,Basic Resources,Europa,Portugal,IFRS,PSI

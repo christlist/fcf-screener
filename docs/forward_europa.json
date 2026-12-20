@@ -1,13 +1,13 @@
 {
- "oppdatert": "2026-12-17T13:46:09+00:00",
- "antall_lister": 2,
+ "oppdatert": "2026-12-20T10:44:04+00:00",
+ "antall_lister": 3,
  "status": "ok",
  "referanse": "STOXX 600",
  "valuta": "EUR",
  "metode": "Hver søndag lagres listen over europeiske selskaper som består trinn 2. Strategien kjøper like store andeler ved første handelsdag etter at listen ble publisert og bytter til ny liste neste uke. Avkastning inkluderer utbytte og er regnet om til euro, så valutabevegelser er med. Ingen transaksjonskostnader eller skatt.",
  "fra": "2026-12-15",
  "referanse_ticker": "EXSA.DE",
- "til": "2026-12-17",
+ "til": "2026-12-18",
  "serie": [
   {
    "d": "2026-12-16",
@@ -16,34 +16,39 @@
   },
   {
    "d": "2026-12-17",
-   "strategi": 101.06,
-   "spy": 100.96
+   "strategi": 101.12,
+   "spy": 101.12
+  },
+  {
+   "d": "2026-12-18",
+   "strategi": 101.95,
+   "spy": 101.12
   }
  ],
  "perioder": [
   {
    "liste": "2026-12-15",
    "fra": "2026-12-16",
-   "til": "2026-12-17",
+   "til": "2026-12-18",
    "n": 32,
-   "strategi": 0.0106,
-   "spy": 0.0096
+   "strategi": 0.0195,
+   "spy": 0.0112
   }
  ],
  "statistikk": {
   "strategi": {
-   "total": 0.010568309820248034,
+   "total": 0.019531205200762125,
    "cagr": null,
    "maks_nedgang": 0.0,
    "volatilitet": null,
-   "dager": 1
+   "dager": 2
   },
   "spy": {
-   "total": 0.009623132373730359,
+   "total": 0.01122695717835498,
    "cagr": null,
    "maks_nedgang": 0.0,
    "volatilitet": null,
-   "dager": 1
+   "dager": 2
   }
  },
  "siste_liste": [
@@ -57,7 +62,6 @@
   "COST.L",
   "ENR.DE",
   "EVO.ST",
-  "EZJ.L",
   "FOUR.L",
   "GAW.L",
   "GBF.DE",
